@@ -1,0 +1,11 @@
+,E0 baseline,E4 rollout training K=10
+FLB,7,60
+LLB,0,0
+LOCA,6,60
+LOCAC,7,60
+LR,9,60
+RI,1,60
+RW,21,60
+SGATR,0,0
+SGBTR,0,0
+SLBIC,4,60

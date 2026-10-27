@@ -1,0 +1,6 @@
+eps,baseline,rollout-trained K=10,control (faults only),fine-tuned with 3 ramps (unseen ramp),persistence
+0.05,2,13,20,24,31
+0.1,5,30,47,50,71
+0.2,8,61,92,91,180
+0.3,10,79,116,114,180
+0.5,13,107,143,137,180

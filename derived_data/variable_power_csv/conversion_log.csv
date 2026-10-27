@@ -1,0 +1,13 @@
+scenario,first_gap_s,placeholder_dropped,steps,start_s,end_s,all_later_gaps_10s
+NORM_80_to_100,1370.0,True,227,1370.0,3630.0,True
+NORM_100_to_80,10.0,False,375,0.0,3740.0,True
+NORM_70_to_90,726.0,True,257,726.0,3286.0,True
+NORM_90_to_70,525.5,True,286,525.5,3375.5,True
+LOCA_80_to_100,1370.0,True,278,1370.0,4140.0,True
+RW_80_to_100,1370.0,True,274,1370.0,4100.0,True
+SGATR_80_to_100,1370.0,True,268,1370.0,4040.0,True
+SGBTR_80_to_100,1370.0,True,264,1370.0,4000.0,True
+LOCA_100_to_80,10.0,False,382,0.0,3810.0,True
+RW_100_to_80,10.0,False,384,0.0,3830.0,True
+SGATR_100_to_80,10.0,False,403,0.0,4020.0,True
+SGBTR_100_to_80,10.0,False,403,0.0,4020.0,True

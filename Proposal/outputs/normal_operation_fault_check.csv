@@ -1,0 +1,8 @@
+,"fault skill, first 3 min","fault E(30), first 3 min"
+baseline,7.0,2.5831259937724877
+rollout-trained K=10,60.0,0.19251059056975695
+control (faults only),60.0,0.1520938866496855
+"fine-tuned, held out NORM_80_to_100",60.0,0.1400810054510698
+"fine-tuned, held out NORM_100_to_80",60.0,0.16229610689565555
+"fine-tuned, held out NORM_70_to_90",60.0,0.14049062555693462
+"fine-tuned, held out NORM_90_to_70",60.0,0.13565711743709463

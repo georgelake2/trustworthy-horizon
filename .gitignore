@@ -1,0 +1,26 @@
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Raw NPPAD data is never committed (clone it separately, see README)
+NuclearPowerPlantAccidentData/
+*.mdb
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+
+# OS and editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
