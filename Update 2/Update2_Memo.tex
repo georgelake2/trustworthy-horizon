@@ -1,9 +1,10 @@
-﻿\documentclass[10pt]{article}
-\usepackage[letterpaper,margin=0.6in]{geometry}
+\documentclass[10pt]{article}
+\usepackage[letterpaper,margin=0.55in]{geometry}
 \usepackage{titlesec}
 \usepackage{xcolor}
 \usepackage{amsmath}
 \usepackage{graphicx}
+\usepackage{wrapfig}
 \usepackage{booktabs}
 \usepackage{enumitem}
 \usepackage[numbers,sort&compress]{natbib}
@@ -31,16 +32,26 @@
   {\normalsize CS 5533: Applied Neural Networks, Fall 2026 \quad$\bullet$\quad \bfseries George Lake \quad$\bullet$\quad November 19, 2026}
 \end{center}
 
-\section*{1. Current claim}
-Trained on 10-step rollouts of its own predictions, one LSTM digital twin of all 96 NPPAD \citep{Qi2022NPPAD} plant variables stays more accurate than persistence (``nothing changes'') for the \textbf{whole 5-minute window after a fault} (and out to 10 minutes), pooled over 201 test faults, for \textbf{all 5 seeds}: skill horizon \textbf{30 of 30 steps} [95\% bootstrap interval 30, 30]. The same network trained on one-step error lasts \textbf{6 steps} [5, 7], about one minute. At 5 minutes the twin's error is \textbf{0.169} (seeds 0.152 to 0.188; bootstrap 0.144 to 0.197) against 0.590 for persistence. In all 10 fault types it overtakes persistence within 40\,s and stays ahead through 5 minutes. \textbf{In normal operation it does not work yet:} on four power ramps no model beats persistence at any step. Scope: one PCTRAN-simulated plant, a split that interleaves severities.
+\section*{1. Research question and current answer}
+\textbf{Question} (from the proposal): \emph{How long does a neural-network digital twin of a PWR plant stay accurate when it is run recursively on its own predictions, measured against persistence in the first minutes after a fault and against an error tolerance over 30 minutes of normal operation, and which training and input choices extend that horizon?}
+
+\textbf{Answer so far} (one LSTM twin of all 96 NPPAD \citep{Qi2022NPPAD} plant variables; 5 seeds; 201 test faults; one PCTRAN-simulated plant; severities interleaved between train and test):
+\begin{enumerate}
+  \item \textbf{Faults, pooled.} Averaged over all variables and test faults, the rollout-trained twin beats persistence (``nothing changes'') at every step of the 5-minute window: skill horizon (steps in a row that beat persistence) \textbf{30 of 30} on every seed [95\% bootstrap 30, 30; censored at the cap], vs.\ \textbf{6} [5, 7] when trained on one-step error. Error at 5 minutes: \textbf{0.169} [0.144, 0.197] vs.\ 0.590 for persistence.
+  \item \textbf{Faults, by type} (figure b). Fast faults win from the first step. Slow faults (SGATR, SGBTR, LLB) lose the first 10 to 30\,s, where persistence is nearly exact, then win. On 3 of 5 LLB seeds the twin falls behind again after about 8 minutes.
+  \item \textbf{Normal operation.} No fault-trained model beats persistence on the four power ramps; a ramp-trained twin has only a one-seed pilot.
+\end{enumerate}
+\textbf{Which choices extend the horizon:} training on 10-step rollouts (Section 2). The input-window comparison has not been run.
+
+{\footnotesize\textit{Fault types:} LOCA/LOCAC loss of coolant, hot/cold leg; SLBIC steam line break inside containment; FLB feedwater line break; SGATR/SGBTR steam generator A/B tube rupture; RW/RI rod withdrawal/insertion; LR load rejection; LLB letdown line break.\par}
 
 \section*{2. Controlled comparisons}
-\textbf{Fixed:} the Update 1 run split (592 train / 198 validation / 201 test), training mean and $\sigma$, the network (one LSTM layer, 128 units, last 10 states in, change to the next state out), Adam at $10^{-3}$, batch 512, and the evaluation. $E(k)$ is RMS error over all 96 variables in training-$\sigma$ units, $k$ steps (10\,s each) ahead, for rollouts started in the first 3 minutes after fault onset. \textbf{Skill horizon} is the number of leading steps where the twin beats persistence (headline cap 30 = 5 min). Models were chosen on validation; test was scored once. Test values below; ranges are min to max over seeds.
+\textbf{Fixed:} the Update 1 run split (592 train / 198 validation / 201 test), training mean and $\sigma$, the network (one LSTM layer, 128 units, last 10 states in, change to the next state out), Adam at $10^{-3}$, batch 512, and the evaluation. \textbf{$\boldsymbol{E(k)}$:} RMS over the 96 variables (training-$\sigma$ units) of the error $k$ steps (10\,s each) ahead, averaged over the 18 starts in the first 3 minutes after onset in each run, then over runs; per seed. Models were chosen on validation; test was scored once. Ranges are min to max over seeds.
 
 \begin{center}\small\setlength{\tabcolsep}{4.5pt}
 \begin{tabular}{llccccc}
 \toprule
-Model (seeds) & What changes & Skill & $E(1)$ & $E(10)$ & $E(30)$ & False scrams \\
+Model (seeds) & What changes & Skill & $E(1)$ & $E(10)$ & $E(30)$ & False trips \\
 \midrule
 E0 baseline (5) & one-step loss & 6.4 (4 to 8) & 0.083 & 0.509 & 2.52 (1.32 to 3.54) & 59\% \\
 K10 proposal (3) & 10-step rollout loss & 30 (all) & 0.100 & 0.105 & 0.185 (0.174 to 0.205) & -- \\
@@ -51,48 +62,50 @@ Linear extrapolation & -- & -- & 0.244 & 1.860 & 5.419 & -- \\
 \end{tabular}
 \end{center}
 
-\textbf{Rollout training is the decisive change.} Stopping on validation rollout error instead of one-step loss gives a small further gain (about 9\% lower $E(30)$) at a cost at one step ($E(1)$ +16\%), and the seed ranges overlap. It also trained \emph{fewer} epochs (best epoch 42 to 83), not more: the rollout score flattens and turns noisy after about 20 epochs while one-step loss keeps falling, so the proposal's ``undertrained'' finding holds for one-step error, not for rollout error. Linear extrapolation is worse than persistence at every step.
+\textbf{Rollout training is the decisive change.} Also stopping on validation rollout error gives about 9\% lower $E(30)$ but 16\% higher $E(1)$, with overlapping seed ranges. It trained \emph{fewer} epochs (best 42 to 83), not more: the rollout score flattens and turns noisy after about 20 epochs while one-step loss keeps falling.
 
-\section*{3. Reliability and a diagnostic}
-\begin{minipage}[t]{0.50\textwidth}\vspace{0pt}
-\textbf{Seeds and intervals.} Five seeds for E0 and K10 long; 2,000 bootstrap resamples of test runs (pooled and per type). Test values are within a few percent of validation. E0 is fragile across seeds ($E(50)$ over every start 3.5 to 11.7); the K10 twins are not (0.207 to 0.229).
-
-\textbf{Diagnostic: rollout vs.\ teacher-forced} (figure). Teacher-forced error is the twin's one-step error at the same moments, so the ratio isolates the cost of feeding back its own predictions. For K10 long the ratio levels off at about \textbf{3.9 after 3 minutes}; for E0 it is 56 at 5 minutes and 124 at 10. The two models' teacher-forced curves are nearly identical: rollout training did not make better one-step predictions, it made predictions that stay stable when fed back.
-
-\textbf{Per fault type the skill horizon hangs on step 1.} K10 long scores 30 on every seed for FLB, LOCA, LOCAC, LR and RW, on 4 of 5 seeds for RI and 3 of 5 for SLBIC, and 0 for the slow faults LLB, SGATR and SGBTR. The zeros come from losing only the first steps, where persistence is nearly perfect. A second number, the \textbf{overtake step} (first step after which the twin wins at every later step), is 1 for 5 types on every seed, 1 to 2 for RI and SLBIC, and \textbf{2 to 4 for SGATR and SGBTR} (SGBTR 3 [2, 5]). For LLB it is 2 on two seeds; on the other three the twin wins from step 3 or 4 until about 8 minutes.
+\section*{3. Reliability, a diagnostic, and fault types}
+\noindent\begin{minipage}[t]{0.49\textwidth}\centering
+\includegraphics[width=\linewidth]{figures/memo_rollout_vs_teacher_forced.png}\\[-2pt]
+\footnotesize (a) Error after a fault: 201 test runs, starts in the first 3 min, mean of 5 seeds.
 \end{minipage}\hfill
-\begin{minipage}[t]{0.48\textwidth}\vspace{0pt}
-\centering
-\includegraphics[width=\linewidth]{figures/rollout_vs_teacher_forced.png}\\
-\footnotesize Test faults, starts in the first 3 min. Solid: rollout (band: seed min to max); dotted: teacher-forced; dashed: persistence; dash-dot: linear extrapolation. Log scale.
+\begin{minipage}[t]{0.49\textwidth}\centering
+\includegraphics[width=\linewidth]{figures/memo_type_heatmap.png}\\[-2pt]
+\footnotesize (b) Rollout-trained twin's error $\div$ persistence's, by fault type (blue: twin better); seed-averaged test runs.
 \end{minipage}
+
+\vspace{4pt}
+\textbf{Seeds and intervals.} Seed spread is the min to max over 5 seeds. Brackets are 95\% intervals from 2,000 resamples of whole test runs, using each run's seed-averaged curve (so E0's 6 [5, 7] differs from its seed mean, 6.4). Test values are within a few percent of validation. E0 is fragile across seeds ($E(50)$ 3.5 to 11.7); K10 long is not (0.207 to 0.229).
+
+\textbf{Diagnostic: rollout vs.\ teacher-forced} (figure a). Teacher-forced error is the twin's one-step error at the same moments, with true inputs a rollout never sees. Both twins' teacher-forced curves are nearly identical, but rollout error is \textbf{3.9 times} teacher-forced for K10 long from 3 minutes on, against 56 at 5 minutes and 124 at 10 for E0: rollout training reduced error accumulation, not one-step error.
+
+\textbf{Fault types} (figure b). The skill horizon counts steps from the start, so losing step 1 scores 0: K10 long scores 30 on every seed for FLB, LOCA, LOCAC, LR and RW, on 4 of 5 for RI and 3 of 5 for SLBIC, and 0 for the slow faults. The \textbf{overtake step} (first step after which the twin wins at every later step) is 1 to 2 for the fast types and 2 to 4 for the slow ones, except on the 3 LLB seeds above.
 
 \section*{4. Error analysis}
 \begin{itemize}
-  \item \textbf{Slow-fault ``failures'' are a one-step floor.} At $k=1$ the twin's error (about 0.035) exceeds persistence's (about 0.021) because the plant barely moves in 10\,s; by 5 minutes the twin has about half the error (0.083 vs.\ 0.131 to 0.156).
-  \item \textbf{Successes vs.\ failures by variable.} In LOCA, two spiky variables (building release rate and leak flow) carry 46\% of squared error at $k=10$. In SGATR and LLB the largest share is pressurizer heater power (38\% and 16\%), and the twin moves variables that are constant in those faults (break and leak flows, building pressure), likely motion learned from other fault types.
-  \item \textbf{Events.} Of 535 true reactor trips (runs $\times$ seeds), K10 long predicts 96\% (E0 90\%), 80\% within 10\,s (E0 61\%), and invents a trip in 6\% of non-trip runs (E0 59\%). SLBIC trips come a median 15\,s late.
-  \item \textbf{Physical consistency.} Loop B should equal loop A (or twice it for flows). The twin's loop disagreement is 30 to 80\% of its loop-B error and grows with $k$: it learned the pairing approximately, not as a rule.
-  \item \textbf{Normal operation.} $H_\varepsilon$ at $\varepsilon = 0.2$ (steps with error $\le 0.2$): K10 long 59 to 75 steps (10 to 12 min), the proposal's longer-trained faults-only control 92, persistence 180 (the full 30 min). The best fault model is not the best normal model.
+  \item \textbf{Successes vs.\ failures by variable.} In LOCA, two spiky variables (building release rate and leak flow) carry 46\% of squared error at $k=10$. In SGATR and LLB the largest share is pressurizer heater power (38\% and 16\%), and the twin moves variables that are constant there (break and leak flows), likely learned from other faults.
+  \item \textbf{Reactor trips.} A trip is the first step with core power below 20\%, in one 10-minute rollout per test run from onset (107 trip and 94 non-trip runs, $\times$\,5 seeds). K10 long detects 96\% of true trips (E0 90\%), times 80\% of all true trips within 10\,s (E0 61\%), and adds a false trip in 6\% of non-trip runs (E0 59\%). SLBIC trips come a median 15\,s late.
+  \item \textbf{Physical consistency.} PCTRAN lumps two of the plant's three loops into loop B (inferred from the data), so in symmetric faults the data keep $B = 2A$ for flows and SG heat removal and $B = A$ for temperatures, SG pressure and level. The twin's median loop gap $|\hat B - r\hat A|$ is 30 to 80\% of its median error on B ($\sigma_B$ units, $k = 10$ and 30) and grows with $k$: the pairing is learned only approximately.
+  \item \textbf{Normal operation.} $H_\varepsilon$ at $\varepsilon = 0.2$ (steps with error $\le 0.2$): K10 long 59 to 75 steps, longer-trained faults-only control 92, persistence 180 (30 min): the best fault model is not the best normal model.
 \end{itemize}
 
 \section*{5. Limitations: what the evidence cannot establish}
-(1) \textbf{Generalization to unseen severities:} severities are interleaved between train and test, which is optimistic; the held-out severity test has not been run. (2) \textbf{Ranking the K10 twins:} both hit the 30- and 60-step caps. (3) \textbf{Metric sensitivity:} per-type skill depends on near-ties at $k=1$; for LLB, 3 of 5 seeds fall behind persistence again after about 8 minutes (separate check on the saved models). (4) Per-type intervals rest on 17 to 22 test runs; the proposal twin has 3 seeds and the normal-operation control 1. (5) All data are simulated for one plant; nothing here tests transfer to a real plant.
+(1) \textbf{Generalization to unseen severities:} severities are interleaved between train and test, which is optimistic; the held-out severity test has not been run. (2) \textbf{Ranking the K10 twins:} both hit the 30- and 60-step caps. (3) \textbf{Metric sensitivity:} per-type skill depends on near-ties at $k=1$ (the LLB detail is from a separate check). (4) Per-type intervals rest on 17 to 22 test runs; the proposal twin has 3 seeds and the normal-operation control 1. (5) All data are simulated for one plant; nothing here tests transfer to a real plant.
 
 \section*{6. Remaining experiments (in priority order) and paper outline}
+\textbf{Two research questions for the paper.} RQ1 is the question in Section 1, which asks whether the twin beats a naive guess. RQ2 asks whether it is accurate enough to trust: \emph{In the first minutes of a fault, how long does the twin stay within a fixed tolerance on the variables an operator acts on (e.g., core power, pressurizer pressure and level, SG level)?}
 \begin{enumerate}
   \item \textbf{Held-out severity split} (train on low and middle severities, test on the highest): the largest threat to the claim.
   \item \textbf{Normal operation:} train with the ramps in the training data and more seeds; report $H_\varepsilon$ with an $\varepsilon$ sweep.
-  \item \textbf{Longer rollouts} (to 30 min) to separate the K10 variants; then $K = 20$ and log scaling with $K = 10$.
-  \item \textbf{Input window sweep} ($W$ = 1, 5, 10, 30), the input comparison in the research question; then the 8 fault-during-ramp runs.
+  \item \textbf{Longer rollouts} (to 30 min) to separate the K10 variants; then the \textbf{input window sweep} ($W$ = 1, 5, 10, 30).
 \end{enumerate}
-\textbf{Paper (target NPIC\&HMIT 2027).} Main claim: \emph{rollout training turns a one-step plant twin that lasts one minute into one that beats persistence for the first 5 to 10 minutes of a fault, but persistence remains hard to beat in normal operation.} Sections: introduction and gap; data and twin; evaluation (skill horizon, overtake step, $H_\varepsilon$); results; error analysis; limitations. Central figures: (F1) error vs.\ steps ahead for rollout, teacher-forced, persistence and linear (figure above); (F2) skill horizon and overtake step by fault type with intervals; (F3) normal-ramp error curves and $H_\varepsilon$; (F4) LOCA vs.\ SGATR example trajectories. Table 1 is the comparison table above.
+\textbf{Paper (target NPIC\&HMIT 2027).} Main claim: \emph{rollout training turns a one-step plant twin that lasts one minute into one that beats persistence for the first 5 to 10 minutes of a fault, but persistence remains hard to beat in normal operation.} Central figures: (F1) figure a; (F2) figure b with intervals; (F3) normal-ramp error and $H_\varepsilon$; (F4) LOCA vs.\ SGATR trajectories; Table 1 above.
 
 \section*{7. Feedback question}
-Persistence wins in normal operation because the plant barely moves, and any learned model pays a one-step error that persistence does not. \textbf{Should the final paper claim faults only and report normal operation as a measured negative result, or should the remaining weeks go to a normal-operation twin} (ramps in training, judged by $H_\varepsilon$ against a fixed tolerance) even if it delays the held-out severity test?
+On these ramps, persistence wins because the plant barely moves in 10\,s. \textbf{Should the final paper claim faults only and report normal operation as a measured negative result, or should the remaining weeks go to a normal-operation twin} (ramps in training, judged by $H_\varepsilon$ against a fixed tolerance) even if it delays the held-out severity test?
 
 \section*{AI-use and verification statement}
-I used Claude (Claude Code) to plan the experiments, build and test the Update 2 notebook and manage my Git repo. Every number here comes from the saved notebook outputs (one detail, marked, from a separate check on the same saved models), and the analysis is based on those outputs.
+I used Claude (Claude Code) to help plan the experiments, build and test the Update 2 notebook and manage my Git repo. Results come from the saved notebook outputs (one detail, marked, from a separate check on the same saved models), and the analysis is based on those outputs.
 
 {\footnotesize
 \setlength{\bibsep}{0pt}
