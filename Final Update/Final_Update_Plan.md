@@ -148,7 +148,21 @@ Every choice is made on the **validation** runs of the interleaved split. The he
 
 **Question:** in the first minutes of a fault, how long does the twin stay within a fixed tolerance on the variables an operator acts on (e.g., core power, pressurizer pressure and level, SG level)? RQ1 = beats persistence (relative); RQ2 = accurate enough to trust (absolute).
 
-- **George chooses the variables (about 6 to 8) and the tolerances.** Ask before building; do not pick them yourself.
+- **Variables and tolerances: decided 2026-12-05 (George)**, sourced from 3-loop Westinghouse FSAR Chapter 15 initial-condition allowances (the "operational band"). Sources in `Literature/Annotated_Bibliography.md`, section "Operator-variable tolerances (RQ2)".
+
+  | Variable | Tolerance | Source |
+  |---|---|---|
+  | PWR, core thermal power (%) | ±2 % | [VCSummer2022FSAR15] 15.1.2.2 calorimetric error; [NRC2021NUREG1431v1] SR 3.3.1.2 (+2% RTP) |
+  | P, RCS pressure (bar) | ±4.5 bar | [VCSummer2022FSAR15] +54/-65 psi (larger side, 65 psi = 4.48 bar) |
+  | LVPZ, pressurizer level (%) | ±5 % | [BVPS2_2022FSAR15] 15.2.8.2 nominal + 7% error |
+  | TAVG (°C) | ±2.2 °C | [BVPS2_2022FSAR15] 15.0.3.2, 4°F |
+  | SCMA, subcooling margin (°C) | ±3 °C | Derived: root-sum-square of the P tolerance through the Tsat slope (about 0.52 °C/bar, so 2.3 °C) and the Tavg tolerance (2.2 °C) = 3.2 °C |
+  | NSGA and NSGB, SG narrow-range level (%) | ±5 % | [BVPS2_2022FSAR15] +7 / -10.3%; [SCE1992SONGS1] allowed 2% (strict) |
+  | PSGA, SG A pressure (bar) | ±2 bar | [SCE1992SONGS1] allowed deviation 30 psig (2.1 bar) |
+  | HPI start (WHPI > 0) and reactor trip timing | ±10 s | One NPPAD sample; no regulatory number (state this) |
+
+  - **Strict band (secondary test):** ANSI/ANS-3.5 simulator fidelity, 1% of instrument loop range (power, Tavg, RCS and SG pressure, pressurizer level) or 2% (SG level) [ANS1991draft; NRC2011RG1149]. Needs assumed spans (state them). The ANS numbers come from a draft copy and quoting documents; get the published 2009 edition through the ISU library before citing.
+  - ANS-3.5 and the FSAR allowances are steady-state criteria; applying them during transients is our adaptation, and the paper must say so.
 - Uses the final configuration's saved models on the v1 test runs (inference only, CPU is fine, like `Update 2/figures_src/type_curves.py`). Same starts (first 3 min after onset).
 - **Report:**
   - Error in physical units per chosen variable vs k.
