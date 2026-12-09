@@ -1,0 +1,9 @@
+source,model,seeds,H_0.2 mean,min,max
+Proposal,baseline,1,8.0,8.0,8.0
+Proposal,rollout-trained K=10,1,61.0,61.0,61.0
+Proposal,control (faults only),1,92.0,92.0,92.0
+Proposal,fine-tuned with 3 ramps (unseen ramp),1,91.0,91.0,91.0
+Proposal,persistence,1,180.0,180.0,180.0
+Update 2,K10 long,5,66.8,59.0,75.0
+Final Update,final twin (W5_K20),5,111.8,93.0,130.0
+Final Update,persistence (padded),0,180.0,,

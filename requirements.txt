@@ -1,0 +1,13 @@
+# Pinned versions of the packages the notebooks import, from the environment that ran the Final Update
+# (virginia, Python 3.14.4, NVIDIA RTX 4070, CUDA 13.2). Full freeze: Final Update/requirements-virginia-freeze.txt
+# For a CPU-only or other-CUDA machine, install torch from https://pytorch.org for your platform first.
+torch==2.15.0
+numpy==2.5.4
+pandas==3.1.1
+matplotlib==3.11.2
+pillow==13.0.0
+# Running notebooks headless (jupyter nbconvert --execute) or in Jupyter/VS Code
+nbconvert==7.17.2
+nbclient==0.11.0
+nbformat==5.11.1
+ipykernel==7.4.0

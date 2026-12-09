@@ -1,0 +1,4021 @@
+model,seed,type,severity,event,true step,twin step,timing error
+E0 baseline,42,FLB,1,reactor trip,,,
+E0 baseline,42,FLB,1,HPI start,,,
+E0 baseline,42,FLB,6,reactor trip,,,
+E0 baseline,42,FLB,6,HPI start,,,
+E0 baseline,42,FLB,11,reactor trip,54.0,,
+E0 baseline,42,FLB,11,HPI start,53.0,,
+E0 baseline,42,FLB,16,reactor trip,37.0,,
+E0 baseline,42,FLB,16,HPI start,36.0,,
+E0 baseline,42,FLB,21,reactor trip,28.0,28.0,0.0
+E0 baseline,42,FLB,21,HPI start,28.0,31.0,3.0
+E0 baseline,42,FLB,26,reactor trip,23.0,23.0,0.0
+E0 baseline,42,FLB,26,HPI start,22.0,21.0,-1.0
+E0 baseline,42,FLB,31,reactor trip,19.0,22.0,3.0
+E0 baseline,42,FLB,31,HPI start,19.0,21.0,2.0
+E0 baseline,42,FLB,36,reactor trip,17.0,21.0,4.0
+E0 baseline,42,FLB,36,HPI start,16.0,21.0,5.0
+E0 baseline,42,FLB,41,reactor trip,15.0,21.0,6.0
+E0 baseline,42,FLB,41,HPI start,14.0,19.0,5.0
+E0 baseline,42,FLB,46,reactor trip,13.0,21.0,8.0
+E0 baseline,42,FLB,46,HPI start,13.0,17.0,4.0
+E0 baseline,42,FLB,51,reactor trip,12.0,20.0,8.0
+E0 baseline,42,FLB,51,HPI start,11.0,16.0,5.0
+E0 baseline,42,FLB,56,reactor trip,11.0,20.0,9.0
+E0 baseline,42,FLB,56,HPI start,10.0,15.0,5.0
+E0 baseline,42,FLB,61,reactor trip,10.0,17.0,7.0
+E0 baseline,42,FLB,61,HPI start,10.0,14.0,4.0
+E0 baseline,42,FLB,66,reactor trip,10.0,15.0,5.0
+E0 baseline,42,FLB,66,HPI start,9.0,12.0,3.0
+E0 baseline,42,FLB,71,reactor trip,9.0,15.0,6.0
+E0 baseline,42,FLB,71,HPI start,8.0,12.0,4.0
+E0 baseline,42,FLB,76,reactor trip,8.0,14.0,6.0
+E0 baseline,42,FLB,76,HPI start,8.0,11.0,3.0
+E0 baseline,42,FLB,81,reactor trip,8.0,12.0,4.0
+E0 baseline,42,FLB,81,HPI start,7.0,10.0,3.0
+E0 baseline,42,FLB,86,reactor trip,8.0,12.0,4.0
+E0 baseline,42,FLB,86,HPI start,7.0,9.0,2.0
+E0 baseline,42,FLB,91,reactor trip,7.0,11.0,4.0
+E0 baseline,42,FLB,91,HPI start,6.0,8.0,2.0
+E0 baseline,42,FLB,96,reactor trip,7.0,9.0,2.0
+E0 baseline,42,FLB,96,HPI start,6.0,8.0,2.0
+E0 baseline,42,LLB,1,reactor trip,,,
+E0 baseline,42,LLB,1,HPI start,,,
+E0 baseline,42,LLB,6,reactor trip,,,
+E0 baseline,42,LLB,6,HPI start,,,
+E0 baseline,42,LLB,11,reactor trip,,,
+E0 baseline,42,LLB,11,HPI start,,,
+E0 baseline,42,LLB,16,reactor trip,,,
+E0 baseline,42,LLB,16,HPI start,,,
+E0 baseline,42,LLB,21,reactor trip,,,
+E0 baseline,42,LLB,21,HPI start,,,
+E0 baseline,42,LLB,26,reactor trip,,,
+E0 baseline,42,LLB,26,HPI start,,,
+E0 baseline,42,LLB,31,reactor trip,,,
+E0 baseline,42,LLB,31,HPI start,,,
+E0 baseline,42,LLB,36,reactor trip,,,
+E0 baseline,42,LLB,36,HPI start,,,
+E0 baseline,42,LLB,41,reactor trip,,,
+E0 baseline,42,LLB,41,HPI start,,,
+E0 baseline,42,LLB,46,reactor trip,,,
+E0 baseline,42,LLB,46,HPI start,,,
+E0 baseline,42,LLB,51,reactor trip,,,
+E0 baseline,42,LLB,51,HPI start,,,
+E0 baseline,42,LLB,56,reactor trip,,,
+E0 baseline,42,LLB,56,HPI start,,,
+E0 baseline,42,LLB,61,reactor trip,,,
+E0 baseline,42,LLB,61,HPI start,,50.0,
+E0 baseline,42,LLB,66,reactor trip,,,
+E0 baseline,42,LLB,66,HPI start,,,
+E0 baseline,42,LLB,71,reactor trip,,,
+E0 baseline,42,LLB,71,HPI start,,,
+E0 baseline,42,LLB,76,reactor trip,,,
+E0 baseline,42,LLB,76,HPI start,,,
+E0 baseline,42,LLB,81,reactor trip,,,
+E0 baseline,42,LLB,81,HPI start,,,
+E0 baseline,42,LLB,86,reactor trip,,59.0,
+E0 baseline,42,LLB,86,HPI start,,48.0,
+E0 baseline,42,LLB,91,reactor trip,,,
+E0 baseline,42,LLB,91,HPI start,,51.0,
+E0 baseline,42,LLB,96,reactor trip,,,
+E0 baseline,42,LLB,96,HPI start,,,
+E0 baseline,42,LLB,101,reactor trip,,,
+E0 baseline,42,LLB,101,HPI start,,,
+E0 baseline,42,LOCA,1,reactor trip,,15.0,
+E0 baseline,42,LOCA,1,HPI start,,14.0,
+E0 baseline,42,LOCA,6,reactor trip,24.0,11.0,-13.0
+E0 baseline,42,LOCA,6,HPI start,25.0,11.0,-14.0
+E0 baseline,42,LOCA,11,reactor trip,11.0,8.0,-3.0
+E0 baseline,42,LOCA,11,HPI start,12.0,8.0,-4.0
+E0 baseline,42,LOCA,16,reactor trip,7.0,8.0,1.0
+E0 baseline,42,LOCA,16,HPI start,8.0,7.0,-1.0
+E0 baseline,42,LOCA,21,reactor trip,6.0,6.0,0.0
+E0 baseline,42,LOCA,21,HPI start,6.0,5.0,-1.0
+E0 baseline,42,LOCA,26,reactor trip,5.0,5.0,0.0
+E0 baseline,42,LOCA,26,HPI start,5.0,5.0,0.0
+E0 baseline,42,LOCA,31,reactor trip,4.0,4.0,0.0
+E0 baseline,42,LOCA,31,HPI start,4.0,4.0,0.0
+E0 baseline,42,LOCA,36,reactor trip,4.0,7.0,3.0
+E0 baseline,42,LOCA,36,HPI start,4.0,4.0,0.0
+E0 baseline,42,LOCA,41,reactor trip,3.0,4.0,1.0
+E0 baseline,42,LOCA,41,HPI start,3.0,4.0,1.0
+E0 baseline,42,LOCA,46,reactor trip,3.0,3.0,0.0
+E0 baseline,42,LOCA,46,HPI start,3.0,3.0,0.0
+E0 baseline,42,LOCA,51,reactor trip,3.0,3.0,0.0
+E0 baseline,42,LOCA,51,HPI start,3.0,3.0,0.0
+E0 baseline,42,LOCA,56,reactor trip,3.0,4.0,1.0
+E0 baseline,42,LOCA,56,HPI start,3.0,3.0,0.0
+E0 baseline,42,LOCA,61,reactor trip,2.0,3.0,1.0
+E0 baseline,42,LOCA,61,HPI start,2.0,2.0,0.0
+E0 baseline,42,LOCA,66,reactor trip,2.0,2.0,0.0
+E0 baseline,42,LOCA,66,HPI start,2.0,2.0,0.0
+E0 baseline,42,LOCA,71,reactor trip,2.0,2.0,0.0
+E0 baseline,42,LOCA,71,HPI start,2.0,2.0,0.0
+E0 baseline,42,LOCA,76,reactor trip,2.0,2.0,0.0
+E0 baseline,42,LOCA,76,HPI start,2.0,2.0,0.0
+E0 baseline,42,LOCA,81,reactor trip,2.0,2.0,0.0
+E0 baseline,42,LOCA,81,HPI start,2.0,2.0,0.0
+E0 baseline,42,LOCA,86,reactor trip,2.0,2.0,0.0
+E0 baseline,42,LOCA,86,HPI start,2.0,2.0,0.0
+E0 baseline,42,LOCA,91,reactor trip,2.0,2.0,0.0
+E0 baseline,42,LOCA,91,HPI start,2.0,2.0,0.0
+E0 baseline,42,LOCA,96,reactor trip,2.0,2.0,0.0
+E0 baseline,42,LOCA,96,HPI start,2.0,2.0,0.0
+E0 baseline,42,LOCAC,1,reactor trip,,,
+E0 baseline,42,LOCAC,1,HPI start,,,
+E0 baseline,42,LOCAC,6,reactor trip,24.0,,
+E0 baseline,42,LOCAC,6,HPI start,25.0,,
+E0 baseline,42,LOCAC,11,reactor trip,11.0,,
+E0 baseline,42,LOCAC,11,HPI start,12.0,,
+E0 baseline,42,LOCAC,16,reactor trip,8.0,10.0,2.0
+E0 baseline,42,LOCAC,16,HPI start,8.0,9.0,1.0
+E0 baseline,42,LOCAC,21,reactor trip,6.0,7.0,1.0
+E0 baseline,42,LOCAC,21,HPI start,6.0,7.0,1.0
+E0 baseline,42,LOCAC,27,reactor trip,5.0,5.0,0.0
+E0 baseline,42,LOCAC,27,HPI start,5.0,5.0,0.0
+E0 baseline,42,LOCAC,33,reactor trip,4.0,4.0,0.0
+E0 baseline,42,LOCAC,33,HPI start,4.0,4.0,0.0
+E0 baseline,42,LOCAC,38,reactor trip,3.0,4.0,1.0
+E0 baseline,42,LOCAC,38,HPI start,4.0,4.0,0.0
+E0 baseline,42,LOCAC,43,reactor trip,3.0,3.0,0.0
+E0 baseline,42,LOCAC,43,HPI start,3.0,3.0,0.0
+E0 baseline,42,LOCAC,48,reactor trip,3.0,3.0,0.0
+E0 baseline,42,LOCAC,48,HPI start,3.0,3.0,0.0
+E0 baseline,42,LOCAC,53,reactor trip,3.0,4.0,1.0
+E0 baseline,42,LOCAC,53,HPI start,3.0,3.0,0.0
+E0 baseline,42,LOCAC,58,reactor trip,3.0,3.0,0.0
+E0 baseline,42,LOCAC,58,HPI start,3.0,3.0,0.0
+E0 baseline,42,LOCAC,63,reactor trip,2.0,2.0,0.0
+E0 baseline,42,LOCAC,63,HPI start,2.0,2.0,0.0
+E0 baseline,42,LOCAC,68,reactor trip,2.0,2.0,0.0
+E0 baseline,42,LOCAC,68,HPI start,2.0,2.0,0.0
+E0 baseline,42,LOCAC,73,reactor trip,2.0,2.0,0.0
+E0 baseline,42,LOCAC,73,HPI start,2.0,2.0,0.0
+E0 baseline,42,LOCAC,78,reactor trip,2.0,2.0,0.0
+E0 baseline,42,LOCAC,78,HPI start,2.0,2.0,0.0
+E0 baseline,42,LOCAC,83,reactor trip,2.0,2.0,0.0
+E0 baseline,42,LOCAC,83,HPI start,2.0,2.0,0.0
+E0 baseline,42,LOCAC,88,reactor trip,2.0,2.0,0.0
+E0 baseline,42,LOCAC,88,HPI start,2.0,2.0,0.0
+E0 baseline,42,LOCAC,93,reactor trip,2.0,2.0,0.0
+E0 baseline,42,LOCAC,93,HPI start,2.0,2.0,0.0
+E0 baseline,42,LOCAC,98,reactor trip,2.0,2.0,0.0
+E0 baseline,42,LOCAC,98,HPI start,2.0,2.0,0.0
+E0 baseline,42,LR,1,reactor trip,,,
+E0 baseline,42,LR,1,HPI start,,,
+E0 baseline,42,LR,6,reactor trip,,,
+E0 baseline,42,LR,6,HPI start,,,
+E0 baseline,42,LR,11,reactor trip,,,
+E0 baseline,42,LR,11,HPI start,,,
+E0 baseline,42,LR,16,reactor trip,,,
+E0 baseline,42,LR,16,HPI start,,,
+E0 baseline,42,LR,21,reactor trip,,,
+E0 baseline,42,LR,21,HPI start,,,
+E0 baseline,42,LR,26,reactor trip,,,
+E0 baseline,42,LR,26,HPI start,,,
+E0 baseline,42,LR,31,reactor trip,,17.0,
+E0 baseline,42,LR,31,HPI start,,18.0,
+E0 baseline,42,LR,36,reactor trip,,16.0,
+E0 baseline,42,LR,36,HPI start,,15.0,
+E0 baseline,42,LR,41,reactor trip,,17.0,
+E0 baseline,42,LR,41,HPI start,,13.0,
+E0 baseline,42,LR,46,reactor trip,,16.0,
+E0 baseline,42,LR,46,HPI start,,12.0,
+E0 baseline,42,LR,51,reactor trip,,16.0,
+E0 baseline,42,LR,51,HPI start,,12.0,
+E0 baseline,42,LR,56,reactor trip,,15.0,
+E0 baseline,42,LR,56,HPI start,,11.0,
+E0 baseline,42,LR,61,reactor trip,,,
+E0 baseline,42,LR,61,HPI start,,,
+E0 baseline,42,LR,66,reactor trip,,,
+E0 baseline,42,LR,66,HPI start,,4.0,
+E0 baseline,42,LR,71,reactor trip,,10.0,
+E0 baseline,42,LR,71,HPI start,,4.0,
+E0 baseline,42,LR,76,reactor trip,,10.0,
+E0 baseline,42,LR,76,HPI start,,3.0,
+E0 baseline,42,LR,81,reactor trip,,11.0,
+E0 baseline,42,LR,81,HPI start,,2.0,
+E0 baseline,42,LR,86,reactor trip,,11.0,
+E0 baseline,42,LR,86,HPI start,,17.0,
+E0 baseline,42,LR,91,reactor trip,,4.0,
+E0 baseline,42,LR,91,HPI start,,16.0,
+E0 baseline,42,LR,96,reactor trip,,15.0,
+E0 baseline,42,LR,96,HPI start,,12.0,
+E0 baseline,42,RI,-82,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RI,-82,HPI start,2.0,3.0,1.0
+E0 baseline,42,RI,-77,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RI,-77,HPI start,3.0,3.0,0.0
+E0 baseline,42,RI,-72,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RI,-72,HPI start,3.0,3.0,0.0
+E0 baseline,42,RI,-67,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RI,-67,HPI start,3.0,3.0,0.0
+E0 baseline,42,RI,-62,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RI,-62,HPI start,3.0,3.0,0.0
+E0 baseline,42,RI,-57,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RI,-57,HPI start,3.0,3.0,0.0
+E0 baseline,42,RI,-52,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RI,-52,HPI start,3.0,3.0,0.0
+E0 baseline,42,RI,-47,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RI,-47,HPI start,4.0,3.0,-1.0
+E0 baseline,42,RI,-42,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RI,-42,HPI start,,5.0,
+E0 baseline,42,RI,-37,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RI,-37,HPI start,,5.0,
+E0 baseline,42,RI,-32,reactor trip,1.0,6.0,5.0
+E0 baseline,42,RI,-32,HPI start,,7.0,
+E0 baseline,42,RI,-27,reactor trip,,9.0,
+E0 baseline,42,RI,-27,HPI start,,9.0,
+E0 baseline,42,RI,-22,reactor trip,,2.0,
+E0 baseline,42,RI,-22,HPI start,,2.0,
+E0 baseline,42,RI,-17,reactor trip,,29.0,
+E0 baseline,42,RI,-17,HPI start,,,
+E0 baseline,42,RI,-12,reactor trip,59.0,,
+E0 baseline,42,RI,-12,HPI start,,,
+E0 baseline,42,RI,-7,reactor trip,,16.0,
+E0 baseline,42,RI,-7,HPI start,,8.0,
+E0 baseline,42,RI,-2,reactor trip,49.0,13.0,-36.0
+E0 baseline,42,RI,-2,HPI start,,8.0,
+E0 baseline,42,RW,1,reactor trip,30.0,19.0,-11.0
+E0 baseline,42,RW,1,HPI start,,14.0,
+E0 baseline,42,RW,6,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RW,6,HPI start,7.0,6.0,-1.0
+E0 baseline,42,RW,11,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RW,11,HPI start,7.0,6.0,-1.0
+E0 baseline,42,RW,16,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RW,16,HPI start,7.0,6.0,-1.0
+E0 baseline,42,RW,21,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RW,21,HPI start,6.0,6.0,0.0
+E0 baseline,42,RW,26,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RW,26,HPI start,6.0,6.0,0.0
+E0 baseline,42,RW,31,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RW,31,HPI start,6.0,6.0,0.0
+E0 baseline,42,RW,36,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RW,36,HPI start,7.0,6.0,-1.0
+E0 baseline,42,RW,41,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RW,41,HPI start,7.0,6.0,-1.0
+E0 baseline,42,RW,46,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RW,46,HPI start,7.0,6.0,-1.0
+E0 baseline,42,RW,51,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RW,51,HPI start,7.0,6.0,-1.0
+E0 baseline,42,RW,56,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RW,56,HPI start,6.0,6.0,0.0
+E0 baseline,42,RW,61,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RW,61,HPI start,6.0,6.0,0.0
+E0 baseline,42,RW,66,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RW,66,HPI start,6.0,6.0,0.0
+E0 baseline,42,RW,71,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RW,71,HPI start,6.0,6.0,0.0
+E0 baseline,42,RW,76,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RW,76,HPI start,6.0,6.0,0.0
+E0 baseline,42,RW,81,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RW,81,HPI start,6.0,6.0,0.0
+E0 baseline,42,RW,86,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RW,86,HPI start,6.0,6.0,0.0
+E0 baseline,42,RW,91,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RW,91,HPI start,6.0,6.0,0.0
+E0 baseline,42,RW,96,reactor trip,1.0,1.0,0.0
+E0 baseline,42,RW,96,HPI start,6.0,6.0,0.0
+E0 baseline,42,SGATR,1,reactor trip,,,
+E0 baseline,42,SGATR,1,HPI start,,,
+E0 baseline,42,SGATR,6,reactor trip,,24.0,
+E0 baseline,42,SGATR,6,HPI start,,25.0,
+E0 baseline,42,SGATR,11,reactor trip,,21.0,
+E0 baseline,42,SGATR,11,HPI start,,15.0,
+E0 baseline,42,SGATR,16,reactor trip,,21.0,
+E0 baseline,42,SGATR,16,HPI start,,14.0,
+E0 baseline,42,SGATR,21,reactor trip,,21.0,
+E0 baseline,42,SGATR,21,HPI start,,14.0,
+E0 baseline,42,SGATR,26,reactor trip,,28.0,
+E0 baseline,42,SGATR,26,HPI start,,14.0,
+E0 baseline,42,SGATR,31,reactor trip,,,
+E0 baseline,42,SGATR,31,HPI start,,,
+E0 baseline,42,SGATR,36,reactor trip,,,
+E0 baseline,42,SGATR,36,HPI start,,,
+E0 baseline,42,SGATR,41,reactor trip,,,
+E0 baseline,42,SGATR,41,HPI start,,,
+E0 baseline,42,SGATR,46,reactor trip,,,
+E0 baseline,42,SGATR,46,HPI start,,,
+E0 baseline,42,SGATR,51,reactor trip,,,
+E0 baseline,42,SGATR,51,HPI start,,7.0,
+E0 baseline,42,SGATR,56,reactor trip,,,
+E0 baseline,42,SGATR,56,HPI start,,6.0,
+E0 baseline,42,SGATR,61,reactor trip,,,
+E0 baseline,42,SGATR,61,HPI start,,5.0,
+E0 baseline,42,SGATR,66,reactor trip,,,
+E0 baseline,42,SGATR,66,HPI start,,5.0,
+E0 baseline,42,SGATR,71,reactor trip,,,
+E0 baseline,42,SGATR,71,HPI start,,5.0,
+E0 baseline,42,SGATR,76,reactor trip,,,
+E0 baseline,42,SGATR,76,HPI start,,5.0,
+E0 baseline,42,SGATR,81,reactor trip,,,
+E0 baseline,42,SGATR,81,HPI start,,4.0,
+E0 baseline,42,SGATR,86,reactor trip,,44.0,
+E0 baseline,42,SGATR,86,HPI start,,4.0,
+E0 baseline,42,SGATR,91,reactor trip,,,
+E0 baseline,42,SGATR,91,HPI start,,4.0,
+E0 baseline,42,SGATR,96,reactor trip,,53.0,
+E0 baseline,42,SGATR,96,HPI start,,4.0,
+E0 baseline,42,SGBTR,1,reactor trip,,,
+E0 baseline,42,SGBTR,1,HPI start,,,
+E0 baseline,42,SGBTR,6,reactor trip,,,
+E0 baseline,42,SGBTR,6,HPI start,,,
+E0 baseline,42,SGBTR,11,reactor trip,,22.0,
+E0 baseline,42,SGBTR,11,HPI start,,16.0,
+E0 baseline,42,SGBTR,16,reactor trip,,21.0,
+E0 baseline,42,SGBTR,16,HPI start,,15.0,
+E0 baseline,42,SGBTR,21,reactor trip,,22.0,
+E0 baseline,42,SGBTR,21,HPI start,,15.0,
+E0 baseline,42,SGBTR,26,reactor trip,,25.0,
+E0 baseline,42,SGBTR,26,HPI start,,15.0,
+E0 baseline,42,SGBTR,31,reactor trip,,,
+E0 baseline,42,SGBTR,31,HPI start,,,
+E0 baseline,42,SGBTR,36,reactor trip,,,
+E0 baseline,42,SGBTR,36,HPI start,,,
+E0 baseline,42,SGBTR,41,reactor trip,,,
+E0 baseline,42,SGBTR,41,HPI start,,,
+E0 baseline,42,SGBTR,46,reactor trip,,,
+E0 baseline,42,SGBTR,46,HPI start,,,
+E0 baseline,42,SGBTR,51,reactor trip,,,
+E0 baseline,42,SGBTR,51,HPI start,,,
+E0 baseline,42,SGBTR,56,reactor trip,,,
+E0 baseline,42,SGBTR,56,HPI start,,,
+E0 baseline,42,SGBTR,61,reactor trip,,,
+E0 baseline,42,SGBTR,61,HPI start,,,
+E0 baseline,42,SGBTR,66,reactor trip,,,
+E0 baseline,42,SGBTR,66,HPI start,,,
+E0 baseline,42,SGBTR,71,reactor trip,,,
+E0 baseline,42,SGBTR,71,HPI start,,,
+E0 baseline,42,SGBTR,76,reactor trip,,,
+E0 baseline,42,SGBTR,76,HPI start,,14.0,
+E0 baseline,42,SGBTR,81,reactor trip,,38.0,
+E0 baseline,42,SGBTR,81,HPI start,,13.0,
+E0 baseline,42,SGBTR,86,reactor trip,,35.0,
+E0 baseline,42,SGBTR,86,HPI start,,13.0,
+E0 baseline,42,SGBTR,91,reactor trip,,49.0,
+E0 baseline,42,SGBTR,91,HPI start,,13.0,
+E0 baseline,42,SGBTR,96,reactor trip,,44.0,
+E0 baseline,42,SGBTR,96,HPI start,,13.0,
+E0 baseline,42,SGBTR,101,reactor trip,58.0,48.0,-10.0
+E0 baseline,42,SGBTR,101,HPI start,59.0,12.0,-47.0
+E0 baseline,42,SGBTR,106,reactor trip,53.0,39.0,-14.0
+E0 baseline,42,SGBTR,106,HPI start,54.0,12.0,-42.0
+E0 baseline,42,SLBIC,1,reactor trip,,,
+E0 baseline,42,SLBIC,1,HPI start,,,
+E0 baseline,42,SLBIC,6,reactor trip,,,
+E0 baseline,42,SLBIC,6,HPI start,,,
+E0 baseline,42,SLBIC,11,reactor trip,,,
+E0 baseline,42,SLBIC,11,HPI start,,,
+E0 baseline,42,SLBIC,16,reactor trip,,,
+E0 baseline,42,SLBIC,16,HPI start,,,
+E0 baseline,42,SLBIC,21,reactor trip,,,
+E0 baseline,42,SLBIC,21,HPI start,,,
+E0 baseline,42,SLBIC,26,reactor trip,37.0,,
+E0 baseline,42,SLBIC,26,HPI start,36.0,,
+E0 baseline,42,SLBIC,31,reactor trip,31.0,,
+E0 baseline,42,SLBIC,31,HPI start,30.0,,
+E0 baseline,42,SLBIC,36,reactor trip,27.0,,
+E0 baseline,42,SLBIC,36,HPI start,26.0,,
+E0 baseline,42,SLBIC,41,reactor trip,24.0,,
+E0 baseline,42,SLBIC,41,HPI start,23.0,,
+E0 baseline,42,SLBIC,46,reactor trip,21.0,52.0,31.0
+E0 baseline,42,SLBIC,46,HPI start,21.0,44.0,23.0
+E0 baseline,42,SLBIC,51,reactor trip,19.0,,
+E0 baseline,42,SLBIC,51,HPI start,19.0,,
+E0 baseline,42,SLBIC,56,reactor trip,18.0,,
+E0 baseline,42,SLBIC,56,HPI start,17.0,,
+E0 baseline,42,SLBIC,61,reactor trip,16.0,,
+E0 baseline,42,SLBIC,61,HPI start,16.0,,
+E0 baseline,42,SLBIC,66,reactor trip,15.0,,
+E0 baseline,42,SLBIC,66,HPI start,15.0,,
+E0 baseline,42,SLBIC,71,reactor trip,14.0,,
+E0 baseline,42,SLBIC,71,HPI start,14.0,,
+E0 baseline,42,SLBIC,76,reactor trip,14.0,,
+E0 baseline,42,SLBIC,76,HPI start,13.0,,
+E0 baseline,42,SLBIC,81,reactor trip,13.0,,
+E0 baseline,42,SLBIC,81,HPI start,12.0,,
+E0 baseline,42,SLBIC,86,reactor trip,12.0,,
+E0 baseline,42,SLBIC,86,HPI start,11.0,,
+E0 baseline,42,SLBIC,91,reactor trip,12.0,,
+E0 baseline,42,SLBIC,91,HPI start,11.0,,
+E0 baseline,42,SLBIC,96,reactor trip,11.0,,
+E0 baseline,42,SLBIC,96,HPI start,10.0,,
+E0 baseline,42,SLBIC,101,reactor trip,11.0,,
+E0 baseline,42,SLBIC,101,HPI start,10.0,,
+E0 baseline,1,FLB,1,reactor trip,,28.0,
+E0 baseline,1,FLB,1,HPI start,,12.0,
+E0 baseline,1,FLB,6,reactor trip,,23.0,
+E0 baseline,1,FLB,6,HPI start,,11.0,
+E0 baseline,1,FLB,11,reactor trip,54.0,30.0,-24.0
+E0 baseline,1,FLB,11,HPI start,53.0,11.0,-42.0
+E0 baseline,1,FLB,16,reactor trip,37.0,15.0,-22.0
+E0 baseline,1,FLB,16,HPI start,36.0,10.0,-26.0
+E0 baseline,1,FLB,21,reactor trip,28.0,21.0,-7.0
+E0 baseline,1,FLB,21,HPI start,28.0,10.0,-18.0
+E0 baseline,1,FLB,26,reactor trip,23.0,31.0,8.0
+E0 baseline,1,FLB,26,HPI start,22.0,9.0,-13.0
+E0 baseline,1,FLB,31,reactor trip,19.0,12.0,-7.0
+E0 baseline,1,FLB,31,HPI start,19.0,9.0,-10.0
+E0 baseline,1,FLB,36,reactor trip,17.0,12.0,-5.0
+E0 baseline,1,FLB,36,HPI start,16.0,9.0,-7.0
+E0 baseline,1,FLB,41,reactor trip,15.0,12.0,-3.0
+E0 baseline,1,FLB,41,HPI start,14.0,9.0,-5.0
+E0 baseline,1,FLB,46,reactor trip,13.0,11.0,-2.0
+E0 baseline,1,FLB,46,HPI start,13.0,9.0,-4.0
+E0 baseline,1,FLB,51,reactor trip,12.0,11.0,-1.0
+E0 baseline,1,FLB,51,HPI start,11.0,9.0,-2.0
+E0 baseline,1,FLB,56,reactor trip,11.0,11.0,0.0
+E0 baseline,1,FLB,56,HPI start,10.0,8.0,-2.0
+E0 baseline,1,FLB,61,reactor trip,10.0,12.0,2.0
+E0 baseline,1,FLB,61,HPI start,10.0,8.0,-2.0
+E0 baseline,1,FLB,66,reactor trip,10.0,57.0,47.0
+E0 baseline,1,FLB,66,HPI start,9.0,8.0,-1.0
+E0 baseline,1,FLB,71,reactor trip,9.0,29.0,20.0
+E0 baseline,1,FLB,71,HPI start,8.0,9.0,1.0
+E0 baseline,1,FLB,76,reactor trip,8.0,30.0,22.0
+E0 baseline,1,FLB,76,HPI start,8.0,9.0,1.0
+E0 baseline,1,FLB,81,reactor trip,8.0,12.0,4.0
+E0 baseline,1,FLB,81,HPI start,7.0,9.0,2.0
+E0 baseline,1,FLB,86,reactor trip,8.0,12.0,4.0
+E0 baseline,1,FLB,86,HPI start,7.0,8.0,1.0
+E0 baseline,1,FLB,91,reactor trip,7.0,12.0,5.0
+E0 baseline,1,FLB,91,HPI start,6.0,8.0,2.0
+E0 baseline,1,FLB,96,reactor trip,7.0,10.0,3.0
+E0 baseline,1,FLB,96,HPI start,6.0,7.0,1.0
+E0 baseline,1,LLB,1,reactor trip,,17.0,
+E0 baseline,1,LLB,1,HPI start,,12.0,
+E0 baseline,1,LLB,6,reactor trip,,18.0,
+E0 baseline,1,LLB,6,HPI start,,12.0,
+E0 baseline,1,LLB,11,reactor trip,,19.0,
+E0 baseline,1,LLB,11,HPI start,,12.0,
+E0 baseline,1,LLB,16,reactor trip,,18.0,
+E0 baseline,1,LLB,16,HPI start,,13.0,
+E0 baseline,1,LLB,21,reactor trip,,20.0,
+E0 baseline,1,LLB,21,HPI start,,13.0,
+E0 baseline,1,LLB,26,reactor trip,,20.0,
+E0 baseline,1,LLB,26,HPI start,,13.0,
+E0 baseline,1,LLB,31,reactor trip,,22.0,
+E0 baseline,1,LLB,31,HPI start,,14.0,
+E0 baseline,1,LLB,36,reactor trip,,22.0,
+E0 baseline,1,LLB,36,HPI start,,14.0,
+E0 baseline,1,LLB,41,reactor trip,,24.0,
+E0 baseline,1,LLB,41,HPI start,,15.0,
+E0 baseline,1,LLB,46,reactor trip,,27.0,
+E0 baseline,1,LLB,46,HPI start,,17.0,
+E0 baseline,1,LLB,51,reactor trip,,,
+E0 baseline,1,LLB,51,HPI start,,25.0,
+E0 baseline,1,LLB,56,reactor trip,,,
+E0 baseline,1,LLB,56,HPI start,,21.0,
+E0 baseline,1,LLB,61,reactor trip,,55.0,
+E0 baseline,1,LLB,61,HPI start,,19.0,
+E0 baseline,1,LLB,66,reactor trip,,54.0,
+E0 baseline,1,LLB,66,HPI start,,17.0,
+E0 baseline,1,LLB,71,reactor trip,,46.0,
+E0 baseline,1,LLB,71,HPI start,,15.0,
+E0 baseline,1,LLB,76,reactor trip,,31.0,
+E0 baseline,1,LLB,76,HPI start,,14.0,
+E0 baseline,1,LLB,81,reactor trip,,29.0,
+E0 baseline,1,LLB,81,HPI start,,13.0,
+E0 baseline,1,LLB,86,reactor trip,,30.0,
+E0 baseline,1,LLB,86,HPI start,,12.0,
+E0 baseline,1,LLB,91,reactor trip,,31.0,
+E0 baseline,1,LLB,91,HPI start,,11.0,
+E0 baseline,1,LLB,96,reactor trip,,33.0,
+E0 baseline,1,LLB,96,HPI start,,11.0,
+E0 baseline,1,LLB,101,reactor trip,,36.0,
+E0 baseline,1,LLB,101,HPI start,,11.0,
+E0 baseline,1,LOCA,1,reactor trip,,53.0,
+E0 baseline,1,LOCA,1,HPI start,,6.0,
+E0 baseline,1,LOCA,6,reactor trip,24.0,42.0,18.0
+E0 baseline,1,LOCA,6,HPI start,25.0,5.0,-20.0
+E0 baseline,1,LOCA,11,reactor trip,11.0,42.0,31.0
+E0 baseline,1,LOCA,11,HPI start,12.0,3.0,-9.0
+E0 baseline,1,LOCA,16,reactor trip,7.0,7.0,0.0
+E0 baseline,1,LOCA,16,HPI start,8.0,7.0,-1.0
+E0 baseline,1,LOCA,21,reactor trip,6.0,6.0,0.0
+E0 baseline,1,LOCA,21,HPI start,6.0,6.0,0.0
+E0 baseline,1,LOCA,26,reactor trip,5.0,5.0,0.0
+E0 baseline,1,LOCA,26,HPI start,5.0,5.0,0.0
+E0 baseline,1,LOCA,31,reactor trip,4.0,4.0,0.0
+E0 baseline,1,LOCA,31,HPI start,4.0,4.0,0.0
+E0 baseline,1,LOCA,36,reactor trip,4.0,4.0,0.0
+E0 baseline,1,LOCA,36,HPI start,4.0,4.0,0.0
+E0 baseline,1,LOCA,41,reactor trip,3.0,3.0,0.0
+E0 baseline,1,LOCA,41,HPI start,3.0,3.0,0.0
+E0 baseline,1,LOCA,46,reactor trip,3.0,3.0,0.0
+E0 baseline,1,LOCA,46,HPI start,3.0,3.0,0.0
+E0 baseline,1,LOCA,51,reactor trip,3.0,3.0,0.0
+E0 baseline,1,LOCA,51,HPI start,3.0,3.0,0.0
+E0 baseline,1,LOCA,56,reactor trip,3.0,3.0,0.0
+E0 baseline,1,LOCA,56,HPI start,3.0,2.0,-1.0
+E0 baseline,1,LOCA,61,reactor trip,2.0,2.0,0.0
+E0 baseline,1,LOCA,61,HPI start,2.0,2.0,0.0
+E0 baseline,1,LOCA,66,reactor trip,2.0,2.0,0.0
+E0 baseline,1,LOCA,66,HPI start,2.0,2.0,0.0
+E0 baseline,1,LOCA,71,reactor trip,2.0,2.0,0.0
+E0 baseline,1,LOCA,71,HPI start,2.0,2.0,0.0
+E0 baseline,1,LOCA,76,reactor trip,2.0,2.0,0.0
+E0 baseline,1,LOCA,76,HPI start,2.0,2.0,0.0
+E0 baseline,1,LOCA,81,reactor trip,2.0,2.0,0.0
+E0 baseline,1,LOCA,81,HPI start,2.0,2.0,0.0
+E0 baseline,1,LOCA,86,reactor trip,2.0,2.0,0.0
+E0 baseline,1,LOCA,86,HPI start,2.0,2.0,0.0
+E0 baseline,1,LOCA,91,reactor trip,2.0,2.0,0.0
+E0 baseline,1,LOCA,91,HPI start,2.0,2.0,0.0
+E0 baseline,1,LOCA,96,reactor trip,2.0,2.0,0.0
+E0 baseline,1,LOCA,96,HPI start,2.0,2.0,0.0
+E0 baseline,1,LOCAC,1,reactor trip,,17.0,
+E0 baseline,1,LOCAC,1,HPI start,,11.0,
+E0 baseline,1,LOCAC,6,reactor trip,24.0,,
+E0 baseline,1,LOCAC,6,HPI start,25.0,7.0,-18.0
+E0 baseline,1,LOCAC,11,reactor trip,11.0,39.0,28.0
+E0 baseline,1,LOCAC,11,HPI start,12.0,5.0,-7.0
+E0 baseline,1,LOCAC,16,reactor trip,8.0,37.0,29.0
+E0 baseline,1,LOCAC,16,HPI start,8.0,6.0,-2.0
+E0 baseline,1,LOCAC,21,reactor trip,6.0,7.0,1.0
+E0 baseline,1,LOCAC,21,HPI start,6.0,6.0,0.0
+E0 baseline,1,LOCAC,27,reactor trip,5.0,5.0,0.0
+E0 baseline,1,LOCAC,27,HPI start,5.0,5.0,0.0
+E0 baseline,1,LOCAC,33,reactor trip,4.0,4.0,0.0
+E0 baseline,1,LOCAC,33,HPI start,4.0,4.0,0.0
+E0 baseline,1,LOCAC,38,reactor trip,3.0,4.0,1.0
+E0 baseline,1,LOCAC,38,HPI start,4.0,3.0,-1.0
+E0 baseline,1,LOCAC,43,reactor trip,3.0,3.0,0.0
+E0 baseline,1,LOCAC,43,HPI start,3.0,3.0,0.0
+E0 baseline,1,LOCAC,48,reactor trip,3.0,3.0,0.0
+E0 baseline,1,LOCAC,48,HPI start,3.0,3.0,0.0
+E0 baseline,1,LOCAC,53,reactor trip,3.0,3.0,0.0
+E0 baseline,1,LOCAC,53,HPI start,3.0,3.0,0.0
+E0 baseline,1,LOCAC,58,reactor trip,3.0,3.0,0.0
+E0 baseline,1,LOCAC,58,HPI start,3.0,2.0,-1.0
+E0 baseline,1,LOCAC,63,reactor trip,2.0,2.0,0.0
+E0 baseline,1,LOCAC,63,HPI start,2.0,2.0,0.0
+E0 baseline,1,LOCAC,68,reactor trip,2.0,2.0,0.0
+E0 baseline,1,LOCAC,68,HPI start,2.0,2.0,0.0
+E0 baseline,1,LOCAC,73,reactor trip,2.0,2.0,0.0
+E0 baseline,1,LOCAC,73,HPI start,2.0,2.0,0.0
+E0 baseline,1,LOCAC,78,reactor trip,2.0,2.0,0.0
+E0 baseline,1,LOCAC,78,HPI start,2.0,2.0,0.0
+E0 baseline,1,LOCAC,83,reactor trip,2.0,2.0,0.0
+E0 baseline,1,LOCAC,83,HPI start,2.0,2.0,0.0
+E0 baseline,1,LOCAC,88,reactor trip,2.0,2.0,0.0
+E0 baseline,1,LOCAC,88,HPI start,2.0,2.0,0.0
+E0 baseline,1,LOCAC,93,reactor trip,2.0,2.0,0.0
+E0 baseline,1,LOCAC,93,HPI start,2.0,2.0,0.0
+E0 baseline,1,LOCAC,98,reactor trip,2.0,2.0,0.0
+E0 baseline,1,LOCAC,98,HPI start,2.0,2.0,0.0
+E0 baseline,1,LR,1,reactor trip,,23.0,
+E0 baseline,1,LR,1,HPI start,,12.0,
+E0 baseline,1,LR,6,reactor trip,,31.0,
+E0 baseline,1,LR,6,HPI start,,11.0,
+E0 baseline,1,LR,11,reactor trip,,27.0,
+E0 baseline,1,LR,11,HPI start,,9.0,
+E0 baseline,1,LR,16,reactor trip,,30.0,
+E0 baseline,1,LR,16,HPI start,,9.0,
+E0 baseline,1,LR,21,reactor trip,,16.0,
+E0 baseline,1,LR,21,HPI start,,12.0,
+E0 baseline,1,LR,26,reactor trip,,19.0,
+E0 baseline,1,LR,26,HPI start,,15.0,
+E0 baseline,1,LR,31,reactor trip,,33.0,
+E0 baseline,1,LR,31,HPI start,,15.0,
+E0 baseline,1,LR,36,reactor trip,,35.0,
+E0 baseline,1,LR,36,HPI start,,15.0,
+E0 baseline,1,LR,41,reactor trip,,22.0,
+E0 baseline,1,LR,41,HPI start,,18.0,
+E0 baseline,1,LR,46,reactor trip,,48.0,
+E0 baseline,1,LR,46,HPI start,,10.0,
+E0 baseline,1,LR,51,reactor trip,,44.0,
+E0 baseline,1,LR,51,HPI start,,9.0,
+E0 baseline,1,LR,56,reactor trip,,40.0,
+E0 baseline,1,LR,56,HPI start,,8.0,
+E0 baseline,1,LR,61,reactor trip,,40.0,
+E0 baseline,1,LR,61,HPI start,,8.0,
+E0 baseline,1,LR,66,reactor trip,,20.0,
+E0 baseline,1,LR,66,HPI start,,5.0,
+E0 baseline,1,LR,71,reactor trip,,43.0,
+E0 baseline,1,LR,71,HPI start,,5.0,
+E0 baseline,1,LR,76,reactor trip,,25.0,
+E0 baseline,1,LR,76,HPI start,,6.0,
+E0 baseline,1,LR,81,reactor trip,,,
+E0 baseline,1,LR,81,HPI start,,8.0,
+E0 baseline,1,LR,86,reactor trip,,4.0,
+E0 baseline,1,LR,86,HPI start,,2.0,
+E0 baseline,1,LR,91,reactor trip,,3.0,
+E0 baseline,1,LR,91,HPI start,,2.0,
+E0 baseline,1,LR,96,reactor trip,,40.0,
+E0 baseline,1,LR,96,HPI start,,8.0,
+E0 baseline,1,RI,-82,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RI,-82,HPI start,2.0,3.0,1.0
+E0 baseline,1,RI,-77,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RI,-77,HPI start,3.0,3.0,0.0
+E0 baseline,1,RI,-72,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RI,-72,HPI start,3.0,3.0,0.0
+E0 baseline,1,RI,-67,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RI,-67,HPI start,3.0,3.0,0.0
+E0 baseline,1,RI,-62,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RI,-62,HPI start,3.0,3.0,0.0
+E0 baseline,1,RI,-57,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RI,-57,HPI start,3.0,3.0,0.0
+E0 baseline,1,RI,-52,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RI,-52,HPI start,3.0,3.0,0.0
+E0 baseline,1,RI,-47,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RI,-47,HPI start,4.0,3.0,-1.0
+E0 baseline,1,RI,-42,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RI,-42,HPI start,,3.0,
+E0 baseline,1,RI,-37,reactor trip,1.0,2.0,1.0
+E0 baseline,1,RI,-37,HPI start,,3.0,
+E0 baseline,1,RI,-32,reactor trip,1.0,2.0,1.0
+E0 baseline,1,RI,-32,HPI start,,3.0,
+E0 baseline,1,RI,-27,reactor trip,,4.0,
+E0 baseline,1,RI,-27,HPI start,,3.0,
+E0 baseline,1,RI,-22,reactor trip,,5.0,
+E0 baseline,1,RI,-22,HPI start,,1.0,
+E0 baseline,1,RI,-17,reactor trip,,12.0,
+E0 baseline,1,RI,-17,HPI start,,4.0,
+E0 baseline,1,RI,-12,reactor trip,59.0,19.0,-40.0
+E0 baseline,1,RI,-12,HPI start,,11.0,
+E0 baseline,1,RI,-7,reactor trip,,36.0,
+E0 baseline,1,RI,-7,HPI start,,4.0,
+E0 baseline,1,RI,-2,reactor trip,49.0,35.0,-14.0
+E0 baseline,1,RI,-2,HPI start,,9.0,
+E0 baseline,1,RW,1,reactor trip,30.0,,
+E0 baseline,1,RW,1,HPI start,,21.0,
+E0 baseline,1,RW,6,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RW,6,HPI start,7.0,7.0,0.0
+E0 baseline,1,RW,11,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RW,11,HPI start,7.0,6.0,-1.0
+E0 baseline,1,RW,16,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RW,16,HPI start,7.0,6.0,-1.0
+E0 baseline,1,RW,21,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RW,21,HPI start,6.0,6.0,0.0
+E0 baseline,1,RW,26,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RW,26,HPI start,6.0,6.0,0.0
+E0 baseline,1,RW,31,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RW,31,HPI start,6.0,6.0,0.0
+E0 baseline,1,RW,36,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RW,36,HPI start,7.0,6.0,-1.0
+E0 baseline,1,RW,41,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RW,41,HPI start,7.0,6.0,-1.0
+E0 baseline,1,RW,46,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RW,46,HPI start,7.0,6.0,-1.0
+E0 baseline,1,RW,51,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RW,51,HPI start,7.0,6.0,-1.0
+E0 baseline,1,RW,56,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RW,56,HPI start,6.0,6.0,0.0
+E0 baseline,1,RW,61,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RW,61,HPI start,6.0,6.0,0.0
+E0 baseline,1,RW,66,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RW,66,HPI start,6.0,6.0,0.0
+E0 baseline,1,RW,71,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RW,71,HPI start,6.0,6.0,0.0
+E0 baseline,1,RW,76,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RW,76,HPI start,6.0,6.0,0.0
+E0 baseline,1,RW,81,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RW,81,HPI start,6.0,6.0,0.0
+E0 baseline,1,RW,86,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RW,86,HPI start,6.0,6.0,0.0
+E0 baseline,1,RW,91,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RW,91,HPI start,6.0,6.0,0.0
+E0 baseline,1,RW,96,reactor trip,1.0,1.0,0.0
+E0 baseline,1,RW,96,HPI start,6.0,6.0,0.0
+E0 baseline,1,SGATR,1,reactor trip,,18.0,
+E0 baseline,1,SGATR,1,HPI start,,12.0,
+E0 baseline,1,SGATR,6,reactor trip,,17.0,
+E0 baseline,1,SGATR,6,HPI start,,12.0,
+E0 baseline,1,SGATR,11,reactor trip,,18.0,
+E0 baseline,1,SGATR,11,HPI start,,11.0,
+E0 baseline,1,SGATR,16,reactor trip,,21.0,
+E0 baseline,1,SGATR,16,HPI start,,11.0,
+E0 baseline,1,SGATR,21,reactor trip,,34.0,
+E0 baseline,1,SGATR,21,HPI start,,11.0,
+E0 baseline,1,SGATR,26,reactor trip,,26.0,
+E0 baseline,1,SGATR,26,HPI start,,11.0,
+E0 baseline,1,SGATR,31,reactor trip,,25.0,
+E0 baseline,1,SGATR,31,HPI start,,10.0,
+E0 baseline,1,SGATR,36,reactor trip,,59.0,
+E0 baseline,1,SGATR,36,HPI start,,10.0,
+E0 baseline,1,SGATR,41,reactor trip,,,
+E0 baseline,1,SGATR,41,HPI start,,10.0,
+E0 baseline,1,SGATR,46,reactor trip,,27.0,
+E0 baseline,1,SGATR,46,HPI start,,10.0,
+E0 baseline,1,SGATR,51,reactor trip,,,
+E0 baseline,1,SGATR,51,HPI start,,10.0,
+E0 baseline,1,SGATR,56,reactor trip,,31.0,
+E0 baseline,1,SGATR,56,HPI start,,10.0,
+E0 baseline,1,SGATR,61,reactor trip,,25.0,
+E0 baseline,1,SGATR,61,HPI start,,10.0,
+E0 baseline,1,SGATR,66,reactor trip,,,
+E0 baseline,1,SGATR,66,HPI start,,10.0,
+E0 baseline,1,SGATR,71,reactor trip,,30.0,
+E0 baseline,1,SGATR,71,HPI start,,10.0,
+E0 baseline,1,SGATR,76,reactor trip,,33.0,
+E0 baseline,1,SGATR,76,HPI start,,11.0,
+E0 baseline,1,SGATR,81,reactor trip,,31.0,
+E0 baseline,1,SGATR,81,HPI start,,11.0,
+E0 baseline,1,SGATR,86,reactor trip,,42.0,
+E0 baseline,1,SGATR,86,HPI start,,12.0,
+E0 baseline,1,SGATR,91,reactor trip,,22.0,
+E0 baseline,1,SGATR,91,HPI start,,13.0,
+E0 baseline,1,SGATR,96,reactor trip,,21.0,
+E0 baseline,1,SGATR,96,HPI start,,14.0,
+E0 baseline,1,SGBTR,1,reactor trip,,17.0,
+E0 baseline,1,SGBTR,1,HPI start,,12.0,
+E0 baseline,1,SGBTR,6,reactor trip,,18.0,
+E0 baseline,1,SGBTR,6,HPI start,,12.0,
+E0 baseline,1,SGBTR,11,reactor trip,,18.0,
+E0 baseline,1,SGBTR,11,HPI start,,12.0,
+E0 baseline,1,SGBTR,16,reactor trip,,21.0,
+E0 baseline,1,SGBTR,16,HPI start,,11.0,
+E0 baseline,1,SGBTR,21,reactor trip,,31.0,
+E0 baseline,1,SGBTR,21,HPI start,,11.0,
+E0 baseline,1,SGBTR,26,reactor trip,,31.0,
+E0 baseline,1,SGBTR,26,HPI start,,11.0,
+E0 baseline,1,SGBTR,31,reactor trip,,24.0,
+E0 baseline,1,SGBTR,31,HPI start,,11.0,
+E0 baseline,1,SGBTR,36,reactor trip,,23.0,
+E0 baseline,1,SGBTR,36,HPI start,,11.0,
+E0 baseline,1,SGBTR,41,reactor trip,,,
+E0 baseline,1,SGBTR,41,HPI start,,11.0,
+E0 baseline,1,SGBTR,46,reactor trip,,21.0,
+E0 baseline,1,SGBTR,46,HPI start,,12.0,
+E0 baseline,1,SGBTR,51,reactor trip,,54.0,
+E0 baseline,1,SGBTR,51,HPI start,,14.0,
+E0 baseline,1,SGBTR,56,reactor trip,,32.0,
+E0 baseline,1,SGBTR,56,HPI start,,15.0,
+E0 baseline,1,SGBTR,61,reactor trip,,54.0,
+E0 baseline,1,SGBTR,61,HPI start,,16.0,
+E0 baseline,1,SGBTR,66,reactor trip,,48.0,
+E0 baseline,1,SGBTR,66,HPI start,,15.0,
+E0 baseline,1,SGBTR,71,reactor trip,,48.0,
+E0 baseline,1,SGBTR,71,HPI start,,13.0,
+E0 baseline,1,SGBTR,76,reactor trip,,48.0,
+E0 baseline,1,SGBTR,76,HPI start,,12.0,
+E0 baseline,1,SGBTR,81,reactor trip,,51.0,
+E0 baseline,1,SGBTR,81,HPI start,,11.0,
+E0 baseline,1,SGBTR,86,reactor trip,,42.0,
+E0 baseline,1,SGBTR,86,HPI start,,11.0,
+E0 baseline,1,SGBTR,91,reactor trip,,,
+E0 baseline,1,SGBTR,91,HPI start,,10.0,
+E0 baseline,1,SGBTR,96,reactor trip,,54.0,
+E0 baseline,1,SGBTR,96,HPI start,,9.0,
+E0 baseline,1,SGBTR,101,reactor trip,58.0,53.0,-5.0
+E0 baseline,1,SGBTR,101,HPI start,59.0,9.0,-50.0
+E0 baseline,1,SGBTR,106,reactor trip,53.0,,
+E0 baseline,1,SGBTR,106,HPI start,54.0,8.0,-46.0
+E0 baseline,1,SLBIC,1,reactor trip,,32.0,
+E0 baseline,1,SLBIC,1,HPI start,,32.0,
+E0 baseline,1,SLBIC,6,reactor trip,,31.0,
+E0 baseline,1,SLBIC,6,HPI start,,30.0,
+E0 baseline,1,SLBIC,11,reactor trip,,26.0,
+E0 baseline,1,SLBIC,11,HPI start,,25.0,
+E0 baseline,1,SLBIC,16,reactor trip,,25.0,
+E0 baseline,1,SLBIC,16,HPI start,,24.0,
+E0 baseline,1,SLBIC,21,reactor trip,,23.0,
+E0 baseline,1,SLBIC,21,HPI start,,24.0,
+E0 baseline,1,SLBIC,26,reactor trip,37.0,17.0,-20.0
+E0 baseline,1,SLBIC,26,HPI start,36.0,11.0,-25.0
+E0 baseline,1,SLBIC,31,reactor trip,31.0,16.0,-15.0
+E0 baseline,1,SLBIC,31,HPI start,30.0,11.0,-19.0
+E0 baseline,1,SLBIC,36,reactor trip,27.0,22.0,-5.0
+E0 baseline,1,SLBIC,36,HPI start,26.0,11.0,-15.0
+E0 baseline,1,SLBIC,41,reactor trip,24.0,29.0,5.0
+E0 baseline,1,SLBIC,41,HPI start,23.0,11.0,-12.0
+E0 baseline,1,SLBIC,46,reactor trip,21.0,15.0,-6.0
+E0 baseline,1,SLBIC,46,HPI start,21.0,10.0,-11.0
+E0 baseline,1,SLBIC,51,reactor trip,19.0,15.0,-4.0
+E0 baseline,1,SLBIC,51,HPI start,19.0,10.0,-9.0
+E0 baseline,1,SLBIC,56,reactor trip,18.0,15.0,-3.0
+E0 baseline,1,SLBIC,56,HPI start,17.0,10.0,-7.0
+E0 baseline,1,SLBIC,61,reactor trip,16.0,15.0,-1.0
+E0 baseline,1,SLBIC,61,HPI start,16.0,10.0,-6.0
+E0 baseline,1,SLBIC,66,reactor trip,15.0,15.0,0.0
+E0 baseline,1,SLBIC,66,HPI start,15.0,10.0,-5.0
+E0 baseline,1,SLBIC,71,reactor trip,14.0,14.0,0.0
+E0 baseline,1,SLBIC,71,HPI start,14.0,9.0,-5.0
+E0 baseline,1,SLBIC,76,reactor trip,14.0,14.0,0.0
+E0 baseline,1,SLBIC,76,HPI start,13.0,9.0,-4.0
+E0 baseline,1,SLBIC,81,reactor trip,13.0,14.0,1.0
+E0 baseline,1,SLBIC,81,HPI start,12.0,9.0,-3.0
+E0 baseline,1,SLBIC,86,reactor trip,12.0,14.0,2.0
+E0 baseline,1,SLBIC,86,HPI start,11.0,9.0,-2.0
+E0 baseline,1,SLBIC,91,reactor trip,12.0,18.0,6.0
+E0 baseline,1,SLBIC,91,HPI start,11.0,9.0,-2.0
+E0 baseline,1,SLBIC,96,reactor trip,11.0,19.0,8.0
+E0 baseline,1,SLBIC,96,HPI start,10.0,9.0,-1.0
+E0 baseline,1,SLBIC,101,reactor trip,11.0,26.0,15.0
+E0 baseline,1,SLBIC,101,HPI start,10.0,9.0,-1.0
+E0 baseline,2,FLB,1,reactor trip,,20.0,
+E0 baseline,2,FLB,1,HPI start,,15.0,
+E0 baseline,2,FLB,6,reactor trip,,19.0,
+E0 baseline,2,FLB,6,HPI start,,14.0,
+E0 baseline,2,FLB,11,reactor trip,54.0,19.0,-35.0
+E0 baseline,2,FLB,11,HPI start,53.0,13.0,-40.0
+E0 baseline,2,FLB,16,reactor trip,37.0,19.0,-18.0
+E0 baseline,2,FLB,16,HPI start,36.0,12.0,-24.0
+E0 baseline,2,FLB,21,reactor trip,28.0,19.0,-9.0
+E0 baseline,2,FLB,21,HPI start,28.0,10.0,-18.0
+E0 baseline,2,FLB,26,reactor trip,23.0,20.0,-3.0
+E0 baseline,2,FLB,26,HPI start,22.0,9.0,-13.0
+E0 baseline,2,FLB,31,reactor trip,19.0,21.0,2.0
+E0 baseline,2,FLB,31,HPI start,19.0,8.0,-11.0
+E0 baseline,2,FLB,36,reactor trip,17.0,,
+E0 baseline,2,FLB,36,HPI start,16.0,7.0,-9.0
+E0 baseline,2,FLB,41,reactor trip,15.0,,
+E0 baseline,2,FLB,41,HPI start,14.0,7.0,-7.0
+E0 baseline,2,FLB,46,reactor trip,13.0,34.0,21.0
+E0 baseline,2,FLB,46,HPI start,13.0,7.0,-6.0
+E0 baseline,2,FLB,51,reactor trip,12.0,21.0,9.0
+E0 baseline,2,FLB,51,HPI start,11.0,7.0,-4.0
+E0 baseline,2,FLB,56,reactor trip,11.0,20.0,9.0
+E0 baseline,2,FLB,56,HPI start,10.0,6.0,-4.0
+E0 baseline,2,FLB,61,reactor trip,10.0,19.0,9.0
+E0 baseline,2,FLB,61,HPI start,10.0,6.0,-4.0
+E0 baseline,2,FLB,66,reactor trip,10.0,13.0,3.0
+E0 baseline,2,FLB,66,HPI start,9.0,6.0,-3.0
+E0 baseline,2,FLB,71,reactor trip,9.0,12.0,3.0
+E0 baseline,2,FLB,71,HPI start,8.0,6.0,-2.0
+E0 baseline,2,FLB,76,reactor trip,8.0,11.0,3.0
+E0 baseline,2,FLB,76,HPI start,8.0,6.0,-2.0
+E0 baseline,2,FLB,81,reactor trip,8.0,10.0,2.0
+E0 baseline,2,FLB,81,HPI start,7.0,5.0,-2.0
+E0 baseline,2,FLB,86,reactor trip,8.0,9.0,1.0
+E0 baseline,2,FLB,86,HPI start,7.0,5.0,-2.0
+E0 baseline,2,FLB,91,reactor trip,7.0,9.0,2.0
+E0 baseline,2,FLB,91,HPI start,6.0,5.0,-1.0
+E0 baseline,2,FLB,96,reactor trip,7.0,8.0,1.0
+E0 baseline,2,FLB,96,HPI start,6.0,5.0,-1.0
+E0 baseline,2,LLB,1,reactor trip,,20.0,
+E0 baseline,2,LLB,1,HPI start,,15.0,
+E0 baseline,2,LLB,6,reactor trip,,20.0,
+E0 baseline,2,LLB,6,HPI start,,15.0,
+E0 baseline,2,LLB,11,reactor trip,,20.0,
+E0 baseline,2,LLB,11,HPI start,,15.0,
+E0 baseline,2,LLB,16,reactor trip,,20.0,
+E0 baseline,2,LLB,16,HPI start,,15.0,
+E0 baseline,2,LLB,21,reactor trip,,20.0,
+E0 baseline,2,LLB,21,HPI start,,15.0,
+E0 baseline,2,LLB,26,reactor trip,,20.0,
+E0 baseline,2,LLB,26,HPI start,,15.0,
+E0 baseline,2,LLB,31,reactor trip,,20.0,
+E0 baseline,2,LLB,31,HPI start,,15.0,
+E0 baseline,2,LLB,36,reactor trip,,20.0,
+E0 baseline,2,LLB,36,HPI start,,15.0,
+E0 baseline,2,LLB,41,reactor trip,,20.0,
+E0 baseline,2,LLB,41,HPI start,,15.0,
+E0 baseline,2,LLB,46,reactor trip,,20.0,
+E0 baseline,2,LLB,46,HPI start,,15.0,
+E0 baseline,2,LLB,51,reactor trip,,20.0,
+E0 baseline,2,LLB,51,HPI start,,15.0,
+E0 baseline,2,LLB,56,reactor trip,,20.0,
+E0 baseline,2,LLB,56,HPI start,,15.0,
+E0 baseline,2,LLB,61,reactor trip,,20.0,
+E0 baseline,2,LLB,61,HPI start,,15.0,
+E0 baseline,2,LLB,66,reactor trip,,20.0,
+E0 baseline,2,LLB,66,HPI start,,15.0,
+E0 baseline,2,LLB,71,reactor trip,,21.0,
+E0 baseline,2,LLB,71,HPI start,,15.0,
+E0 baseline,2,LLB,76,reactor trip,,21.0,
+E0 baseline,2,LLB,76,HPI start,,15.0,
+E0 baseline,2,LLB,81,reactor trip,,21.0,
+E0 baseline,2,LLB,81,HPI start,,15.0,
+E0 baseline,2,LLB,86,reactor trip,,21.0,
+E0 baseline,2,LLB,86,HPI start,,14.0,
+E0 baseline,2,LLB,91,reactor trip,,21.0,
+E0 baseline,2,LLB,91,HPI start,,14.0,
+E0 baseline,2,LLB,96,reactor trip,,22.0,
+E0 baseline,2,LLB,96,HPI start,,13.0,
+E0 baseline,2,LLB,101,reactor trip,,23.0,
+E0 baseline,2,LLB,101,HPI start,,11.0,
+E0 baseline,2,LOCA,1,reactor trip,,14.0,
+E0 baseline,2,LOCA,1,HPI start,,14.0,
+E0 baseline,2,LOCA,6,reactor trip,24.0,18.0,-6.0
+E0 baseline,2,LOCA,6,HPI start,25.0,16.0,-9.0
+E0 baseline,2,LOCA,11,reactor trip,11.0,12.0,1.0
+E0 baseline,2,LOCA,11,HPI start,12.0,11.0,-1.0
+E0 baseline,2,LOCA,16,reactor trip,7.0,8.0,1.0
+E0 baseline,2,LOCA,16,HPI start,8.0,7.0,-1.0
+E0 baseline,2,LOCA,21,reactor trip,6.0,6.0,0.0
+E0 baseline,2,LOCA,21,HPI start,6.0,6.0,0.0
+E0 baseline,2,LOCA,26,reactor trip,5.0,5.0,0.0
+E0 baseline,2,LOCA,26,HPI start,5.0,5.0,0.0
+E0 baseline,2,LOCA,31,reactor trip,4.0,4.0,0.0
+E0 baseline,2,LOCA,31,HPI start,4.0,4.0,0.0
+E0 baseline,2,LOCA,36,reactor trip,4.0,4.0,0.0
+E0 baseline,2,LOCA,36,HPI start,4.0,4.0,0.0
+E0 baseline,2,LOCA,41,reactor trip,3.0,4.0,1.0
+E0 baseline,2,LOCA,41,HPI start,3.0,3.0,0.0
+E0 baseline,2,LOCA,46,reactor trip,3.0,3.0,0.0
+E0 baseline,2,LOCA,46,HPI start,3.0,3.0,0.0
+E0 baseline,2,LOCA,51,reactor trip,3.0,3.0,0.0
+E0 baseline,2,LOCA,51,HPI start,3.0,3.0,0.0
+E0 baseline,2,LOCA,56,reactor trip,3.0,3.0,0.0
+E0 baseline,2,LOCA,56,HPI start,3.0,2.0,-1.0
+E0 baseline,2,LOCA,61,reactor trip,2.0,3.0,1.0
+E0 baseline,2,LOCA,61,HPI start,2.0,2.0,0.0
+E0 baseline,2,LOCA,66,reactor trip,2.0,2.0,0.0
+E0 baseline,2,LOCA,66,HPI start,2.0,2.0,0.0
+E0 baseline,2,LOCA,71,reactor trip,2.0,2.0,0.0
+E0 baseline,2,LOCA,71,HPI start,2.0,2.0,0.0
+E0 baseline,2,LOCA,76,reactor trip,2.0,2.0,0.0
+E0 baseline,2,LOCA,76,HPI start,2.0,2.0,0.0
+E0 baseline,2,LOCA,81,reactor trip,2.0,2.0,0.0
+E0 baseline,2,LOCA,81,HPI start,2.0,2.0,0.0
+E0 baseline,2,LOCA,86,reactor trip,2.0,2.0,0.0
+E0 baseline,2,LOCA,86,HPI start,2.0,2.0,0.0
+E0 baseline,2,LOCA,91,reactor trip,2.0,2.0,0.0
+E0 baseline,2,LOCA,91,HPI start,2.0,2.0,0.0
+E0 baseline,2,LOCA,96,reactor trip,2.0,2.0,0.0
+E0 baseline,2,LOCA,96,HPI start,2.0,2.0,0.0
+E0 baseline,2,LOCAC,1,reactor trip,,23.0,
+E0 baseline,2,LOCAC,1,HPI start,,14.0,
+E0 baseline,2,LOCAC,6,reactor trip,24.0,42.0,18.0
+E0 baseline,2,LOCAC,6,HPI start,25.0,8.0,-17.0
+E0 baseline,2,LOCAC,11,reactor trip,11.0,43.0,32.0
+E0 baseline,2,LOCAC,11,HPI start,12.0,8.0,-4.0
+E0 baseline,2,LOCAC,16,reactor trip,8.0,11.0,3.0
+E0 baseline,2,LOCAC,16,HPI start,8.0,10.0,2.0
+E0 baseline,2,LOCAC,21,reactor trip,6.0,6.0,0.0
+E0 baseline,2,LOCAC,21,HPI start,6.0,5.0,-1.0
+E0 baseline,2,LOCAC,27,reactor trip,5.0,5.0,0.0
+E0 baseline,2,LOCAC,27,HPI start,5.0,5.0,0.0
+E0 baseline,2,LOCAC,33,reactor trip,4.0,4.0,0.0
+E0 baseline,2,LOCAC,33,HPI start,4.0,4.0,0.0
+E0 baseline,2,LOCAC,38,reactor trip,3.0,4.0,1.0
+E0 baseline,2,LOCAC,38,HPI start,4.0,3.0,-1.0
+E0 baseline,2,LOCAC,43,reactor trip,3.0,3.0,0.0
+E0 baseline,2,LOCAC,43,HPI start,3.0,3.0,0.0
+E0 baseline,2,LOCAC,48,reactor trip,3.0,3.0,0.0
+E0 baseline,2,LOCAC,48,HPI start,3.0,3.0,0.0
+E0 baseline,2,LOCAC,53,reactor trip,3.0,3.0,0.0
+E0 baseline,2,LOCAC,53,HPI start,3.0,3.0,0.0
+E0 baseline,2,LOCAC,58,reactor trip,3.0,3.0,0.0
+E0 baseline,2,LOCAC,58,HPI start,3.0,3.0,0.0
+E0 baseline,2,LOCAC,63,reactor trip,2.0,2.0,0.0
+E0 baseline,2,LOCAC,63,HPI start,2.0,2.0,0.0
+E0 baseline,2,LOCAC,68,reactor trip,2.0,2.0,0.0
+E0 baseline,2,LOCAC,68,HPI start,2.0,2.0,0.0
+E0 baseline,2,LOCAC,73,reactor trip,2.0,2.0,0.0
+E0 baseline,2,LOCAC,73,HPI start,2.0,2.0,0.0
+E0 baseline,2,LOCAC,78,reactor trip,2.0,2.0,0.0
+E0 baseline,2,LOCAC,78,HPI start,2.0,2.0,0.0
+E0 baseline,2,LOCAC,83,reactor trip,2.0,2.0,0.0
+E0 baseline,2,LOCAC,83,HPI start,2.0,2.0,0.0
+E0 baseline,2,LOCAC,88,reactor trip,2.0,2.0,0.0
+E0 baseline,2,LOCAC,88,HPI start,2.0,2.0,0.0
+E0 baseline,2,LOCAC,93,reactor trip,2.0,2.0,0.0
+E0 baseline,2,LOCAC,93,HPI start,2.0,2.0,0.0
+E0 baseline,2,LOCAC,98,reactor trip,2.0,2.0,0.0
+E0 baseline,2,LOCAC,98,HPI start,2.0,2.0,0.0
+E0 baseline,2,LR,1,reactor trip,,35.0,
+E0 baseline,2,LR,1,HPI start,,7.0,
+E0 baseline,2,LR,6,reactor trip,,35.0,
+E0 baseline,2,LR,6,HPI start,,6.0,
+E0 baseline,2,LR,11,reactor trip,,26.0,
+E0 baseline,2,LR,11,HPI start,,13.0,
+E0 baseline,2,LR,16,reactor trip,,23.0,
+E0 baseline,2,LR,16,HPI start,,14.0,
+E0 baseline,2,LR,21,reactor trip,,,
+E0 baseline,2,LR,21,HPI start,,15.0,
+E0 baseline,2,LR,26,reactor trip,,,
+E0 baseline,2,LR,26,HPI start,,16.0,
+E0 baseline,2,LR,31,reactor trip,,,
+E0 baseline,2,LR,31,HPI start,,16.0,
+E0 baseline,2,LR,36,reactor trip,,,
+E0 baseline,2,LR,36,HPI start,,17.0,
+E0 baseline,2,LR,41,reactor trip,,,
+E0 baseline,2,LR,41,HPI start,,17.0,
+E0 baseline,2,LR,46,reactor trip,,,
+E0 baseline,2,LR,46,HPI start,,17.0,
+E0 baseline,2,LR,51,reactor trip,,,
+E0 baseline,2,LR,51,HPI start,,17.0,
+E0 baseline,2,LR,56,reactor trip,,,
+E0 baseline,2,LR,56,HPI start,,17.0,
+E0 baseline,2,LR,61,reactor trip,,,
+E0 baseline,2,LR,61,HPI start,,17.0,
+E0 baseline,2,LR,66,reactor trip,,,
+E0 baseline,2,LR,66,HPI start,,6.0,
+E0 baseline,2,LR,71,reactor trip,,,
+E0 baseline,2,LR,71,HPI start,,4.0,
+E0 baseline,2,LR,76,reactor trip,,,
+E0 baseline,2,LR,76,HPI start,,4.0,
+E0 baseline,2,LR,81,reactor trip,,,
+E0 baseline,2,LR,81,HPI start,,5.0,
+E0 baseline,2,LR,86,reactor trip,,,
+E0 baseline,2,LR,86,HPI start,,2.0,
+E0 baseline,2,LR,91,reactor trip,,30.0,
+E0 baseline,2,LR,91,HPI start,,2.0,
+E0 baseline,2,LR,96,reactor trip,,,
+E0 baseline,2,LR,96,HPI start,,17.0,
+E0 baseline,2,RI,-82,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RI,-82,HPI start,2.0,3.0,1.0
+E0 baseline,2,RI,-77,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RI,-77,HPI start,3.0,3.0,0.0
+E0 baseline,2,RI,-72,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RI,-72,HPI start,3.0,3.0,0.0
+E0 baseline,2,RI,-67,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RI,-67,HPI start,3.0,3.0,0.0
+E0 baseline,2,RI,-62,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RI,-62,HPI start,3.0,3.0,0.0
+E0 baseline,2,RI,-57,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RI,-57,HPI start,3.0,3.0,0.0
+E0 baseline,2,RI,-52,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RI,-52,HPI start,3.0,3.0,0.0
+E0 baseline,2,RI,-47,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RI,-47,HPI start,4.0,3.0,-1.0
+E0 baseline,2,RI,-42,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RI,-42,HPI start,,3.0,
+E0 baseline,2,RI,-37,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RI,-37,HPI start,,3.0,
+E0 baseline,2,RI,-32,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RI,-32,HPI start,,3.0,
+E0 baseline,2,RI,-27,reactor trip,,3.0,
+E0 baseline,2,RI,-27,HPI start,,5.0,
+E0 baseline,2,RI,-22,reactor trip,,2.0,
+E0 baseline,2,RI,-22,HPI start,,2.0,
+E0 baseline,2,RI,-17,reactor trip,,7.0,
+E0 baseline,2,RI,-17,HPI start,,8.0,
+E0 baseline,2,RI,-12,reactor trip,59.0,45.0,-14.0
+E0 baseline,2,RI,-12,HPI start,,9.0,
+E0 baseline,2,RI,-7,reactor trip,,,
+E0 baseline,2,RI,-7,HPI start,,9.0,
+E0 baseline,2,RI,-2,reactor trip,49.0,15.0,-34.0
+E0 baseline,2,RI,-2,HPI start,,10.0,
+E0 baseline,2,RW,1,reactor trip,30.0,28.0,-2.0
+E0 baseline,2,RW,1,HPI start,,22.0,
+E0 baseline,2,RW,6,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RW,6,HPI start,7.0,6.0,-1.0
+E0 baseline,2,RW,11,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RW,11,HPI start,7.0,6.0,-1.0
+E0 baseline,2,RW,16,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RW,16,HPI start,7.0,6.0,-1.0
+E0 baseline,2,RW,21,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RW,21,HPI start,6.0,6.0,0.0
+E0 baseline,2,RW,26,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RW,26,HPI start,6.0,6.0,0.0
+E0 baseline,2,RW,31,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RW,31,HPI start,6.0,6.0,0.0
+E0 baseline,2,RW,36,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RW,36,HPI start,7.0,6.0,-1.0
+E0 baseline,2,RW,41,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RW,41,HPI start,7.0,6.0,-1.0
+E0 baseline,2,RW,46,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RW,46,HPI start,7.0,6.0,-1.0
+E0 baseline,2,RW,51,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RW,51,HPI start,7.0,6.0,-1.0
+E0 baseline,2,RW,56,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RW,56,HPI start,6.0,6.0,0.0
+E0 baseline,2,RW,61,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RW,61,HPI start,6.0,6.0,0.0
+E0 baseline,2,RW,66,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RW,66,HPI start,6.0,6.0,0.0
+E0 baseline,2,RW,71,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RW,71,HPI start,6.0,6.0,0.0
+E0 baseline,2,RW,76,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RW,76,HPI start,6.0,6.0,0.0
+E0 baseline,2,RW,81,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RW,81,HPI start,6.0,6.0,0.0
+E0 baseline,2,RW,86,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RW,86,HPI start,6.0,6.0,0.0
+E0 baseline,2,RW,91,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RW,91,HPI start,6.0,6.0,0.0
+E0 baseline,2,RW,96,reactor trip,1.0,1.0,0.0
+E0 baseline,2,RW,96,HPI start,6.0,6.0,0.0
+E0 baseline,2,SGATR,1,reactor trip,,20.0,
+E0 baseline,2,SGATR,1,HPI start,,15.0,
+E0 baseline,2,SGATR,6,reactor trip,,19.0,
+E0 baseline,2,SGATR,6,HPI start,,14.0,
+E0 baseline,2,SGATR,11,reactor trip,,20.0,
+E0 baseline,2,SGATR,11,HPI start,,14.0,
+E0 baseline,2,SGATR,16,reactor trip,,21.0,
+E0 baseline,2,SGATR,16,HPI start,,14.0,
+E0 baseline,2,SGATR,21,reactor trip,,24.0,
+E0 baseline,2,SGATR,21,HPI start,,14.0,
+E0 baseline,2,SGATR,26,reactor trip,,24.0,
+E0 baseline,2,SGATR,26,HPI start,,15.0,
+E0 baseline,2,SGATR,31,reactor trip,,25.0,
+E0 baseline,2,SGATR,31,HPI start,,17.0,
+E0 baseline,2,SGATR,36,reactor trip,,29.0,
+E0 baseline,2,SGATR,36,HPI start,,18.0,
+E0 baseline,2,SGATR,41,reactor trip,,31.0,
+E0 baseline,2,SGATR,41,HPI start,,21.0,
+E0 baseline,2,SGATR,46,reactor trip,,37.0,
+E0 baseline,2,SGATR,46,HPI start,,29.0,
+E0 baseline,2,SGATR,51,reactor trip,,42.0,
+E0 baseline,2,SGATR,51,HPI start,,32.0,
+E0 baseline,2,SGATR,56,reactor trip,,44.0,
+E0 baseline,2,SGATR,56,HPI start,,33.0,
+E0 baseline,2,SGATR,61,reactor trip,,42.0,
+E0 baseline,2,SGATR,61,HPI start,,33.0,
+E0 baseline,2,SGATR,66,reactor trip,,41.0,
+E0 baseline,2,SGATR,66,HPI start,,32.0,
+E0 baseline,2,SGATR,71,reactor trip,,36.0,
+E0 baseline,2,SGATR,71,HPI start,,32.0,
+E0 baseline,2,SGATR,76,reactor trip,,34.0,
+E0 baseline,2,SGATR,76,HPI start,,30.0,
+E0 baseline,2,SGATR,81,reactor trip,,32.0,
+E0 baseline,2,SGATR,81,HPI start,,28.0,
+E0 baseline,2,SGATR,86,reactor trip,,30.0,
+E0 baseline,2,SGATR,86,HPI start,,26.0,
+E0 baseline,2,SGATR,91,reactor trip,,29.0,
+E0 baseline,2,SGATR,91,HPI start,,24.0,
+E0 baseline,2,SGATR,96,reactor trip,,28.0,
+E0 baseline,2,SGATR,96,HPI start,,22.0,
+E0 baseline,2,SGBTR,1,reactor trip,,20.0,
+E0 baseline,2,SGBTR,1,HPI start,,15.0,
+E0 baseline,2,SGBTR,6,reactor trip,,19.0,
+E0 baseline,2,SGBTR,6,HPI start,,14.0,
+E0 baseline,2,SGBTR,11,reactor trip,,19.0,
+E0 baseline,2,SGBTR,11,HPI start,,14.0,
+E0 baseline,2,SGBTR,16,reactor trip,,20.0,
+E0 baseline,2,SGBTR,16,HPI start,,14.0,
+E0 baseline,2,SGBTR,21,reactor trip,,23.0,
+E0 baseline,2,SGBTR,21,HPI start,,14.0,
+E0 baseline,2,SGBTR,26,reactor trip,,23.0,
+E0 baseline,2,SGBTR,26,HPI start,,16.0,
+E0 baseline,2,SGBTR,31,reactor trip,,26.0,
+E0 baseline,2,SGBTR,31,HPI start,,17.0,
+E0 baseline,2,SGBTR,36,reactor trip,,30.0,
+E0 baseline,2,SGBTR,36,HPI start,,18.0,
+E0 baseline,2,SGBTR,41,reactor trip,,33.0,
+E0 baseline,2,SGBTR,41,HPI start,,21.0,
+E0 baseline,2,SGBTR,46,reactor trip,,39.0,
+E0 baseline,2,SGBTR,46,HPI start,,27.0,
+E0 baseline,2,SGBTR,51,reactor trip,,41.0,
+E0 baseline,2,SGBTR,51,HPI start,,31.0,
+E0 baseline,2,SGBTR,56,reactor trip,,40.0,
+E0 baseline,2,SGBTR,56,HPI start,,32.0,
+E0 baseline,2,SGBTR,61,reactor trip,,39.0,
+E0 baseline,2,SGBTR,61,HPI start,,32.0,
+E0 baseline,2,SGBTR,66,reactor trip,,37.0,
+E0 baseline,2,SGBTR,66,HPI start,,31.0,
+E0 baseline,2,SGBTR,71,reactor trip,,35.0,
+E0 baseline,2,SGBTR,71,HPI start,,29.0,
+E0 baseline,2,SGBTR,76,reactor trip,,32.0,
+E0 baseline,2,SGBTR,76,HPI start,,27.0,
+E0 baseline,2,SGBTR,81,reactor trip,,31.0,
+E0 baseline,2,SGBTR,81,HPI start,,25.0,
+E0 baseline,2,SGBTR,86,reactor trip,,36.0,
+E0 baseline,2,SGBTR,86,HPI start,,23.0,
+E0 baseline,2,SGBTR,91,reactor trip,,,
+E0 baseline,2,SGBTR,91,HPI start,,21.0,
+E0 baseline,2,SGBTR,96,reactor trip,,36.0,
+E0 baseline,2,SGBTR,96,HPI start,,19.0,
+E0 baseline,2,SGBTR,101,reactor trip,58.0,34.0,-24.0
+E0 baseline,2,SGBTR,101,HPI start,59.0,17.0,-42.0
+E0 baseline,2,SGBTR,106,reactor trip,53.0,34.0,-19.0
+E0 baseline,2,SGBTR,106,HPI start,54.0,15.0,-39.0
+E0 baseline,2,SLBIC,1,reactor trip,,21.0,
+E0 baseline,2,SLBIC,1,HPI start,,15.0,
+E0 baseline,2,SLBIC,6,reactor trip,,21.0,
+E0 baseline,2,SLBIC,6,HPI start,,15.0,
+E0 baseline,2,SLBIC,11,reactor trip,,20.0,
+E0 baseline,2,SLBIC,11,HPI start,,15.0,
+E0 baseline,2,SLBIC,16,reactor trip,,20.0,
+E0 baseline,2,SLBIC,16,HPI start,,15.0,
+E0 baseline,2,SLBIC,21,reactor trip,,20.0,
+E0 baseline,2,SLBIC,21,HPI start,,15.0,
+E0 baseline,2,SLBIC,26,reactor trip,37.0,20.0,-17.0
+E0 baseline,2,SLBIC,26,HPI start,36.0,15.0,-21.0
+E0 baseline,2,SLBIC,31,reactor trip,31.0,20.0,-11.0
+E0 baseline,2,SLBIC,31,HPI start,30.0,15.0,-15.0
+E0 baseline,2,SLBIC,36,reactor trip,27.0,20.0,-7.0
+E0 baseline,2,SLBIC,36,HPI start,26.0,15.0,-11.0
+E0 baseline,2,SLBIC,41,reactor trip,24.0,20.0,-4.0
+E0 baseline,2,SLBIC,41,HPI start,23.0,15.0,-8.0
+E0 baseline,2,SLBIC,46,reactor trip,21.0,20.0,-1.0
+E0 baseline,2,SLBIC,46,HPI start,21.0,15.0,-6.0
+E0 baseline,2,SLBIC,51,reactor trip,19.0,20.0,1.0
+E0 baseline,2,SLBIC,51,HPI start,19.0,15.0,-4.0
+E0 baseline,2,SLBIC,56,reactor trip,18.0,20.0,2.0
+E0 baseline,2,SLBIC,56,HPI start,17.0,15.0,-2.0
+E0 baseline,2,SLBIC,61,reactor trip,16.0,20.0,4.0
+E0 baseline,2,SLBIC,61,HPI start,16.0,15.0,-1.0
+E0 baseline,2,SLBIC,66,reactor trip,15.0,20.0,5.0
+E0 baseline,2,SLBIC,66,HPI start,15.0,15.0,0.0
+E0 baseline,2,SLBIC,71,reactor trip,14.0,20.0,6.0
+E0 baseline,2,SLBIC,71,HPI start,14.0,15.0,1.0
+E0 baseline,2,SLBIC,76,reactor trip,14.0,20.0,6.0
+E0 baseline,2,SLBIC,76,HPI start,13.0,15.0,2.0
+E0 baseline,2,SLBIC,81,reactor trip,13.0,20.0,7.0
+E0 baseline,2,SLBIC,81,HPI start,12.0,16.0,4.0
+E0 baseline,2,SLBIC,86,reactor trip,12.0,20.0,8.0
+E0 baseline,2,SLBIC,86,HPI start,11.0,16.0,5.0
+E0 baseline,2,SLBIC,91,reactor trip,12.0,21.0,9.0
+E0 baseline,2,SLBIC,91,HPI start,11.0,16.0,5.0
+E0 baseline,2,SLBIC,96,reactor trip,11.0,21.0,10.0
+E0 baseline,2,SLBIC,96,HPI start,10.0,16.0,6.0
+E0 baseline,2,SLBIC,101,reactor trip,11.0,21.0,10.0
+E0 baseline,2,SLBIC,101,HPI start,10.0,16.0,6.0
+E0 baseline,3,FLB,1,reactor trip,,56.0,
+E0 baseline,3,FLB,1,HPI start,,,
+E0 baseline,3,FLB,6,reactor trip,,27.0,
+E0 baseline,3,FLB,6,HPI start,,,
+E0 baseline,3,FLB,11,reactor trip,54.0,24.0,-30.0
+E0 baseline,3,FLB,11,HPI start,53.0,,
+E0 baseline,3,FLB,16,reactor trip,37.0,22.0,-15.0
+E0 baseline,3,FLB,16,HPI start,36.0,,
+E0 baseline,3,FLB,21,reactor trip,28.0,21.0,-7.0
+E0 baseline,3,FLB,21,HPI start,28.0,,
+E0 baseline,3,FLB,26,reactor trip,23.0,21.0,-2.0
+E0 baseline,3,FLB,26,HPI start,22.0,,
+E0 baseline,3,FLB,31,reactor trip,19.0,21.0,2.0
+E0 baseline,3,FLB,31,HPI start,19.0,36.0,17.0
+E0 baseline,3,FLB,36,reactor trip,17.0,20.0,3.0
+E0 baseline,3,FLB,36,HPI start,16.0,39.0,23.0
+E0 baseline,3,FLB,41,reactor trip,15.0,20.0,5.0
+E0 baseline,3,FLB,41,HPI start,14.0,29.0,15.0
+E0 baseline,3,FLB,46,reactor trip,13.0,20.0,7.0
+E0 baseline,3,FLB,46,HPI start,13.0,26.0,13.0
+E0 baseline,3,FLB,51,reactor trip,12.0,19.0,7.0
+E0 baseline,3,FLB,51,HPI start,11.0,23.0,12.0
+E0 baseline,3,FLB,56,reactor trip,11.0,17.0,6.0
+E0 baseline,3,FLB,56,HPI start,10.0,18.0,8.0
+E0 baseline,3,FLB,61,reactor trip,10.0,15.0,5.0
+E0 baseline,3,FLB,61,HPI start,10.0,15.0,5.0
+E0 baseline,3,FLB,66,reactor trip,10.0,14.0,4.0
+E0 baseline,3,FLB,66,HPI start,9.0,14.0,5.0
+E0 baseline,3,FLB,71,reactor trip,9.0,14.0,5.0
+E0 baseline,3,FLB,71,HPI start,8.0,13.0,5.0
+E0 baseline,3,FLB,76,reactor trip,8.0,13.0,5.0
+E0 baseline,3,FLB,76,HPI start,8.0,12.0,4.0
+E0 baseline,3,FLB,81,reactor trip,8.0,13.0,5.0
+E0 baseline,3,FLB,81,HPI start,7.0,12.0,5.0
+E0 baseline,3,FLB,86,reactor trip,8.0,12.0,4.0
+E0 baseline,3,FLB,86,HPI start,7.0,11.0,4.0
+E0 baseline,3,FLB,91,reactor trip,7.0,12.0,5.0
+E0 baseline,3,FLB,91,HPI start,6.0,11.0,5.0
+E0 baseline,3,FLB,96,reactor trip,7.0,11.0,4.0
+E0 baseline,3,FLB,96,HPI start,6.0,10.0,4.0
+E0 baseline,3,LLB,1,reactor trip,,60.0,
+E0 baseline,3,LLB,1,HPI start,,,
+E0 baseline,3,LLB,6,reactor trip,,52.0,
+E0 baseline,3,LLB,6,HPI start,,,
+E0 baseline,3,LLB,11,reactor trip,,34.0,
+E0 baseline,3,LLB,11,HPI start,,,
+E0 baseline,3,LLB,16,reactor trip,,34.0,
+E0 baseline,3,LLB,16,HPI start,,43.0,
+E0 baseline,3,LLB,21,reactor trip,,33.0,
+E0 baseline,3,LLB,21,HPI start,,41.0,
+E0 baseline,3,LLB,26,reactor trip,,32.0,
+E0 baseline,3,LLB,26,HPI start,,40.0,
+E0 baseline,3,LLB,31,reactor trip,,31.0,
+E0 baseline,3,LLB,31,HPI start,,,
+E0 baseline,3,LLB,36,reactor trip,,31.0,
+E0 baseline,3,LLB,36,HPI start,,,
+E0 baseline,3,LLB,41,reactor trip,,31.0,
+E0 baseline,3,LLB,41,HPI start,,,
+E0 baseline,3,LLB,46,reactor trip,,31.0,
+E0 baseline,3,LLB,46,HPI start,,,
+E0 baseline,3,LLB,51,reactor trip,,31.0,
+E0 baseline,3,LLB,51,HPI start,,,
+E0 baseline,3,LLB,56,reactor trip,,32.0,
+E0 baseline,3,LLB,56,HPI start,,,
+E0 baseline,3,LLB,61,reactor trip,,34.0,
+E0 baseline,3,LLB,61,HPI start,,,
+E0 baseline,3,LLB,66,reactor trip,,36.0,
+E0 baseline,3,LLB,66,HPI start,,,
+E0 baseline,3,LLB,71,reactor trip,,39.0,
+E0 baseline,3,LLB,71,HPI start,,,
+E0 baseline,3,LLB,76,reactor trip,,47.0,
+E0 baseline,3,LLB,76,HPI start,,,
+E0 baseline,3,LLB,81,reactor trip,,50.0,
+E0 baseline,3,LLB,81,HPI start,,57.0,
+E0 baseline,3,LLB,86,reactor trip,,46.0,
+E0 baseline,3,LLB,86,HPI start,,,
+E0 baseline,3,LLB,91,reactor trip,,30.0,
+E0 baseline,3,LLB,91,HPI start,,,
+E0 baseline,3,LLB,96,reactor trip,,26.0,
+E0 baseline,3,LLB,96,HPI start,,,
+E0 baseline,3,LLB,101,reactor trip,,26.0,
+E0 baseline,3,LLB,101,HPI start,,,
+E0 baseline,3,LOCA,1,reactor trip,,17.0,
+E0 baseline,3,LOCA,1,HPI start,,17.0,
+E0 baseline,3,LOCA,6,reactor trip,24.0,10.0,-14.0
+E0 baseline,3,LOCA,6,HPI start,25.0,9.0,-16.0
+E0 baseline,3,LOCA,11,reactor trip,11.0,8.0,-3.0
+E0 baseline,3,LOCA,11,HPI start,12.0,7.0,-5.0
+E0 baseline,3,LOCA,16,reactor trip,7.0,7.0,0.0
+E0 baseline,3,LOCA,16,HPI start,8.0,6.0,-2.0
+E0 baseline,3,LOCA,21,reactor trip,6.0,6.0,0.0
+E0 baseline,3,LOCA,21,HPI start,6.0,5.0,-1.0
+E0 baseline,3,LOCA,26,reactor trip,5.0,5.0,0.0
+E0 baseline,3,LOCA,26,HPI start,5.0,4.0,-1.0
+E0 baseline,3,LOCA,31,reactor trip,4.0,4.0,0.0
+E0 baseline,3,LOCA,31,HPI start,4.0,4.0,0.0
+E0 baseline,3,LOCA,36,reactor trip,4.0,4.0,0.0
+E0 baseline,3,LOCA,36,HPI start,4.0,3.0,-1.0
+E0 baseline,3,LOCA,41,reactor trip,3.0,3.0,0.0
+E0 baseline,3,LOCA,41,HPI start,3.0,3.0,0.0
+E0 baseline,3,LOCA,46,reactor trip,3.0,3.0,0.0
+E0 baseline,3,LOCA,46,HPI start,3.0,3.0,0.0
+E0 baseline,3,LOCA,51,reactor trip,3.0,3.0,0.0
+E0 baseline,3,LOCA,51,HPI start,3.0,2.0,-1.0
+E0 baseline,3,LOCA,56,reactor trip,3.0,3.0,0.0
+E0 baseline,3,LOCA,56,HPI start,3.0,2.0,-1.0
+E0 baseline,3,LOCA,61,reactor trip,2.0,3.0,1.0
+E0 baseline,3,LOCA,61,HPI start,2.0,2.0,0.0
+E0 baseline,3,LOCA,66,reactor trip,2.0,2.0,0.0
+E0 baseline,3,LOCA,66,HPI start,2.0,2.0,0.0
+E0 baseline,3,LOCA,71,reactor trip,2.0,9.0,7.0
+E0 baseline,3,LOCA,71,HPI start,2.0,2.0,0.0
+E0 baseline,3,LOCA,76,reactor trip,2.0,2.0,0.0
+E0 baseline,3,LOCA,76,HPI start,2.0,2.0,0.0
+E0 baseline,3,LOCA,81,reactor trip,2.0,2.0,0.0
+E0 baseline,3,LOCA,81,HPI start,2.0,2.0,0.0
+E0 baseline,3,LOCA,86,reactor trip,2.0,2.0,0.0
+E0 baseline,3,LOCA,86,HPI start,2.0,2.0,0.0
+E0 baseline,3,LOCA,91,reactor trip,2.0,2.0,0.0
+E0 baseline,3,LOCA,91,HPI start,2.0,2.0,0.0
+E0 baseline,3,LOCA,96,reactor trip,2.0,2.0,0.0
+E0 baseline,3,LOCA,96,HPI start,2.0,2.0,0.0
+E0 baseline,3,LOCAC,1,reactor trip,,60.0,
+E0 baseline,3,LOCAC,1,HPI start,,,
+E0 baseline,3,LOCAC,6,reactor trip,24.0,47.0,23.0
+E0 baseline,3,LOCAC,6,HPI start,25.0,46.0,21.0
+E0 baseline,3,LOCAC,11,reactor trip,11.0,12.0,1.0
+E0 baseline,3,LOCAC,11,HPI start,12.0,9.0,-3.0
+E0 baseline,3,LOCAC,16,reactor trip,8.0,8.0,0.0
+E0 baseline,3,LOCAC,16,HPI start,8.0,7.0,-1.0
+E0 baseline,3,LOCAC,21,reactor trip,6.0,7.0,1.0
+E0 baseline,3,LOCAC,21,HPI start,6.0,6.0,0.0
+E0 baseline,3,LOCAC,27,reactor trip,5.0,6.0,1.0
+E0 baseline,3,LOCAC,27,HPI start,5.0,5.0,0.0
+E0 baseline,3,LOCAC,33,reactor trip,4.0,4.0,0.0
+E0 baseline,3,LOCAC,33,HPI start,4.0,4.0,0.0
+E0 baseline,3,LOCAC,38,reactor trip,3.0,4.0,1.0
+E0 baseline,3,LOCAC,38,HPI start,4.0,3.0,-1.0
+E0 baseline,3,LOCAC,43,reactor trip,3.0,3.0,0.0
+E0 baseline,3,LOCAC,43,HPI start,3.0,3.0,0.0
+E0 baseline,3,LOCAC,48,reactor trip,3.0,3.0,0.0
+E0 baseline,3,LOCAC,48,HPI start,3.0,3.0,0.0
+E0 baseline,3,LOCAC,53,reactor trip,3.0,3.0,0.0
+E0 baseline,3,LOCAC,53,HPI start,3.0,2.0,-1.0
+E0 baseline,3,LOCAC,58,reactor trip,3.0,3.0,0.0
+E0 baseline,3,LOCAC,58,HPI start,3.0,2.0,-1.0
+E0 baseline,3,LOCAC,63,reactor trip,2.0,2.0,0.0
+E0 baseline,3,LOCAC,63,HPI start,2.0,2.0,0.0
+E0 baseline,3,LOCAC,68,reactor trip,2.0,3.0,1.0
+E0 baseline,3,LOCAC,68,HPI start,2.0,2.0,0.0
+E0 baseline,3,LOCAC,73,reactor trip,2.0,3.0,1.0
+E0 baseline,3,LOCAC,73,HPI start,2.0,2.0,0.0
+E0 baseline,3,LOCAC,78,reactor trip,2.0,2.0,0.0
+E0 baseline,3,LOCAC,78,HPI start,2.0,2.0,0.0
+E0 baseline,3,LOCAC,83,reactor trip,2.0,2.0,0.0
+E0 baseline,3,LOCAC,83,HPI start,2.0,2.0,0.0
+E0 baseline,3,LOCAC,88,reactor trip,2.0,2.0,0.0
+E0 baseline,3,LOCAC,88,HPI start,2.0,2.0,0.0
+E0 baseline,3,LOCAC,93,reactor trip,2.0,2.0,0.0
+E0 baseline,3,LOCAC,93,HPI start,2.0,2.0,0.0
+E0 baseline,3,LOCAC,98,reactor trip,2.0,2.0,0.0
+E0 baseline,3,LOCAC,98,HPI start,2.0,2.0,0.0
+E0 baseline,3,LR,1,reactor trip,,24.0,
+E0 baseline,3,LR,1,HPI start,,,
+E0 baseline,3,LR,6,reactor trip,,27.0,
+E0 baseline,3,LR,6,HPI start,,,
+E0 baseline,3,LR,11,reactor trip,,41.0,
+E0 baseline,3,LR,11,HPI start,,54.0,
+E0 baseline,3,LR,16,reactor trip,,44.0,
+E0 baseline,3,LR,16,HPI start,,,
+E0 baseline,3,LR,21,reactor trip,,,
+E0 baseline,3,LR,21,HPI start,,33.0,
+E0 baseline,3,LR,26,reactor trip,,46.0,
+E0 baseline,3,LR,26,HPI start,,,
+E0 baseline,3,LR,31,reactor trip,,,
+E0 baseline,3,LR,31,HPI start,,,
+E0 baseline,3,LR,36,reactor trip,,39.0,
+E0 baseline,3,LR,36,HPI start,,42.0,
+E0 baseline,3,LR,41,reactor trip,,51.0,
+E0 baseline,3,LR,41,HPI start,,49.0,
+E0 baseline,3,LR,46,reactor trip,,41.0,
+E0 baseline,3,LR,46,HPI start,,9.0,
+E0 baseline,3,LR,51,reactor trip,,52.0,
+E0 baseline,3,LR,51,HPI start,,8.0,
+E0 baseline,3,LR,56,reactor trip,,,
+E0 baseline,3,LR,56,HPI start,,8.0,
+E0 baseline,3,LR,61,reactor trip,,19.0,
+E0 baseline,3,LR,61,HPI start,,7.0,
+E0 baseline,3,LR,66,reactor trip,,18.0,
+E0 baseline,3,LR,66,HPI start,,6.0,
+E0 baseline,3,LR,71,reactor trip,,18.0,
+E0 baseline,3,LR,71,HPI start,,7.0,
+E0 baseline,3,LR,76,reactor trip,,17.0,
+E0 baseline,3,LR,76,HPI start,,4.0,
+E0 baseline,3,LR,81,reactor trip,,17.0,
+E0 baseline,3,LR,81,HPI start,,4.0,
+E0 baseline,3,LR,86,reactor trip,,4.0,
+E0 baseline,3,LR,86,HPI start,,3.0,
+E0 baseline,3,LR,91,reactor trip,,4.0,
+E0 baseline,3,LR,91,HPI start,,3.0,
+E0 baseline,3,LR,96,reactor trip,,,
+E0 baseline,3,LR,96,HPI start,,7.0,
+E0 baseline,3,RI,-82,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RI,-82,HPI start,2.0,2.0,0.0
+E0 baseline,3,RI,-77,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RI,-77,HPI start,3.0,2.0,-1.0
+E0 baseline,3,RI,-72,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RI,-72,HPI start,3.0,2.0,-1.0
+E0 baseline,3,RI,-67,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RI,-67,HPI start,3.0,2.0,-1.0
+E0 baseline,3,RI,-62,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RI,-62,HPI start,3.0,2.0,-1.0
+E0 baseline,3,RI,-57,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RI,-57,HPI start,3.0,2.0,-1.0
+E0 baseline,3,RI,-52,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RI,-52,HPI start,3.0,2.0,-1.0
+E0 baseline,3,RI,-47,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RI,-47,HPI start,4.0,2.0,-2.0
+E0 baseline,3,RI,-42,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RI,-42,HPI start,,2.0,
+E0 baseline,3,RI,-37,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RI,-37,HPI start,,2.0,
+E0 baseline,3,RI,-32,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RI,-32,HPI start,,2.0,
+E0 baseline,3,RI,-27,reactor trip,,3.0,
+E0 baseline,3,RI,-27,HPI start,,2.0,
+E0 baseline,3,RI,-22,reactor trip,,2.0,
+E0 baseline,3,RI,-22,HPI start,,2.0,
+E0 baseline,3,RI,-17,reactor trip,,9.0,
+E0 baseline,3,RI,-17,HPI start,,7.0,
+E0 baseline,3,RI,-12,reactor trip,59.0,26.0,-33.0
+E0 baseline,3,RI,-12,HPI start,,7.0,
+E0 baseline,3,RI,-7,reactor trip,,7.0,
+E0 baseline,3,RI,-7,HPI start,,2.0,
+E0 baseline,3,RI,-2,reactor trip,49.0,53.0,4.0
+E0 baseline,3,RI,-2,HPI start,,4.0,
+E0 baseline,3,RW,1,reactor trip,30.0,60.0,30.0
+E0 baseline,3,RW,1,HPI start,,,
+E0 baseline,3,RW,6,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RW,6,HPI start,7.0,4.0,-3.0
+E0 baseline,3,RW,11,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RW,11,HPI start,7.0,4.0,-3.0
+E0 baseline,3,RW,16,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RW,16,HPI start,7.0,4.0,-3.0
+E0 baseline,3,RW,21,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RW,21,HPI start,6.0,4.0,-2.0
+E0 baseline,3,RW,26,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RW,26,HPI start,6.0,4.0,-2.0
+E0 baseline,3,RW,31,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RW,31,HPI start,6.0,4.0,-2.0
+E0 baseline,3,RW,36,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RW,36,HPI start,7.0,4.0,-3.0
+E0 baseline,3,RW,41,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RW,41,HPI start,7.0,4.0,-3.0
+E0 baseline,3,RW,46,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RW,46,HPI start,7.0,4.0,-3.0
+E0 baseline,3,RW,51,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RW,51,HPI start,7.0,4.0,-3.0
+E0 baseline,3,RW,56,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RW,56,HPI start,6.0,4.0,-2.0
+E0 baseline,3,RW,61,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RW,61,HPI start,6.0,4.0,-2.0
+E0 baseline,3,RW,66,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RW,66,HPI start,6.0,4.0,-2.0
+E0 baseline,3,RW,71,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RW,71,HPI start,6.0,4.0,-2.0
+E0 baseline,3,RW,76,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RW,76,HPI start,6.0,4.0,-2.0
+E0 baseline,3,RW,81,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RW,81,HPI start,6.0,4.0,-2.0
+E0 baseline,3,RW,86,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RW,86,HPI start,6.0,4.0,-2.0
+E0 baseline,3,RW,91,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RW,91,HPI start,6.0,4.0,-2.0
+E0 baseline,3,RW,96,reactor trip,1.0,1.0,0.0
+E0 baseline,3,RW,96,HPI start,6.0,4.0,-2.0
+E0 baseline,3,SGATR,1,reactor trip,,59.0,
+E0 baseline,3,SGATR,1,HPI start,,,
+E0 baseline,3,SGATR,6,reactor trip,,37.0,
+E0 baseline,3,SGATR,6,HPI start,,40.0,
+E0 baseline,3,SGATR,11,reactor trip,,48.0,
+E0 baseline,3,SGATR,11,HPI start,,,
+E0 baseline,3,SGATR,16,reactor trip,,,
+E0 baseline,3,SGATR,16,HPI start,,19.0,
+E0 baseline,3,SGATR,21,reactor trip,,,
+E0 baseline,3,SGATR,21,HPI start,,17.0,
+E0 baseline,3,SGATR,26,reactor trip,,,
+E0 baseline,3,SGATR,26,HPI start,,16.0,
+E0 baseline,3,SGATR,31,reactor trip,,45.0,
+E0 baseline,3,SGATR,31,HPI start,,14.0,
+E0 baseline,3,SGATR,36,reactor trip,,34.0,
+E0 baseline,3,SGATR,36,HPI start,,12.0,
+E0 baseline,3,SGATR,41,reactor trip,,21.0,
+E0 baseline,3,SGATR,41,HPI start,,11.0,
+E0 baseline,3,SGATR,46,reactor trip,,19.0,
+E0 baseline,3,SGATR,46,HPI start,,11.0,
+E0 baseline,3,SGATR,51,reactor trip,,18.0,
+E0 baseline,3,SGATR,51,HPI start,,11.0,
+E0 baseline,3,SGATR,56,reactor trip,,17.0,
+E0 baseline,3,SGATR,56,HPI start,,10.0,
+E0 baseline,3,SGATR,61,reactor trip,,16.0,
+E0 baseline,3,SGATR,61,HPI start,,10.0,
+E0 baseline,3,SGATR,66,reactor trip,,16.0,
+E0 baseline,3,SGATR,66,HPI start,,10.0,
+E0 baseline,3,SGATR,71,reactor trip,,17.0,
+E0 baseline,3,SGATR,71,HPI start,,11.0,
+E0 baseline,3,SGATR,76,reactor trip,,17.0,
+E0 baseline,3,SGATR,76,HPI start,,11.0,
+E0 baseline,3,SGATR,81,reactor trip,,19.0,
+E0 baseline,3,SGATR,81,HPI start,,11.0,
+E0 baseline,3,SGATR,86,reactor trip,,19.0,
+E0 baseline,3,SGATR,86,HPI start,,11.0,
+E0 baseline,3,SGATR,91,reactor trip,,18.0,
+E0 baseline,3,SGATR,91,HPI start,,11.0,
+E0 baseline,3,SGATR,96,reactor trip,,17.0,
+E0 baseline,3,SGATR,96,HPI start,,11.0,
+E0 baseline,3,SGBTR,1,reactor trip,,60.0,
+E0 baseline,3,SGBTR,1,HPI start,,,
+E0 baseline,3,SGBTR,6,reactor trip,,34.0,
+E0 baseline,3,SGBTR,6,HPI start,,41.0,
+E0 baseline,3,SGBTR,11,reactor trip,,48.0,
+E0 baseline,3,SGBTR,11,HPI start,,52.0,
+E0 baseline,3,SGBTR,16,reactor trip,,50.0,
+E0 baseline,3,SGBTR,16,HPI start,,,
+E0 baseline,3,SGBTR,21,reactor trip,,51.0,
+E0 baseline,3,SGBTR,21,HPI start,,,
+E0 baseline,3,SGBTR,26,reactor trip,,60.0,
+E0 baseline,3,SGBTR,26,HPI start,,,
+E0 baseline,3,SGBTR,31,reactor trip,,45.0,
+E0 baseline,3,SGBTR,31,HPI start,,47.0,
+E0 baseline,3,SGBTR,36,reactor trip,,36.0,
+E0 baseline,3,SGBTR,36,HPI start,,14.0,
+E0 baseline,3,SGBTR,41,reactor trip,,41.0,
+E0 baseline,3,SGBTR,41,HPI start,,12.0,
+E0 baseline,3,SGBTR,46,reactor trip,,33.0,
+E0 baseline,3,SGBTR,46,HPI start,,11.0,
+E0 baseline,3,SGBTR,51,reactor trip,,25.0,
+E0 baseline,3,SGBTR,51,HPI start,,11.0,
+E0 baseline,3,SGBTR,56,reactor trip,,21.0,
+E0 baseline,3,SGBTR,56,HPI start,,11.0,
+E0 baseline,3,SGBTR,61,reactor trip,,18.0,
+E0 baseline,3,SGBTR,61,HPI start,,10.0,
+E0 baseline,3,SGBTR,66,reactor trip,,17.0,
+E0 baseline,3,SGBTR,66,HPI start,,11.0,
+E0 baseline,3,SGBTR,71,reactor trip,,17.0,
+E0 baseline,3,SGBTR,71,HPI start,,11.0,
+E0 baseline,3,SGBTR,76,reactor trip,,17.0,
+E0 baseline,3,SGBTR,76,HPI start,,11.0,
+E0 baseline,3,SGBTR,81,reactor trip,,17.0,
+E0 baseline,3,SGBTR,81,HPI start,,12.0,
+E0 baseline,3,SGBTR,86,reactor trip,,18.0,
+E0 baseline,3,SGBTR,86,HPI start,,12.0,
+E0 baseline,3,SGBTR,91,reactor trip,,18.0,
+E0 baseline,3,SGBTR,91,HPI start,,13.0,
+E0 baseline,3,SGBTR,96,reactor trip,,19.0,
+E0 baseline,3,SGBTR,96,HPI start,,14.0,
+E0 baseline,3,SGBTR,101,reactor trip,58.0,20.0,-38.0
+E0 baseline,3,SGBTR,101,HPI start,59.0,15.0,-44.0
+E0 baseline,3,SGBTR,106,reactor trip,53.0,21.0,-32.0
+E0 baseline,3,SGBTR,106,HPI start,54.0,16.0,-38.0
+E0 baseline,3,SLBIC,1,reactor trip,,18.0,
+E0 baseline,3,SLBIC,1,HPI start,,10.0,
+E0 baseline,3,SLBIC,6,reactor trip,,19.0,
+E0 baseline,3,SLBIC,6,HPI start,,11.0,
+E0 baseline,3,SLBIC,11,reactor trip,,20.0,
+E0 baseline,3,SLBIC,11,HPI start,,11.0,
+E0 baseline,3,SLBIC,16,reactor trip,,21.0,
+E0 baseline,3,SLBIC,16,HPI start,,13.0,
+E0 baseline,3,SLBIC,21,reactor trip,,22.0,
+E0 baseline,3,SLBIC,21,HPI start,,14.0,
+E0 baseline,3,SLBIC,26,reactor trip,37.0,33.0,-4.0
+E0 baseline,3,SLBIC,26,HPI start,36.0,,
+E0 baseline,3,SLBIC,31,reactor trip,31.0,32.0,1.0
+E0 baseline,3,SLBIC,31,HPI start,30.0,,
+E0 baseline,3,SLBIC,36,reactor trip,27.0,31.0,4.0
+E0 baseline,3,SLBIC,36,HPI start,26.0,,
+E0 baseline,3,SLBIC,41,reactor trip,24.0,30.0,6.0
+E0 baseline,3,SLBIC,41,HPI start,23.0,,
+E0 baseline,3,SLBIC,46,reactor trip,21.0,30.0,9.0
+E0 baseline,3,SLBIC,46,HPI start,21.0,,
+E0 baseline,3,SLBIC,51,reactor trip,19.0,29.0,10.0
+E0 baseline,3,SLBIC,51,HPI start,19.0,,
+E0 baseline,3,SLBIC,56,reactor trip,18.0,28.0,10.0
+E0 baseline,3,SLBIC,56,HPI start,17.0,,
+E0 baseline,3,SLBIC,61,reactor trip,16.0,28.0,12.0
+E0 baseline,3,SLBIC,61,HPI start,16.0,,
+E0 baseline,3,SLBIC,66,reactor trip,15.0,27.0,12.0
+E0 baseline,3,SLBIC,66,HPI start,15.0,,
+E0 baseline,3,SLBIC,71,reactor trip,14.0,27.0,13.0
+E0 baseline,3,SLBIC,71,HPI start,14.0,,
+E0 baseline,3,SLBIC,76,reactor trip,14.0,27.0,13.0
+E0 baseline,3,SLBIC,76,HPI start,13.0,39.0,26.0
+E0 baseline,3,SLBIC,81,reactor trip,13.0,26.0,13.0
+E0 baseline,3,SLBIC,81,HPI start,12.0,,
+E0 baseline,3,SLBIC,86,reactor trip,12.0,26.0,14.0
+E0 baseline,3,SLBIC,86,HPI start,11.0,,
+E0 baseline,3,SLBIC,91,reactor trip,12.0,26.0,14.0
+E0 baseline,3,SLBIC,91,HPI start,11.0,37.0,26.0
+E0 baseline,3,SLBIC,96,reactor trip,11.0,25.0,14.0
+E0 baseline,3,SLBIC,96,HPI start,10.0,,
+E0 baseline,3,SLBIC,101,reactor trip,11.0,25.0,14.0
+E0 baseline,3,SLBIC,101,HPI start,10.0,37.0,27.0
+E0 baseline,4,FLB,1,reactor trip,,24.0,
+E0 baseline,4,FLB,1,HPI start,,22.0,
+E0 baseline,4,FLB,6,reactor trip,,25.0,
+E0 baseline,4,FLB,6,HPI start,,25.0,
+E0 baseline,4,FLB,11,reactor trip,54.0,27.0,-27.0
+E0 baseline,4,FLB,11,HPI start,53.0,21.0,-32.0
+E0 baseline,4,FLB,16,reactor trip,37.0,32.0,-5.0
+E0 baseline,4,FLB,16,HPI start,36.0,17.0,-19.0
+E0 baseline,4,FLB,21,reactor trip,28.0,29.0,1.0
+E0 baseline,4,FLB,21,HPI start,28.0,16.0,-12.0
+E0 baseline,4,FLB,26,reactor trip,23.0,26.0,3.0
+E0 baseline,4,FLB,26,HPI start,22.0,15.0,-7.0
+E0 baseline,4,FLB,31,reactor trip,19.0,25.0,6.0
+E0 baseline,4,FLB,31,HPI start,19.0,15.0,-4.0
+E0 baseline,4,FLB,36,reactor trip,17.0,25.0,8.0
+E0 baseline,4,FLB,36,HPI start,16.0,14.0,-2.0
+E0 baseline,4,FLB,41,reactor trip,15.0,24.0,9.0
+E0 baseline,4,FLB,41,HPI start,14.0,14.0,0.0
+E0 baseline,4,FLB,46,reactor trip,13.0,24.0,11.0
+E0 baseline,4,FLB,46,HPI start,13.0,14.0,1.0
+E0 baseline,4,FLB,51,reactor trip,12.0,22.0,10.0
+E0 baseline,4,FLB,51,HPI start,11.0,13.0,2.0
+E0 baseline,4,FLB,56,reactor trip,11.0,20.0,9.0
+E0 baseline,4,FLB,56,HPI start,10.0,13.0,3.0
+E0 baseline,4,FLB,61,reactor trip,10.0,17.0,7.0
+E0 baseline,4,FLB,61,HPI start,10.0,12.0,2.0
+E0 baseline,4,FLB,66,reactor trip,10.0,16.0,6.0
+E0 baseline,4,FLB,66,HPI start,9.0,12.0,3.0
+E0 baseline,4,FLB,71,reactor trip,9.0,15.0,6.0
+E0 baseline,4,FLB,71,HPI start,8.0,11.0,3.0
+E0 baseline,4,FLB,76,reactor trip,8.0,14.0,6.0
+E0 baseline,4,FLB,76,HPI start,8.0,11.0,3.0
+E0 baseline,4,FLB,81,reactor trip,8.0,13.0,5.0
+E0 baseline,4,FLB,81,HPI start,7.0,10.0,3.0
+E0 baseline,4,FLB,86,reactor trip,8.0,13.0,5.0
+E0 baseline,4,FLB,86,HPI start,7.0,10.0,3.0
+E0 baseline,4,FLB,91,reactor trip,7.0,12.0,5.0
+E0 baseline,4,FLB,91,HPI start,6.0,9.0,3.0
+E0 baseline,4,FLB,96,reactor trip,7.0,11.0,4.0
+E0 baseline,4,FLB,96,HPI start,6.0,8.0,2.0
+E0 baseline,4,LLB,1,reactor trip,,24.0,
+E0 baseline,4,LLB,1,HPI start,,22.0,
+E0 baseline,4,LLB,6,reactor trip,,24.0,
+E0 baseline,4,LLB,6,HPI start,,23.0,
+E0 baseline,4,LLB,11,reactor trip,,28.0,
+E0 baseline,4,LLB,11,HPI start,,26.0,
+E0 baseline,4,LLB,16,reactor trip,,32.0,
+E0 baseline,4,LLB,16,HPI start,,29.0,
+E0 baseline,4,LLB,21,reactor trip,,32.0,
+E0 baseline,4,LLB,21,HPI start,,20.0,
+E0 baseline,4,LLB,26,reactor trip,,28.0,
+E0 baseline,4,LLB,26,HPI start,,18.0,
+E0 baseline,4,LLB,31,reactor trip,,27.0,
+E0 baseline,4,LLB,31,HPI start,,17.0,
+E0 baseline,4,LLB,36,reactor trip,,26.0,
+E0 baseline,4,LLB,36,HPI start,,16.0,
+E0 baseline,4,LLB,41,reactor trip,,26.0,
+E0 baseline,4,LLB,41,HPI start,,16.0,
+E0 baseline,4,LLB,46,reactor trip,,26.0,
+E0 baseline,4,LLB,46,HPI start,,15.0,
+E0 baseline,4,LLB,51,reactor trip,,26.0,
+E0 baseline,4,LLB,51,HPI start,,15.0,
+E0 baseline,4,LLB,56,reactor trip,,26.0,
+E0 baseline,4,LLB,56,HPI start,,15.0,
+E0 baseline,4,LLB,61,reactor trip,,26.0,
+E0 baseline,4,LLB,61,HPI start,,15.0,
+E0 baseline,4,LLB,66,reactor trip,,26.0,
+E0 baseline,4,LLB,66,HPI start,,15.0,
+E0 baseline,4,LLB,71,reactor trip,,26.0,
+E0 baseline,4,LLB,71,HPI start,,14.0,
+E0 baseline,4,LLB,76,reactor trip,,26.0,
+E0 baseline,4,LLB,76,HPI start,,14.0,
+E0 baseline,4,LLB,81,reactor trip,,26.0,
+E0 baseline,4,LLB,81,HPI start,,14.0,
+E0 baseline,4,LLB,86,reactor trip,,27.0,
+E0 baseline,4,LLB,86,HPI start,,14.0,
+E0 baseline,4,LLB,91,reactor trip,,27.0,
+E0 baseline,4,LLB,91,HPI start,,14.0,
+E0 baseline,4,LLB,96,reactor trip,,27.0,
+E0 baseline,4,LLB,96,HPI start,,14.0,
+E0 baseline,4,LLB,101,reactor trip,,28.0,
+E0 baseline,4,LLB,101,HPI start,,15.0,
+E0 baseline,4,LOCA,1,reactor trip,,10.0,
+E0 baseline,4,LOCA,1,HPI start,,9.0,
+E0 baseline,4,LOCA,6,reactor trip,24.0,9.0,-15.0
+E0 baseline,4,LOCA,6,HPI start,25.0,9.0,-16.0
+E0 baseline,4,LOCA,11,reactor trip,11.0,8.0,-3.0
+E0 baseline,4,LOCA,11,HPI start,12.0,8.0,-4.0
+E0 baseline,4,LOCA,16,reactor trip,7.0,6.0,-1.0
+E0 baseline,4,LOCA,16,HPI start,8.0,6.0,-2.0
+E0 baseline,4,LOCA,21,reactor trip,6.0,5.0,-1.0
+E0 baseline,4,LOCA,21,HPI start,6.0,5.0,-1.0
+E0 baseline,4,LOCA,26,reactor trip,5.0,5.0,0.0
+E0 baseline,4,LOCA,26,HPI start,5.0,4.0,-1.0
+E0 baseline,4,LOCA,31,reactor trip,4.0,4.0,0.0
+E0 baseline,4,LOCA,31,HPI start,4.0,4.0,0.0
+E0 baseline,4,LOCA,36,reactor trip,4.0,4.0,0.0
+E0 baseline,4,LOCA,36,HPI start,4.0,4.0,0.0
+E0 baseline,4,LOCA,41,reactor trip,3.0,3.0,0.0
+E0 baseline,4,LOCA,41,HPI start,3.0,3.0,0.0
+E0 baseline,4,LOCA,46,reactor trip,3.0,3.0,0.0
+E0 baseline,4,LOCA,46,HPI start,3.0,3.0,0.0
+E0 baseline,4,LOCA,51,reactor trip,3.0,4.0,1.0
+E0 baseline,4,LOCA,51,HPI start,3.0,3.0,0.0
+E0 baseline,4,LOCA,56,reactor trip,3.0,3.0,0.0
+E0 baseline,4,LOCA,56,HPI start,3.0,2.0,-1.0
+E0 baseline,4,LOCA,61,reactor trip,2.0,2.0,0.0
+E0 baseline,4,LOCA,61,HPI start,2.0,2.0,0.0
+E0 baseline,4,LOCA,66,reactor trip,2.0,2.0,0.0
+E0 baseline,4,LOCA,66,HPI start,2.0,2.0,0.0
+E0 baseline,4,LOCA,71,reactor trip,2.0,2.0,0.0
+E0 baseline,4,LOCA,71,HPI start,2.0,2.0,0.0
+E0 baseline,4,LOCA,76,reactor trip,2.0,2.0,0.0
+E0 baseline,4,LOCA,76,HPI start,2.0,2.0,0.0
+E0 baseline,4,LOCA,81,reactor trip,2.0,2.0,0.0
+E0 baseline,4,LOCA,81,HPI start,2.0,2.0,0.0
+E0 baseline,4,LOCA,86,reactor trip,2.0,2.0,0.0
+E0 baseline,4,LOCA,86,HPI start,2.0,2.0,0.0
+E0 baseline,4,LOCA,91,reactor trip,2.0,2.0,0.0
+E0 baseline,4,LOCA,91,HPI start,2.0,2.0,0.0
+E0 baseline,4,LOCA,96,reactor trip,2.0,2.0,0.0
+E0 baseline,4,LOCA,96,HPI start,2.0,2.0,0.0
+E0 baseline,4,LOCAC,1,reactor trip,,25.0,
+E0 baseline,4,LOCAC,1,HPI start,,21.0,
+E0 baseline,4,LOCAC,6,reactor trip,24.0,15.0,-9.0
+E0 baseline,4,LOCAC,6,HPI start,25.0,14.0,-11.0
+E0 baseline,4,LOCAC,11,reactor trip,11.0,14.0,3.0
+E0 baseline,4,LOCAC,11,HPI start,12.0,13.0,1.0
+E0 baseline,4,LOCAC,16,reactor trip,8.0,10.0,2.0
+E0 baseline,4,LOCAC,16,HPI start,8.0,10.0,2.0
+E0 baseline,4,LOCAC,21,reactor trip,6.0,6.0,0.0
+E0 baseline,4,LOCAC,21,HPI start,6.0,6.0,0.0
+E0 baseline,4,LOCAC,27,reactor trip,5.0,5.0,0.0
+E0 baseline,4,LOCAC,27,HPI start,5.0,4.0,-1.0
+E0 baseline,4,LOCAC,33,reactor trip,4.0,4.0,0.0
+E0 baseline,4,LOCAC,33,HPI start,4.0,4.0,0.0
+E0 baseline,4,LOCAC,38,reactor trip,3.0,3.0,0.0
+E0 baseline,4,LOCAC,38,HPI start,4.0,3.0,-1.0
+E0 baseline,4,LOCAC,43,reactor trip,3.0,3.0,0.0
+E0 baseline,4,LOCAC,43,HPI start,3.0,3.0,0.0
+E0 baseline,4,LOCAC,48,reactor trip,3.0,4.0,1.0
+E0 baseline,4,LOCAC,48,HPI start,3.0,3.0,0.0
+E0 baseline,4,LOCAC,53,reactor trip,3.0,4.0,1.0
+E0 baseline,4,LOCAC,53,HPI start,3.0,3.0,0.0
+E0 baseline,4,LOCAC,58,reactor trip,3.0,3.0,0.0
+E0 baseline,4,LOCAC,58,HPI start,3.0,2.0,-1.0
+E0 baseline,4,LOCAC,63,reactor trip,2.0,2.0,0.0
+E0 baseline,4,LOCAC,63,HPI start,2.0,2.0,0.0
+E0 baseline,4,LOCAC,68,reactor trip,2.0,2.0,0.0
+E0 baseline,4,LOCAC,68,HPI start,2.0,2.0,0.0
+E0 baseline,4,LOCAC,73,reactor trip,2.0,2.0,0.0
+E0 baseline,4,LOCAC,73,HPI start,2.0,2.0,0.0
+E0 baseline,4,LOCAC,78,reactor trip,2.0,2.0,0.0
+E0 baseline,4,LOCAC,78,HPI start,2.0,2.0,0.0
+E0 baseline,4,LOCAC,83,reactor trip,2.0,2.0,0.0
+E0 baseline,4,LOCAC,83,HPI start,2.0,2.0,0.0
+E0 baseline,4,LOCAC,88,reactor trip,2.0,2.0,0.0
+E0 baseline,4,LOCAC,88,HPI start,2.0,2.0,0.0
+E0 baseline,4,LOCAC,93,reactor trip,2.0,2.0,0.0
+E0 baseline,4,LOCAC,93,HPI start,2.0,2.0,0.0
+E0 baseline,4,LOCAC,98,reactor trip,2.0,2.0,0.0
+E0 baseline,4,LOCAC,98,HPI start,2.0,2.0,0.0
+E0 baseline,4,LR,1,reactor trip,,25.0,
+E0 baseline,4,LR,1,HPI start,,20.0,
+E0 baseline,4,LR,6,reactor trip,,23.0,
+E0 baseline,4,LR,6,HPI start,,18.0,
+E0 baseline,4,LR,11,reactor trip,,20.0,
+E0 baseline,4,LR,11,HPI start,,6.0,
+E0 baseline,4,LR,16,reactor trip,,23.0,
+E0 baseline,4,LR,16,HPI start,,6.0,
+E0 baseline,4,LR,21,reactor trip,,17.0,
+E0 baseline,4,LR,21,HPI start,,5.0,
+E0 baseline,4,LR,26,reactor trip,,14.0,
+E0 baseline,4,LR,26,HPI start,,5.0,
+E0 baseline,4,LR,31,reactor trip,,17.0,
+E0 baseline,4,LR,31,HPI start,,5.0,
+E0 baseline,4,LR,36,reactor trip,,12.0,
+E0 baseline,4,LR,36,HPI start,,5.0,
+E0 baseline,4,LR,41,reactor trip,,12.0,
+E0 baseline,4,LR,41,HPI start,,5.0,
+E0 baseline,4,LR,46,reactor trip,,12.0,
+E0 baseline,4,LR,46,HPI start,,4.0,
+E0 baseline,4,LR,51,reactor trip,,12.0,
+E0 baseline,4,LR,51,HPI start,,4.0,
+E0 baseline,4,LR,56,reactor trip,,12.0,
+E0 baseline,4,LR,56,HPI start,,4.0,
+E0 baseline,4,LR,61,reactor trip,,12.0,
+E0 baseline,4,LR,61,HPI start,,4.0,
+E0 baseline,4,LR,66,reactor trip,,12.0,
+E0 baseline,4,LR,66,HPI start,,3.0,
+E0 baseline,4,LR,71,reactor trip,,12.0,
+E0 baseline,4,LR,71,HPI start,,3.0,
+E0 baseline,4,LR,76,reactor trip,,8.0,
+E0 baseline,4,LR,76,HPI start,,3.0,
+E0 baseline,4,LR,81,reactor trip,,10.0,
+E0 baseline,4,LR,81,HPI start,,3.0,
+E0 baseline,4,LR,86,reactor trip,,46.0,
+E0 baseline,4,LR,86,HPI start,,17.0,
+E0 baseline,4,LR,91,reactor trip,,,
+E0 baseline,4,LR,91,HPI start,,27.0,
+E0 baseline,4,LR,96,reactor trip,,12.0,
+E0 baseline,4,LR,96,HPI start,,4.0,
+E0 baseline,4,RI,-82,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RI,-82,HPI start,2.0,3.0,1.0
+E0 baseline,4,RI,-77,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RI,-77,HPI start,3.0,3.0,0.0
+E0 baseline,4,RI,-72,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RI,-72,HPI start,3.0,3.0,0.0
+E0 baseline,4,RI,-67,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RI,-67,HPI start,3.0,3.0,0.0
+E0 baseline,4,RI,-62,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RI,-62,HPI start,3.0,3.0,0.0
+E0 baseline,4,RI,-57,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RI,-57,HPI start,3.0,3.0,0.0
+E0 baseline,4,RI,-52,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RI,-52,HPI start,3.0,3.0,0.0
+E0 baseline,4,RI,-47,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RI,-47,HPI start,4.0,3.0,-1.0
+E0 baseline,4,RI,-42,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RI,-42,HPI start,,3.0,
+E0 baseline,4,RI,-37,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RI,-37,HPI start,,3.0,
+E0 baseline,4,RI,-32,reactor trip,1.0,2.0,1.0
+E0 baseline,4,RI,-32,HPI start,,3.0,
+E0 baseline,4,RI,-27,reactor trip,,2.0,
+E0 baseline,4,RI,-27,HPI start,,3.0,
+E0 baseline,4,RI,-22,reactor trip,,2.0,
+E0 baseline,4,RI,-22,HPI start,,2.0,
+E0 baseline,4,RI,-17,reactor trip,,5.0,
+E0 baseline,4,RI,-17,HPI start,,8.0,
+E0 baseline,4,RI,-12,reactor trip,59.0,11.0,-48.0
+E0 baseline,4,RI,-12,HPI start,,8.0,
+E0 baseline,4,RI,-7,reactor trip,,9.0,
+E0 baseline,4,RI,-7,HPI start,,2.0,
+E0 baseline,4,RI,-2,reactor trip,49.0,12.0,-37.0
+E0 baseline,4,RI,-2,HPI start,,4.0,
+E0 baseline,4,RW,1,reactor trip,30.0,21.0,-9.0
+E0 baseline,4,RW,1,HPI start,,20.0,
+E0 baseline,4,RW,6,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RW,6,HPI start,7.0,6.0,-1.0
+E0 baseline,4,RW,11,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RW,11,HPI start,7.0,6.0,-1.0
+E0 baseline,4,RW,16,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RW,16,HPI start,7.0,6.0,-1.0
+E0 baseline,4,RW,21,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RW,21,HPI start,6.0,6.0,0.0
+E0 baseline,4,RW,26,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RW,26,HPI start,6.0,6.0,0.0
+E0 baseline,4,RW,31,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RW,31,HPI start,6.0,6.0,0.0
+E0 baseline,4,RW,36,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RW,36,HPI start,7.0,6.0,-1.0
+E0 baseline,4,RW,41,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RW,41,HPI start,7.0,6.0,-1.0
+E0 baseline,4,RW,46,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RW,46,HPI start,7.0,6.0,-1.0
+E0 baseline,4,RW,51,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RW,51,HPI start,7.0,6.0,-1.0
+E0 baseline,4,RW,56,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RW,56,HPI start,6.0,6.0,0.0
+E0 baseline,4,RW,61,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RW,61,HPI start,6.0,6.0,0.0
+E0 baseline,4,RW,66,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RW,66,HPI start,6.0,6.0,0.0
+E0 baseline,4,RW,71,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RW,71,HPI start,6.0,6.0,0.0
+E0 baseline,4,RW,76,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RW,76,HPI start,6.0,6.0,0.0
+E0 baseline,4,RW,81,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RW,81,HPI start,6.0,6.0,0.0
+E0 baseline,4,RW,86,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RW,86,HPI start,6.0,6.0,0.0
+E0 baseline,4,RW,91,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RW,91,HPI start,6.0,6.0,0.0
+E0 baseline,4,RW,96,reactor trip,1.0,1.0,0.0
+E0 baseline,4,RW,96,HPI start,6.0,6.0,0.0
+E0 baseline,4,SGATR,1,reactor trip,,23.0,
+E0 baseline,4,SGATR,1,HPI start,,23.0,
+E0 baseline,4,SGATR,6,reactor trip,,28.0,
+E0 baseline,4,SGATR,6,HPI start,,28.0,
+E0 baseline,4,SGATR,11,reactor trip,,31.0,
+E0 baseline,4,SGATR,11,HPI start,,30.0,
+E0 baseline,4,SGATR,16,reactor trip,,39.0,
+E0 baseline,4,SGATR,16,HPI start,,27.0,
+E0 baseline,4,SGATR,21,reactor trip,,37.0,
+E0 baseline,4,SGATR,21,HPI start,,26.0,
+E0 baseline,4,SGATR,26,reactor trip,,37.0,
+E0 baseline,4,SGATR,26,HPI start,,27.0,
+E0 baseline,4,SGATR,31,reactor trip,,39.0,
+E0 baseline,4,SGATR,31,HPI start,,29.0,
+E0 baseline,4,SGATR,36,reactor trip,,46.0,
+E0 baseline,4,SGATR,36,HPI start,,33.0,
+E0 baseline,4,SGATR,41,reactor trip,,54.0,
+E0 baseline,4,SGATR,41,HPI start,,35.0,
+E0 baseline,4,SGATR,46,reactor trip,,52.0,
+E0 baseline,4,SGATR,46,HPI start,,36.0,
+E0 baseline,4,SGATR,51,reactor trip,,44.0,
+E0 baseline,4,SGATR,51,HPI start,,40.0,
+E0 baseline,4,SGATR,56,reactor trip,,43.0,
+E0 baseline,4,SGATR,56,HPI start,,40.0,
+E0 baseline,4,SGATR,61,reactor trip,,40.0,
+E0 baseline,4,SGATR,61,HPI start,,38.0,
+E0 baseline,4,SGATR,66,reactor trip,,39.0,
+E0 baseline,4,SGATR,66,HPI start,,38.0,
+E0 baseline,4,SGATR,71,reactor trip,,41.0,
+E0 baseline,4,SGATR,71,HPI start,,40.0,
+E0 baseline,4,SGATR,76,reactor trip,,45.0,
+E0 baseline,4,SGATR,76,HPI start,,42.0,
+E0 baseline,4,SGATR,81,reactor trip,,,
+E0 baseline,4,SGATR,81,HPI start,,,
+E0 baseline,4,SGATR,86,reactor trip,,56.0,
+E0 baseline,4,SGATR,86,HPI start,,48.0,
+E0 baseline,4,SGATR,91,reactor trip,,60.0,
+E0 baseline,4,SGATR,91,HPI start,,50.0,
+E0 baseline,4,SGATR,96,reactor trip,,,
+E0 baseline,4,SGATR,96,HPI start,,54.0,
+E0 baseline,4,SGBTR,1,reactor trip,,23.0,
+E0 baseline,4,SGBTR,1,HPI start,,22.0,
+E0 baseline,4,SGBTR,6,reactor trip,,27.0,
+E0 baseline,4,SGBTR,6,HPI start,,27.0,
+E0 baseline,4,SGBTR,11,reactor trip,,30.0,
+E0 baseline,4,SGBTR,11,HPI start,,29.0,
+E0 baseline,4,SGBTR,16,reactor trip,,36.0,
+E0 baseline,4,SGBTR,16,HPI start,,26.0,
+E0 baseline,4,SGBTR,21,reactor trip,,37.0,
+E0 baseline,4,SGBTR,21,HPI start,,23.0,
+E0 baseline,4,SGBTR,26,reactor trip,,37.0,
+E0 baseline,4,SGBTR,26,HPI start,,22.0,
+E0 baseline,4,SGBTR,31,reactor trip,,38.0,
+E0 baseline,4,SGBTR,31,HPI start,,22.0,
+E0 baseline,4,SGBTR,36,reactor trip,,42.0,
+E0 baseline,4,SGBTR,36,HPI start,,22.0,
+E0 baseline,4,SGBTR,41,reactor trip,,43.0,
+E0 baseline,4,SGBTR,41,HPI start,,23.0,
+E0 baseline,4,SGBTR,46,reactor trip,,42.0,
+E0 baseline,4,SGBTR,46,HPI start,,23.0,
+E0 baseline,4,SGBTR,51,reactor trip,,40.0,
+E0 baseline,4,SGBTR,51,HPI start,,22.0,
+E0 baseline,4,SGBTR,56,reactor trip,,33.0,
+E0 baseline,4,SGBTR,56,HPI start,,21.0,
+E0 baseline,4,SGBTR,61,reactor trip,,31.0,
+E0 baseline,4,SGBTR,61,HPI start,,20.0,
+E0 baseline,4,SGBTR,66,reactor trip,,29.0,
+E0 baseline,4,SGBTR,66,HPI start,,19.0,
+E0 baseline,4,SGBTR,71,reactor trip,,28.0,
+E0 baseline,4,SGBTR,71,HPI start,,18.0,
+E0 baseline,4,SGBTR,76,reactor trip,,40.0,
+E0 baseline,4,SGBTR,76,HPI start,,16.0,
+E0 baseline,4,SGBTR,81,reactor trip,,,
+E0 baseline,4,SGBTR,81,HPI start,,15.0,
+E0 baseline,4,SGBTR,86,reactor trip,,,
+E0 baseline,4,SGBTR,86,HPI start,,14.0,
+E0 baseline,4,SGBTR,91,reactor trip,,,
+E0 baseline,4,SGBTR,91,HPI start,,12.0,
+E0 baseline,4,SGBTR,96,reactor trip,,,
+E0 baseline,4,SGBTR,96,HPI start,,11.0,
+E0 baseline,4,SGBTR,101,reactor trip,58.0,,
+E0 baseline,4,SGBTR,101,HPI start,59.0,10.0,-49.0
+E0 baseline,4,SGBTR,106,reactor trip,53.0,,
+E0 baseline,4,SGBTR,106,HPI start,54.0,9.0,-45.0
+E0 baseline,4,SLBIC,1,reactor trip,,27.0,
+E0 baseline,4,SLBIC,1,HPI start,,26.0,
+E0 baseline,4,SLBIC,6,reactor trip,,27.0,
+E0 baseline,4,SLBIC,6,HPI start,,26.0,
+E0 baseline,4,SLBIC,11,reactor trip,,28.0,
+E0 baseline,4,SLBIC,11,HPI start,,27.0,
+E0 baseline,4,SLBIC,16,reactor trip,,28.0,
+E0 baseline,4,SLBIC,16,HPI start,,28.0,
+E0 baseline,4,SLBIC,21,reactor trip,,29.0,
+E0 baseline,4,SLBIC,21,HPI start,,28.0,
+E0 baseline,4,SLBIC,26,reactor trip,37.0,24.0,-13.0
+E0 baseline,4,SLBIC,26,HPI start,36.0,22.0,-14.0
+E0 baseline,4,SLBIC,31,reactor trip,31.0,24.0,-7.0
+E0 baseline,4,SLBIC,31,HPI start,30.0,22.0,-8.0
+E0 baseline,4,SLBIC,36,reactor trip,27.0,24.0,-3.0
+E0 baseline,4,SLBIC,36,HPI start,26.0,22.0,-4.0
+E0 baseline,4,SLBIC,41,reactor trip,24.0,25.0,1.0
+E0 baseline,4,SLBIC,41,HPI start,23.0,23.0,0.0
+E0 baseline,4,SLBIC,46,reactor trip,21.0,25.0,4.0
+E0 baseline,4,SLBIC,46,HPI start,21.0,17.0,-4.0
+E0 baseline,4,SLBIC,51,reactor trip,19.0,26.0,7.0
+E0 baseline,4,SLBIC,51,HPI start,19.0,15.0,-4.0
+E0 baseline,4,SLBIC,56,reactor trip,18.0,26.0,8.0
+E0 baseline,4,SLBIC,56,HPI start,17.0,14.0,-3.0
+E0 baseline,4,SLBIC,61,reactor trip,16.0,27.0,11.0
+E0 baseline,4,SLBIC,61,HPI start,16.0,13.0,-3.0
+E0 baseline,4,SLBIC,66,reactor trip,15.0,27.0,12.0
+E0 baseline,4,SLBIC,66,HPI start,15.0,13.0,-2.0
+E0 baseline,4,SLBIC,71,reactor trip,14.0,27.0,13.0
+E0 baseline,4,SLBIC,71,HPI start,14.0,12.0,-2.0
+E0 baseline,4,SLBIC,76,reactor trip,14.0,25.0,11.0
+E0 baseline,4,SLBIC,76,HPI start,13.0,12.0,-1.0
+E0 baseline,4,SLBIC,81,reactor trip,13.0,25.0,12.0
+E0 baseline,4,SLBIC,81,HPI start,12.0,11.0,-1.0
+E0 baseline,4,SLBIC,86,reactor trip,12.0,24.0,12.0
+E0 baseline,4,SLBIC,86,HPI start,11.0,11.0,0.0
+E0 baseline,4,SLBIC,91,reactor trip,12.0,24.0,12.0
+E0 baseline,4,SLBIC,91,HPI start,11.0,10.0,-1.0
+E0 baseline,4,SLBIC,96,reactor trip,11.0,22.0,11.0
+E0 baseline,4,SLBIC,96,HPI start,10.0,10.0,0.0
+E0 baseline,4,SLBIC,101,reactor trip,11.0,22.0,11.0
+E0 baseline,4,SLBIC,101,HPI start,10.0,10.0,0.0
+W5_K20,42,FLB,1,reactor trip,,,
+W5_K20,42,FLB,1,HPI start,,10.0,
+W5_K20,42,FLB,6,reactor trip,,,
+W5_K20,42,FLB,6,HPI start,,,
+W5_K20,42,FLB,11,reactor trip,54.0,57.0,3.0
+W5_K20,42,FLB,11,HPI start,53.0,53.0,0.0
+W5_K20,42,FLB,16,reactor trip,37.0,40.0,3.0
+W5_K20,42,FLB,16,HPI start,36.0,37.0,1.0
+W5_K20,42,FLB,21,reactor trip,28.0,31.0,3.0
+W5_K20,42,FLB,21,HPI start,28.0,28.0,0.0
+W5_K20,42,FLB,26,reactor trip,23.0,25.0,2.0
+W5_K20,42,FLB,26,HPI start,22.0,22.0,0.0
+W5_K20,42,FLB,31,reactor trip,19.0,20.0,1.0
+W5_K20,42,FLB,31,HPI start,19.0,18.0,-1.0
+W5_K20,42,FLB,36,reactor trip,17.0,18.0,1.0
+W5_K20,42,FLB,36,HPI start,16.0,15.0,-1.0
+W5_K20,42,FLB,41,reactor trip,15.0,15.0,0.0
+W5_K20,42,FLB,41,HPI start,14.0,13.0,-1.0
+W5_K20,42,FLB,46,reactor trip,13.0,14.0,1.0
+W5_K20,42,FLB,46,HPI start,13.0,12.0,-1.0
+W5_K20,42,FLB,51,reactor trip,12.0,12.0,0.0
+W5_K20,42,FLB,51,HPI start,11.0,10.0,-1.0
+W5_K20,42,FLB,56,reactor trip,11.0,11.0,0.0
+W5_K20,42,FLB,56,HPI start,10.0,9.0,-1.0
+W5_K20,42,FLB,61,reactor trip,10.0,11.0,1.0
+W5_K20,42,FLB,61,HPI start,10.0,8.0,-2.0
+W5_K20,42,FLB,66,reactor trip,10.0,10.0,0.0
+W5_K20,42,FLB,66,HPI start,9.0,8.0,-1.0
+W5_K20,42,FLB,71,reactor trip,9.0,9.0,0.0
+W5_K20,42,FLB,71,HPI start,8.0,7.0,-1.0
+W5_K20,42,FLB,76,reactor trip,8.0,9.0,1.0
+W5_K20,42,FLB,76,HPI start,8.0,6.0,-2.0
+W5_K20,42,FLB,81,reactor trip,8.0,8.0,0.0
+W5_K20,42,FLB,81,HPI start,7.0,6.0,-1.0
+W5_K20,42,FLB,86,reactor trip,8.0,8.0,0.0
+W5_K20,42,FLB,86,HPI start,7.0,5.0,-2.0
+W5_K20,42,FLB,91,reactor trip,7.0,7.0,0.0
+W5_K20,42,FLB,91,HPI start,6.0,5.0,-1.0
+W5_K20,42,FLB,96,reactor trip,7.0,7.0,0.0
+W5_K20,42,FLB,96,HPI start,6.0,5.0,-1.0
+W5_K20,42,LLB,1,reactor trip,,,
+W5_K20,42,LLB,1,HPI start,,10.0,
+W5_K20,42,LLB,6,reactor trip,,,
+W5_K20,42,LLB,6,HPI start,,12.0,
+W5_K20,42,LLB,11,reactor trip,,,
+W5_K20,42,LLB,11,HPI start,,,
+W5_K20,42,LLB,16,reactor trip,,,
+W5_K20,42,LLB,16,HPI start,,,
+W5_K20,42,LLB,21,reactor trip,,,
+W5_K20,42,LLB,21,HPI start,,,
+W5_K20,42,LLB,26,reactor trip,,,
+W5_K20,42,LLB,26,HPI start,,,
+W5_K20,42,LLB,31,reactor trip,,,
+W5_K20,42,LLB,31,HPI start,,,
+W5_K20,42,LLB,36,reactor trip,,,
+W5_K20,42,LLB,36,HPI start,,,
+W5_K20,42,LLB,41,reactor trip,,,
+W5_K20,42,LLB,41,HPI start,,,
+W5_K20,42,LLB,46,reactor trip,,,
+W5_K20,42,LLB,46,HPI start,,,
+W5_K20,42,LLB,51,reactor trip,,,
+W5_K20,42,LLB,51,HPI start,,,
+W5_K20,42,LLB,56,reactor trip,,,
+W5_K20,42,LLB,56,HPI start,,,
+W5_K20,42,LLB,61,reactor trip,,,
+W5_K20,42,LLB,61,HPI start,,,
+W5_K20,42,LLB,66,reactor trip,,,
+W5_K20,42,LLB,66,HPI start,,,
+W5_K20,42,LLB,71,reactor trip,,,
+W5_K20,42,LLB,71,HPI start,,,
+W5_K20,42,LLB,76,reactor trip,,,
+W5_K20,42,LLB,76,HPI start,,,
+W5_K20,42,LLB,81,reactor trip,,,
+W5_K20,42,LLB,81,HPI start,,,
+W5_K20,42,LLB,86,reactor trip,,,
+W5_K20,42,LLB,86,HPI start,,,
+W5_K20,42,LLB,91,reactor trip,,,
+W5_K20,42,LLB,91,HPI start,,,
+W5_K20,42,LLB,96,reactor trip,,,
+W5_K20,42,LLB,96,HPI start,,,
+W5_K20,42,LLB,101,reactor trip,,,
+W5_K20,42,LLB,101,HPI start,,,
+W5_K20,42,LOCA,1,reactor trip,,15.0,
+W5_K20,42,LOCA,1,HPI start,,3.0,
+W5_K20,42,LOCA,6,reactor trip,24.0,36.0,12.0
+W5_K20,42,LOCA,6,HPI start,25.0,30.0,5.0
+W5_K20,42,LOCA,11,reactor trip,11.0,13.0,2.0
+W5_K20,42,LOCA,11,HPI start,12.0,11.0,-1.0
+W5_K20,42,LOCA,16,reactor trip,7.0,8.0,1.0
+W5_K20,42,LOCA,16,HPI start,8.0,7.0,-1.0
+W5_K20,42,LOCA,21,reactor trip,6.0,6.0,0.0
+W5_K20,42,LOCA,21,HPI start,6.0,6.0,0.0
+W5_K20,42,LOCA,26,reactor trip,5.0,5.0,0.0
+W5_K20,42,LOCA,26,HPI start,5.0,5.0,0.0
+W5_K20,42,LOCA,31,reactor trip,4.0,5.0,1.0
+W5_K20,42,LOCA,31,HPI start,4.0,4.0,0.0
+W5_K20,42,LOCA,36,reactor trip,4.0,4.0,0.0
+W5_K20,42,LOCA,36,HPI start,4.0,4.0,0.0
+W5_K20,42,LOCA,41,reactor trip,3.0,4.0,1.0
+W5_K20,42,LOCA,41,HPI start,3.0,4.0,1.0
+W5_K20,42,LOCA,46,reactor trip,3.0,3.0,0.0
+W5_K20,42,LOCA,46,HPI start,3.0,3.0,0.0
+W5_K20,42,LOCA,51,reactor trip,3.0,3.0,0.0
+W5_K20,42,LOCA,51,HPI start,3.0,3.0,0.0
+W5_K20,42,LOCA,56,reactor trip,3.0,3.0,0.0
+W5_K20,42,LOCA,56,HPI start,3.0,2.0,-1.0
+W5_K20,42,LOCA,61,reactor trip,2.0,3.0,1.0
+W5_K20,42,LOCA,61,HPI start,2.0,2.0,0.0
+W5_K20,42,LOCA,66,reactor trip,2.0,2.0,0.0
+W5_K20,42,LOCA,66,HPI start,2.0,2.0,0.0
+W5_K20,42,LOCA,71,reactor trip,2.0,2.0,0.0
+W5_K20,42,LOCA,71,HPI start,2.0,2.0,0.0
+W5_K20,42,LOCA,76,reactor trip,2.0,2.0,0.0
+W5_K20,42,LOCA,76,HPI start,2.0,2.0,0.0
+W5_K20,42,LOCA,81,reactor trip,2.0,2.0,0.0
+W5_K20,42,LOCA,81,HPI start,2.0,1.0,-1.0
+W5_K20,42,LOCA,86,reactor trip,2.0,3.0,1.0
+W5_K20,42,LOCA,86,HPI start,2.0,1.0,-1.0
+W5_K20,42,LOCA,91,reactor trip,2.0,3.0,1.0
+W5_K20,42,LOCA,91,HPI start,2.0,1.0,-1.0
+W5_K20,42,LOCA,96,reactor trip,2.0,3.0,1.0
+W5_K20,42,LOCA,96,HPI start,2.0,1.0,-1.0
+W5_K20,42,LOCAC,1,reactor trip,,17.0,
+W5_K20,42,LOCAC,1,HPI start,,9.0,
+W5_K20,42,LOCAC,6,reactor trip,24.0,32.0,8.0
+W5_K20,42,LOCAC,6,HPI start,25.0,25.0,0.0
+W5_K20,42,LOCAC,11,reactor trip,11.0,13.0,2.0
+W5_K20,42,LOCAC,11,HPI start,12.0,11.0,-1.0
+W5_K20,42,LOCAC,16,reactor trip,8.0,8.0,0.0
+W5_K20,42,LOCAC,16,HPI start,8.0,8.0,0.0
+W5_K20,42,LOCAC,21,reactor trip,6.0,6.0,0.0
+W5_K20,42,LOCAC,21,HPI start,6.0,6.0,0.0
+W5_K20,42,LOCAC,27,reactor trip,5.0,5.0,0.0
+W5_K20,42,LOCAC,27,HPI start,5.0,4.0,-1.0
+W5_K20,42,LOCAC,33,reactor trip,4.0,4.0,0.0
+W5_K20,42,LOCAC,33,HPI start,4.0,4.0,0.0
+W5_K20,42,LOCAC,38,reactor trip,3.0,4.0,1.0
+W5_K20,42,LOCAC,38,HPI start,4.0,3.0,-1.0
+W5_K20,42,LOCAC,43,reactor trip,3.0,4.0,1.0
+W5_K20,42,LOCAC,43,HPI start,3.0,3.0,0.0
+W5_K20,42,LOCAC,48,reactor trip,3.0,3.0,0.0
+W5_K20,42,LOCAC,48,HPI start,3.0,3.0,0.0
+W5_K20,42,LOCAC,53,reactor trip,3.0,3.0,0.0
+W5_K20,42,LOCAC,53,HPI start,3.0,3.0,0.0
+W5_K20,42,LOCAC,58,reactor trip,3.0,3.0,0.0
+W5_K20,42,LOCAC,58,HPI start,3.0,2.0,-1.0
+W5_K20,42,LOCAC,63,reactor trip,2.0,3.0,1.0
+W5_K20,42,LOCAC,63,HPI start,2.0,2.0,0.0
+W5_K20,42,LOCAC,68,reactor trip,2.0,3.0,1.0
+W5_K20,42,LOCAC,68,HPI start,2.0,2.0,0.0
+W5_K20,42,LOCAC,73,reactor trip,2.0,3.0,1.0
+W5_K20,42,LOCAC,73,HPI start,2.0,2.0,0.0
+W5_K20,42,LOCAC,78,reactor trip,2.0,2.0,0.0
+W5_K20,42,LOCAC,78,HPI start,2.0,1.0,-1.0
+W5_K20,42,LOCAC,83,reactor trip,2.0,2.0,0.0
+W5_K20,42,LOCAC,83,HPI start,2.0,1.0,-1.0
+W5_K20,42,LOCAC,88,reactor trip,2.0,2.0,0.0
+W5_K20,42,LOCAC,88,HPI start,2.0,1.0,-1.0
+W5_K20,42,LOCAC,93,reactor trip,2.0,2.0,0.0
+W5_K20,42,LOCAC,93,HPI start,2.0,1.0,-1.0
+W5_K20,42,LOCAC,98,reactor trip,2.0,2.0,0.0
+W5_K20,42,LOCAC,98,HPI start,2.0,1.0,-1.0
+W5_K20,42,LR,1,reactor trip,,,
+W5_K20,42,LR,1,HPI start,,,
+W5_K20,42,LR,6,reactor trip,,,
+W5_K20,42,LR,6,HPI start,,,
+W5_K20,42,LR,11,reactor trip,,,
+W5_K20,42,LR,11,HPI start,,,
+W5_K20,42,LR,16,reactor trip,,,
+W5_K20,42,LR,16,HPI start,,,
+W5_K20,42,LR,21,reactor trip,,,
+W5_K20,42,LR,21,HPI start,,,
+W5_K20,42,LR,26,reactor trip,,,
+W5_K20,42,LR,26,HPI start,,,
+W5_K20,42,LR,31,reactor trip,,,
+W5_K20,42,LR,31,HPI start,,,
+W5_K20,42,LR,36,reactor trip,,,
+W5_K20,42,LR,36,HPI start,,,
+W5_K20,42,LR,41,reactor trip,,,
+W5_K20,42,LR,41,HPI start,,,
+W5_K20,42,LR,46,reactor trip,,,
+W5_K20,42,LR,46,HPI start,,,
+W5_K20,42,LR,51,reactor trip,,,
+W5_K20,42,LR,51,HPI start,,,
+W5_K20,42,LR,56,reactor trip,,,
+W5_K20,42,LR,56,HPI start,,,
+W5_K20,42,LR,61,reactor trip,,,
+W5_K20,42,LR,61,HPI start,,,
+W5_K20,42,LR,66,reactor trip,,,
+W5_K20,42,LR,66,HPI start,,,
+W5_K20,42,LR,71,reactor trip,,,
+W5_K20,42,LR,71,HPI start,,,
+W5_K20,42,LR,76,reactor trip,,,
+W5_K20,42,LR,76,HPI start,,,
+W5_K20,42,LR,81,reactor trip,,,
+W5_K20,42,LR,81,HPI start,,,
+W5_K20,42,LR,86,reactor trip,,,
+W5_K20,42,LR,86,HPI start,,10.0,
+W5_K20,42,LR,91,reactor trip,,,
+W5_K20,42,LR,91,HPI start,,10.0,
+W5_K20,42,LR,96,reactor trip,,,
+W5_K20,42,LR,96,HPI start,,,
+W5_K20,42,RI,-82,reactor trip,1.0,1.0,0.0
+W5_K20,42,RI,-82,HPI start,2.0,3.0,1.0
+W5_K20,42,RI,-77,reactor trip,1.0,1.0,0.0
+W5_K20,42,RI,-77,HPI start,3.0,3.0,0.0
+W5_K20,42,RI,-72,reactor trip,1.0,1.0,0.0
+W5_K20,42,RI,-72,HPI start,3.0,3.0,0.0
+W5_K20,42,RI,-67,reactor trip,1.0,1.0,0.0
+W5_K20,42,RI,-67,HPI start,3.0,3.0,0.0
+W5_K20,42,RI,-62,reactor trip,1.0,1.0,0.0
+W5_K20,42,RI,-62,HPI start,3.0,4.0,1.0
+W5_K20,42,RI,-57,reactor trip,1.0,1.0,0.0
+W5_K20,42,RI,-57,HPI start,3.0,4.0,1.0
+W5_K20,42,RI,-52,reactor trip,1.0,1.0,0.0
+W5_K20,42,RI,-52,HPI start,3.0,4.0,1.0
+W5_K20,42,RI,-47,reactor trip,1.0,2.0,1.0
+W5_K20,42,RI,-47,HPI start,4.0,5.0,1.0
+W5_K20,42,RI,-42,reactor trip,1.0,3.0,2.0
+W5_K20,42,RI,-42,HPI start,,6.0,
+W5_K20,42,RI,-37,reactor trip,1.0,3.0,2.0
+W5_K20,42,RI,-37,HPI start,,,
+W5_K20,42,RI,-32,reactor trip,1.0,11.0,10.0
+W5_K20,42,RI,-32,HPI start,,,
+W5_K20,42,RI,-27,reactor trip,,,
+W5_K20,42,RI,-27,HPI start,,,
+W5_K20,42,RI,-22,reactor trip,,32.0,
+W5_K20,42,RI,-22,HPI start,,7.0,
+W5_K20,42,RI,-17,reactor trip,,,
+W5_K20,42,RI,-17,HPI start,,,
+W5_K20,42,RI,-12,reactor trip,59.0,,
+W5_K20,42,RI,-12,HPI start,,,
+W5_K20,42,RI,-7,reactor trip,,,
+W5_K20,42,RI,-7,HPI start,,,
+W5_K20,42,RI,-2,reactor trip,49.0,,
+W5_K20,42,RI,-2,HPI start,,4.0,
+W5_K20,42,RW,1,reactor trip,30.0,,
+W5_K20,42,RW,1,HPI start,,,
+W5_K20,42,RW,6,reactor trip,1.0,1.0,0.0
+W5_K20,42,RW,6,HPI start,7.0,5.0,-2.0
+W5_K20,42,RW,11,reactor trip,1.0,1.0,0.0
+W5_K20,42,RW,11,HPI start,7.0,5.0,-2.0
+W5_K20,42,RW,16,reactor trip,1.0,1.0,0.0
+W5_K20,42,RW,16,HPI start,7.0,5.0,-2.0
+W5_K20,42,RW,21,reactor trip,1.0,1.0,0.0
+W5_K20,42,RW,21,HPI start,6.0,5.0,-1.0
+W5_K20,42,RW,26,reactor trip,1.0,1.0,0.0
+W5_K20,42,RW,26,HPI start,6.0,5.0,-1.0
+W5_K20,42,RW,31,reactor trip,1.0,1.0,0.0
+W5_K20,42,RW,31,HPI start,6.0,5.0,-1.0
+W5_K20,42,RW,36,reactor trip,1.0,1.0,0.0
+W5_K20,42,RW,36,HPI start,7.0,5.0,-2.0
+W5_K20,42,RW,41,reactor trip,1.0,1.0,0.0
+W5_K20,42,RW,41,HPI start,7.0,5.0,-2.0
+W5_K20,42,RW,46,reactor trip,1.0,1.0,0.0
+W5_K20,42,RW,46,HPI start,7.0,5.0,-2.0
+W5_K20,42,RW,51,reactor trip,1.0,1.0,0.0
+W5_K20,42,RW,51,HPI start,7.0,5.0,-2.0
+W5_K20,42,RW,56,reactor trip,1.0,1.0,0.0
+W5_K20,42,RW,56,HPI start,6.0,5.0,-1.0
+W5_K20,42,RW,61,reactor trip,1.0,1.0,0.0
+W5_K20,42,RW,61,HPI start,6.0,5.0,-1.0
+W5_K20,42,RW,66,reactor trip,1.0,1.0,0.0
+W5_K20,42,RW,66,HPI start,6.0,5.0,-1.0
+W5_K20,42,RW,71,reactor trip,1.0,1.0,0.0
+W5_K20,42,RW,71,HPI start,6.0,5.0,-1.0
+W5_K20,42,RW,76,reactor trip,1.0,1.0,0.0
+W5_K20,42,RW,76,HPI start,6.0,5.0,-1.0
+W5_K20,42,RW,81,reactor trip,1.0,1.0,0.0
+W5_K20,42,RW,81,HPI start,6.0,5.0,-1.0
+W5_K20,42,RW,86,reactor trip,1.0,1.0,0.0
+W5_K20,42,RW,86,HPI start,6.0,5.0,-1.0
+W5_K20,42,RW,91,reactor trip,1.0,1.0,0.0
+W5_K20,42,RW,91,HPI start,6.0,5.0,-1.0
+W5_K20,42,RW,96,reactor trip,1.0,1.0,0.0
+W5_K20,42,RW,96,HPI start,6.0,5.0,-1.0
+W5_K20,42,SGATR,1,reactor trip,,,
+W5_K20,42,SGATR,1,HPI start,,10.0,
+W5_K20,42,SGATR,6,reactor trip,,,
+W5_K20,42,SGATR,6,HPI start,,,
+W5_K20,42,SGATR,11,reactor trip,,,
+W5_K20,42,SGATR,11,HPI start,,,
+W5_K20,42,SGATR,16,reactor trip,,,
+W5_K20,42,SGATR,16,HPI start,,,
+W5_K20,42,SGATR,21,reactor trip,,,
+W5_K20,42,SGATR,21,HPI start,,,
+W5_K20,42,SGATR,26,reactor trip,,,
+W5_K20,42,SGATR,26,HPI start,,,
+W5_K20,42,SGATR,31,reactor trip,,,
+W5_K20,42,SGATR,31,HPI start,,,
+W5_K20,42,SGATR,36,reactor trip,,,
+W5_K20,42,SGATR,36,HPI start,,,
+W5_K20,42,SGATR,41,reactor trip,,,
+W5_K20,42,SGATR,41,HPI start,,,
+W5_K20,42,SGATR,46,reactor trip,,,
+W5_K20,42,SGATR,46,HPI start,,,
+W5_K20,42,SGATR,51,reactor trip,,,
+W5_K20,42,SGATR,51,HPI start,,,
+W5_K20,42,SGATR,56,reactor trip,,,
+W5_K20,42,SGATR,56,HPI start,,,
+W5_K20,42,SGATR,61,reactor trip,,,
+W5_K20,42,SGATR,61,HPI start,,,
+W5_K20,42,SGATR,66,reactor trip,,,
+W5_K20,42,SGATR,66,HPI start,,,
+W5_K20,42,SGATR,71,reactor trip,,,
+W5_K20,42,SGATR,71,HPI start,,,
+W5_K20,42,SGATR,76,reactor trip,,,
+W5_K20,42,SGATR,76,HPI start,,,
+W5_K20,42,SGATR,81,reactor trip,,,
+W5_K20,42,SGATR,81,HPI start,,,
+W5_K20,42,SGATR,86,reactor trip,,,
+W5_K20,42,SGATR,86,HPI start,,,
+W5_K20,42,SGATR,91,reactor trip,,,
+W5_K20,42,SGATR,91,HPI start,,,
+W5_K20,42,SGATR,96,reactor trip,,,
+W5_K20,42,SGATR,96,HPI start,,,
+W5_K20,42,SGBTR,1,reactor trip,,,
+W5_K20,42,SGBTR,1,HPI start,,10.0,
+W5_K20,42,SGBTR,6,reactor trip,,,
+W5_K20,42,SGBTR,6,HPI start,,,
+W5_K20,42,SGBTR,11,reactor trip,,,
+W5_K20,42,SGBTR,11,HPI start,,,
+W5_K20,42,SGBTR,16,reactor trip,,,
+W5_K20,42,SGBTR,16,HPI start,,,
+W5_K20,42,SGBTR,21,reactor trip,,,
+W5_K20,42,SGBTR,21,HPI start,,,
+W5_K20,42,SGBTR,26,reactor trip,,,
+W5_K20,42,SGBTR,26,HPI start,,,
+W5_K20,42,SGBTR,31,reactor trip,,,
+W5_K20,42,SGBTR,31,HPI start,,,
+W5_K20,42,SGBTR,36,reactor trip,,,
+W5_K20,42,SGBTR,36,HPI start,,,
+W5_K20,42,SGBTR,41,reactor trip,,,
+W5_K20,42,SGBTR,41,HPI start,,,
+W5_K20,42,SGBTR,46,reactor trip,,,
+W5_K20,42,SGBTR,46,HPI start,,,
+W5_K20,42,SGBTR,51,reactor trip,,,
+W5_K20,42,SGBTR,51,HPI start,,,
+W5_K20,42,SGBTR,56,reactor trip,,,
+W5_K20,42,SGBTR,56,HPI start,,,
+W5_K20,42,SGBTR,61,reactor trip,,,
+W5_K20,42,SGBTR,61,HPI start,,,
+W5_K20,42,SGBTR,66,reactor trip,,,
+W5_K20,42,SGBTR,66,HPI start,,,
+W5_K20,42,SGBTR,71,reactor trip,,,
+W5_K20,42,SGBTR,71,HPI start,,,
+W5_K20,42,SGBTR,76,reactor trip,,,
+W5_K20,42,SGBTR,76,HPI start,,,
+W5_K20,42,SGBTR,81,reactor trip,,,
+W5_K20,42,SGBTR,81,HPI start,,,
+W5_K20,42,SGBTR,86,reactor trip,,,
+W5_K20,42,SGBTR,86,HPI start,,,
+W5_K20,42,SGBTR,91,reactor trip,,,
+W5_K20,42,SGBTR,91,HPI start,,,
+W5_K20,42,SGBTR,96,reactor trip,,,
+W5_K20,42,SGBTR,96,HPI start,,,
+W5_K20,42,SGBTR,101,reactor trip,58.0,,
+W5_K20,42,SGBTR,101,HPI start,59.0,57.0,-2.0
+W5_K20,42,SGBTR,106,reactor trip,53.0,55.0,2.0
+W5_K20,42,SGBTR,106,HPI start,54.0,51.0,-3.0
+W5_K20,42,SLBIC,1,reactor trip,,,
+W5_K20,42,SLBIC,1,HPI start,,,
+W5_K20,42,SLBIC,6,reactor trip,,,
+W5_K20,42,SLBIC,6,HPI start,,,
+W5_K20,42,SLBIC,11,reactor trip,,,
+W5_K20,42,SLBIC,11,HPI start,,,
+W5_K20,42,SLBIC,16,reactor trip,,,
+W5_K20,42,SLBIC,16,HPI start,,,
+W5_K20,42,SLBIC,21,reactor trip,,,
+W5_K20,42,SLBIC,21,HPI start,,,
+W5_K20,42,SLBIC,26,reactor trip,37.0,38.0,1.0
+W5_K20,42,SLBIC,26,HPI start,36.0,35.0,-1.0
+W5_K20,42,SLBIC,31,reactor trip,31.0,34.0,3.0
+W5_K20,42,SLBIC,31,HPI start,30.0,31.0,1.0
+W5_K20,42,SLBIC,36,reactor trip,27.0,30.0,3.0
+W5_K20,42,SLBIC,36,HPI start,26.0,27.0,1.0
+W5_K20,42,SLBIC,41,reactor trip,24.0,27.0,3.0
+W5_K20,42,SLBIC,41,HPI start,23.0,24.0,1.0
+W5_K20,42,SLBIC,46,reactor trip,21.0,24.0,3.0
+W5_K20,42,SLBIC,46,HPI start,21.0,21.0,0.0
+W5_K20,42,SLBIC,51,reactor trip,19.0,22.0,3.0
+W5_K20,42,SLBIC,51,HPI start,19.0,19.0,0.0
+W5_K20,42,SLBIC,56,reactor trip,18.0,20.0,2.0
+W5_K20,42,SLBIC,56,HPI start,17.0,17.0,0.0
+W5_K20,42,SLBIC,61,reactor trip,16.0,18.0,2.0
+W5_K20,42,SLBIC,61,HPI start,16.0,16.0,0.0
+W5_K20,42,SLBIC,66,reactor trip,15.0,16.0,1.0
+W5_K20,42,SLBIC,66,HPI start,15.0,14.0,-1.0
+W5_K20,42,SLBIC,71,reactor trip,14.0,15.0,1.0
+W5_K20,42,SLBIC,71,HPI start,14.0,13.0,-1.0
+W5_K20,42,SLBIC,76,reactor trip,14.0,14.0,0.0
+W5_K20,42,SLBIC,76,HPI start,13.0,12.0,-1.0
+W5_K20,42,SLBIC,81,reactor trip,13.0,14.0,1.0
+W5_K20,42,SLBIC,81,HPI start,12.0,11.0,-1.0
+W5_K20,42,SLBIC,86,reactor trip,12.0,13.0,1.0
+W5_K20,42,SLBIC,86,HPI start,11.0,9.0,-2.0
+W5_K20,42,SLBIC,91,reactor trip,12.0,12.0,0.0
+W5_K20,42,SLBIC,91,HPI start,11.0,8.0,-3.0
+W5_K20,42,SLBIC,96,reactor trip,11.0,12.0,1.0
+W5_K20,42,SLBIC,96,HPI start,10.0,8.0,-2.0
+W5_K20,42,SLBIC,101,reactor trip,11.0,11.0,0.0
+W5_K20,42,SLBIC,101,HPI start,10.0,8.0,-2.0
+W5_K20,1,FLB,1,reactor trip,,,
+W5_K20,1,FLB,1,HPI start,,,
+W5_K20,1,FLB,6,reactor trip,,,
+W5_K20,1,FLB,6,HPI start,,,
+W5_K20,1,FLB,11,reactor trip,54.0,50.0,-4.0
+W5_K20,1,FLB,11,HPI start,53.0,46.0,-7.0
+W5_K20,1,FLB,16,reactor trip,37.0,37.0,0.0
+W5_K20,1,FLB,16,HPI start,36.0,34.0,-2.0
+W5_K20,1,FLB,21,reactor trip,28.0,29.0,1.0
+W5_K20,1,FLB,21,HPI start,28.0,26.0,-2.0
+W5_K20,1,FLB,26,reactor trip,23.0,24.0,1.0
+W5_K20,1,FLB,26,HPI start,22.0,21.0,-1.0
+W5_K20,1,FLB,31,reactor trip,19.0,20.0,1.0
+W5_K20,1,FLB,31,HPI start,19.0,17.0,-2.0
+W5_K20,1,FLB,36,reactor trip,17.0,17.0,0.0
+W5_K20,1,FLB,36,HPI start,16.0,15.0,-1.0
+W5_K20,1,FLB,41,reactor trip,15.0,15.0,0.0
+W5_K20,1,FLB,41,HPI start,14.0,13.0,-1.0
+W5_K20,1,FLB,46,reactor trip,13.0,14.0,1.0
+W5_K20,1,FLB,46,HPI start,13.0,12.0,-1.0
+W5_K20,1,FLB,51,reactor trip,12.0,13.0,1.0
+W5_K20,1,FLB,51,HPI start,11.0,11.0,0.0
+W5_K20,1,FLB,56,reactor trip,11.0,12.0,1.0
+W5_K20,1,FLB,56,HPI start,10.0,10.0,0.0
+W5_K20,1,FLB,61,reactor trip,10.0,11.0,1.0
+W5_K20,1,FLB,61,HPI start,10.0,9.0,-1.0
+W5_K20,1,FLB,66,reactor trip,10.0,10.0,0.0
+W5_K20,1,FLB,66,HPI start,9.0,8.0,-1.0
+W5_K20,1,FLB,71,reactor trip,9.0,10.0,1.0
+W5_K20,1,FLB,71,HPI start,8.0,8.0,0.0
+W5_K20,1,FLB,76,reactor trip,8.0,9.0,1.0
+W5_K20,1,FLB,76,HPI start,8.0,7.0,-1.0
+W5_K20,1,FLB,81,reactor trip,8.0,8.0,0.0
+W5_K20,1,FLB,81,HPI start,7.0,7.0,0.0
+W5_K20,1,FLB,86,reactor trip,8.0,8.0,0.0
+W5_K20,1,FLB,86,HPI start,7.0,6.0,-1.0
+W5_K20,1,FLB,91,reactor trip,7.0,7.0,0.0
+W5_K20,1,FLB,91,HPI start,6.0,6.0,0.0
+W5_K20,1,FLB,96,reactor trip,7.0,7.0,0.0
+W5_K20,1,FLB,96,HPI start,6.0,6.0,0.0
+W5_K20,1,LLB,1,reactor trip,,,
+W5_K20,1,LLB,1,HPI start,,15.0,
+W5_K20,1,LLB,6,reactor trip,,,
+W5_K20,1,LLB,6,HPI start,,,
+W5_K20,1,LLB,11,reactor trip,,,
+W5_K20,1,LLB,11,HPI start,,,
+W5_K20,1,LLB,16,reactor trip,,,
+W5_K20,1,LLB,16,HPI start,,,
+W5_K20,1,LLB,21,reactor trip,,,
+W5_K20,1,LLB,21,HPI start,,,
+W5_K20,1,LLB,26,reactor trip,,,
+W5_K20,1,LLB,26,HPI start,,,
+W5_K20,1,LLB,31,reactor trip,,,
+W5_K20,1,LLB,31,HPI start,,,
+W5_K20,1,LLB,36,reactor trip,,,
+W5_K20,1,LLB,36,HPI start,,,
+W5_K20,1,LLB,41,reactor trip,,,
+W5_K20,1,LLB,41,HPI start,,,
+W5_K20,1,LLB,46,reactor trip,,,
+W5_K20,1,LLB,46,HPI start,,,
+W5_K20,1,LLB,51,reactor trip,,,
+W5_K20,1,LLB,51,HPI start,,,
+W5_K20,1,LLB,56,reactor trip,,,
+W5_K20,1,LLB,56,HPI start,,,
+W5_K20,1,LLB,61,reactor trip,,,
+W5_K20,1,LLB,61,HPI start,,,
+W5_K20,1,LLB,66,reactor trip,,,
+W5_K20,1,LLB,66,HPI start,,,
+W5_K20,1,LLB,71,reactor trip,,,
+W5_K20,1,LLB,71,HPI start,,,
+W5_K20,1,LLB,76,reactor trip,,,
+W5_K20,1,LLB,76,HPI start,,,
+W5_K20,1,LLB,81,reactor trip,,,
+W5_K20,1,LLB,81,HPI start,,,
+W5_K20,1,LLB,86,reactor trip,,,
+W5_K20,1,LLB,86,HPI start,,,
+W5_K20,1,LLB,91,reactor trip,,,
+W5_K20,1,LLB,91,HPI start,,,
+W5_K20,1,LLB,96,reactor trip,,,
+W5_K20,1,LLB,96,HPI start,,,
+W5_K20,1,LLB,101,reactor trip,,,
+W5_K20,1,LLB,101,HPI start,,,
+W5_K20,1,LOCA,1,reactor trip,,13.0,
+W5_K20,1,LOCA,1,HPI start,,4.0,
+W5_K20,1,LOCA,6,reactor trip,24.0,37.0,13.0
+W5_K20,1,LOCA,6,HPI start,25.0,28.0,3.0
+W5_K20,1,LOCA,11,reactor trip,11.0,13.0,2.0
+W5_K20,1,LOCA,11,HPI start,12.0,11.0,-1.0
+W5_K20,1,LOCA,16,reactor trip,7.0,9.0,2.0
+W5_K20,1,LOCA,16,HPI start,8.0,8.0,0.0
+W5_K20,1,LOCA,21,reactor trip,6.0,6.0,0.0
+W5_K20,1,LOCA,21,HPI start,6.0,6.0,0.0
+W5_K20,1,LOCA,26,reactor trip,5.0,5.0,0.0
+W5_K20,1,LOCA,26,HPI start,5.0,5.0,0.0
+W5_K20,1,LOCA,31,reactor trip,4.0,5.0,1.0
+W5_K20,1,LOCA,31,HPI start,4.0,4.0,0.0
+W5_K20,1,LOCA,36,reactor trip,4.0,4.0,0.0
+W5_K20,1,LOCA,36,HPI start,4.0,4.0,0.0
+W5_K20,1,LOCA,41,reactor trip,3.0,4.0,1.0
+W5_K20,1,LOCA,41,HPI start,3.0,3.0,0.0
+W5_K20,1,LOCA,46,reactor trip,3.0,3.0,0.0
+W5_K20,1,LOCA,46,HPI start,3.0,3.0,0.0
+W5_K20,1,LOCA,51,reactor trip,3.0,3.0,0.0
+W5_K20,1,LOCA,51,HPI start,3.0,2.0,-1.0
+W5_K20,1,LOCA,56,reactor trip,3.0,3.0,0.0
+W5_K20,1,LOCA,56,HPI start,3.0,2.0,-1.0
+W5_K20,1,LOCA,61,reactor trip,2.0,3.0,1.0
+W5_K20,1,LOCA,61,HPI start,2.0,2.0,0.0
+W5_K20,1,LOCA,66,reactor trip,2.0,3.0,1.0
+W5_K20,1,LOCA,66,HPI start,2.0,2.0,0.0
+W5_K20,1,LOCA,71,reactor trip,2.0,3.0,1.0
+W5_K20,1,LOCA,71,HPI start,2.0,2.0,0.0
+W5_K20,1,LOCA,76,reactor trip,2.0,3.0,1.0
+W5_K20,1,LOCA,76,HPI start,2.0,2.0,0.0
+W5_K20,1,LOCA,81,reactor trip,2.0,3.0,1.0
+W5_K20,1,LOCA,81,HPI start,2.0,2.0,0.0
+W5_K20,1,LOCA,86,reactor trip,2.0,3.0,1.0
+W5_K20,1,LOCA,86,HPI start,2.0,1.0,-1.0
+W5_K20,1,LOCA,91,reactor trip,2.0,3.0,1.0
+W5_K20,1,LOCA,91,HPI start,2.0,1.0,-1.0
+W5_K20,1,LOCA,96,reactor trip,2.0,3.0,1.0
+W5_K20,1,LOCA,96,HPI start,2.0,1.0,-1.0
+W5_K20,1,LOCAC,1,reactor trip,,,
+W5_K20,1,LOCAC,1,HPI start,,10.0,
+W5_K20,1,LOCAC,6,reactor trip,24.0,29.0,5.0
+W5_K20,1,LOCAC,6,HPI start,25.0,21.0,-4.0
+W5_K20,1,LOCAC,11,reactor trip,11.0,13.0,2.0
+W5_K20,1,LOCAC,11,HPI start,12.0,11.0,-1.0
+W5_K20,1,LOCAC,16,reactor trip,8.0,8.0,0.0
+W5_K20,1,LOCAC,16,HPI start,8.0,8.0,0.0
+W5_K20,1,LOCAC,21,reactor trip,6.0,7.0,1.0
+W5_K20,1,LOCAC,21,HPI start,6.0,6.0,0.0
+W5_K20,1,LOCAC,27,reactor trip,5.0,5.0,0.0
+W5_K20,1,LOCAC,27,HPI start,5.0,5.0,0.0
+W5_K20,1,LOCAC,33,reactor trip,4.0,5.0,1.0
+W5_K20,1,LOCAC,33,HPI start,4.0,4.0,0.0
+W5_K20,1,LOCAC,38,reactor trip,3.0,4.0,1.0
+W5_K20,1,LOCAC,38,HPI start,4.0,3.0,-1.0
+W5_K20,1,LOCAC,43,reactor trip,3.0,4.0,1.0
+W5_K20,1,LOCAC,43,HPI start,3.0,3.0,0.0
+W5_K20,1,LOCAC,48,reactor trip,3.0,3.0,0.0
+W5_K20,1,LOCAC,48,HPI start,3.0,2.0,-1.0
+W5_K20,1,LOCAC,53,reactor trip,3.0,3.0,0.0
+W5_K20,1,LOCAC,53,HPI start,3.0,2.0,-1.0
+W5_K20,1,LOCAC,58,reactor trip,3.0,3.0,0.0
+W5_K20,1,LOCAC,58,HPI start,3.0,2.0,-1.0
+W5_K20,1,LOCAC,63,reactor trip,2.0,3.0,1.0
+W5_K20,1,LOCAC,63,HPI start,2.0,2.0,0.0
+W5_K20,1,LOCAC,68,reactor trip,2.0,3.0,1.0
+W5_K20,1,LOCAC,68,HPI start,2.0,2.0,0.0
+W5_K20,1,LOCAC,73,reactor trip,2.0,2.0,0.0
+W5_K20,1,LOCAC,73,HPI start,2.0,1.0,-1.0
+W5_K20,1,LOCAC,78,reactor trip,2.0,2.0,0.0
+W5_K20,1,LOCAC,78,HPI start,2.0,1.0,-1.0
+W5_K20,1,LOCAC,83,reactor trip,2.0,2.0,0.0
+W5_K20,1,LOCAC,83,HPI start,2.0,1.0,-1.0
+W5_K20,1,LOCAC,88,reactor trip,2.0,2.0,0.0
+W5_K20,1,LOCAC,88,HPI start,2.0,1.0,-1.0
+W5_K20,1,LOCAC,93,reactor trip,2.0,2.0,0.0
+W5_K20,1,LOCAC,93,HPI start,2.0,1.0,-1.0
+W5_K20,1,LOCAC,98,reactor trip,2.0,2.0,0.0
+W5_K20,1,LOCAC,98,HPI start,2.0,1.0,-1.0
+W5_K20,1,LR,1,reactor trip,,,
+W5_K20,1,LR,1,HPI start,,,
+W5_K20,1,LR,6,reactor trip,,,
+W5_K20,1,LR,6,HPI start,,,
+W5_K20,1,LR,11,reactor trip,,,
+W5_K20,1,LR,11,HPI start,,,
+W5_K20,1,LR,16,reactor trip,,,
+W5_K20,1,LR,16,HPI start,,,
+W5_K20,1,LR,21,reactor trip,,,
+W5_K20,1,LR,21,HPI start,,,
+W5_K20,1,LR,26,reactor trip,,,
+W5_K20,1,LR,26,HPI start,,,
+W5_K20,1,LR,31,reactor trip,,,
+W5_K20,1,LR,31,HPI start,,,
+W5_K20,1,LR,36,reactor trip,,,
+W5_K20,1,LR,36,HPI start,,,
+W5_K20,1,LR,41,reactor trip,,,
+W5_K20,1,LR,41,HPI start,,,
+W5_K20,1,LR,46,reactor trip,,,
+W5_K20,1,LR,46,HPI start,,,
+W5_K20,1,LR,51,reactor trip,,,
+W5_K20,1,LR,51,HPI start,,,
+W5_K20,1,LR,56,reactor trip,,,
+W5_K20,1,LR,56,HPI start,,,
+W5_K20,1,LR,61,reactor trip,,,
+W5_K20,1,LR,61,HPI start,,,
+W5_K20,1,LR,66,reactor trip,,,
+W5_K20,1,LR,66,HPI start,,,
+W5_K20,1,LR,71,reactor trip,,,
+W5_K20,1,LR,71,HPI start,,,
+W5_K20,1,LR,76,reactor trip,,,
+W5_K20,1,LR,76,HPI start,,,
+W5_K20,1,LR,81,reactor trip,,,
+W5_K20,1,LR,81,HPI start,,21.0,
+W5_K20,1,LR,86,reactor trip,,,
+W5_K20,1,LR,86,HPI start,,19.0,
+W5_K20,1,LR,91,reactor trip,,,
+W5_K20,1,LR,91,HPI start,,19.0,
+W5_K20,1,LR,96,reactor trip,,,
+W5_K20,1,LR,96,HPI start,,,
+W5_K20,1,RI,-82,reactor trip,1.0,1.0,0.0
+W5_K20,1,RI,-82,HPI start,2.0,3.0,1.0
+W5_K20,1,RI,-77,reactor trip,1.0,1.0,0.0
+W5_K20,1,RI,-77,HPI start,3.0,3.0,0.0
+W5_K20,1,RI,-72,reactor trip,1.0,1.0,0.0
+W5_K20,1,RI,-72,HPI start,3.0,3.0,0.0
+W5_K20,1,RI,-67,reactor trip,1.0,1.0,0.0
+W5_K20,1,RI,-67,HPI start,3.0,3.0,0.0
+W5_K20,1,RI,-62,reactor trip,1.0,1.0,0.0
+W5_K20,1,RI,-62,HPI start,3.0,3.0,0.0
+W5_K20,1,RI,-57,reactor trip,1.0,1.0,0.0
+W5_K20,1,RI,-57,HPI start,3.0,3.0,0.0
+W5_K20,1,RI,-52,reactor trip,1.0,1.0,0.0
+W5_K20,1,RI,-52,HPI start,3.0,3.0,0.0
+W5_K20,1,RI,-47,reactor trip,1.0,1.0,0.0
+W5_K20,1,RI,-47,HPI start,4.0,3.0,-1.0
+W5_K20,1,RI,-42,reactor trip,1.0,2.0,1.0
+W5_K20,1,RI,-42,HPI start,,3.0,
+W5_K20,1,RI,-37,reactor trip,1.0,2.0,1.0
+W5_K20,1,RI,-37,HPI start,,4.0,
+W5_K20,1,RI,-32,reactor trip,1.0,3.0,2.0
+W5_K20,1,RI,-32,HPI start,,,
+W5_K20,1,RI,-27,reactor trip,,,
+W5_K20,1,RI,-27,HPI start,,,
+W5_K20,1,RI,-22,reactor trip,,16.0,
+W5_K20,1,RI,-22,HPI start,,,
+W5_K20,1,RI,-17,reactor trip,,,
+W5_K20,1,RI,-17,HPI start,,,
+W5_K20,1,RI,-12,reactor trip,59.0,,
+W5_K20,1,RI,-12,HPI start,,,
+W5_K20,1,RI,-7,reactor trip,,,
+W5_K20,1,RI,-7,HPI start,,,
+W5_K20,1,RI,-2,reactor trip,49.0,,
+W5_K20,1,RI,-2,HPI start,,,
+W5_K20,1,RW,1,reactor trip,30.0,,
+W5_K20,1,RW,1,HPI start,,13.0,
+W5_K20,1,RW,6,reactor trip,1.0,1.0,0.0
+W5_K20,1,RW,6,HPI start,7.0,5.0,-2.0
+W5_K20,1,RW,11,reactor trip,1.0,1.0,0.0
+W5_K20,1,RW,11,HPI start,7.0,5.0,-2.0
+W5_K20,1,RW,16,reactor trip,1.0,1.0,0.0
+W5_K20,1,RW,16,HPI start,7.0,5.0,-2.0
+W5_K20,1,RW,21,reactor trip,1.0,1.0,0.0
+W5_K20,1,RW,21,HPI start,6.0,5.0,-1.0
+W5_K20,1,RW,26,reactor trip,1.0,1.0,0.0
+W5_K20,1,RW,26,HPI start,6.0,5.0,-1.0
+W5_K20,1,RW,31,reactor trip,1.0,1.0,0.0
+W5_K20,1,RW,31,HPI start,6.0,5.0,-1.0
+W5_K20,1,RW,36,reactor trip,1.0,1.0,0.0
+W5_K20,1,RW,36,HPI start,7.0,4.0,-3.0
+W5_K20,1,RW,41,reactor trip,1.0,1.0,0.0
+W5_K20,1,RW,41,HPI start,7.0,4.0,-3.0
+W5_K20,1,RW,46,reactor trip,1.0,1.0,0.0
+W5_K20,1,RW,46,HPI start,7.0,4.0,-3.0
+W5_K20,1,RW,51,reactor trip,1.0,1.0,0.0
+W5_K20,1,RW,51,HPI start,7.0,4.0,-3.0
+W5_K20,1,RW,56,reactor trip,1.0,1.0,0.0
+W5_K20,1,RW,56,HPI start,6.0,4.0,-2.0
+W5_K20,1,RW,61,reactor trip,1.0,1.0,0.0
+W5_K20,1,RW,61,HPI start,6.0,4.0,-2.0
+W5_K20,1,RW,66,reactor trip,1.0,1.0,0.0
+W5_K20,1,RW,66,HPI start,6.0,4.0,-2.0
+W5_K20,1,RW,71,reactor trip,1.0,1.0,0.0
+W5_K20,1,RW,71,HPI start,6.0,4.0,-2.0
+W5_K20,1,RW,76,reactor trip,1.0,1.0,0.0
+W5_K20,1,RW,76,HPI start,6.0,4.0,-2.0
+W5_K20,1,RW,81,reactor trip,1.0,1.0,0.0
+W5_K20,1,RW,81,HPI start,6.0,4.0,-2.0
+W5_K20,1,RW,86,reactor trip,1.0,1.0,0.0
+W5_K20,1,RW,86,HPI start,6.0,4.0,-2.0
+W5_K20,1,RW,91,reactor trip,1.0,1.0,0.0
+W5_K20,1,RW,91,HPI start,6.0,4.0,-2.0
+W5_K20,1,RW,96,reactor trip,1.0,1.0,0.0
+W5_K20,1,RW,96,HPI start,6.0,4.0,-2.0
+W5_K20,1,SGATR,1,reactor trip,,,
+W5_K20,1,SGATR,1,HPI start,,19.0,
+W5_K20,1,SGATR,6,reactor trip,,,
+W5_K20,1,SGATR,6,HPI start,,,
+W5_K20,1,SGATR,11,reactor trip,,,
+W5_K20,1,SGATR,11,HPI start,,,
+W5_K20,1,SGATR,16,reactor trip,,,
+W5_K20,1,SGATR,16,HPI start,,,
+W5_K20,1,SGATR,21,reactor trip,,,
+W5_K20,1,SGATR,21,HPI start,,,
+W5_K20,1,SGATR,26,reactor trip,,,
+W5_K20,1,SGATR,26,HPI start,,,
+W5_K20,1,SGATR,31,reactor trip,,,
+W5_K20,1,SGATR,31,HPI start,,,
+W5_K20,1,SGATR,36,reactor trip,,,
+W5_K20,1,SGATR,36,HPI start,,,
+W5_K20,1,SGATR,41,reactor trip,,,
+W5_K20,1,SGATR,41,HPI start,,,
+W5_K20,1,SGATR,46,reactor trip,,,
+W5_K20,1,SGATR,46,HPI start,,,
+W5_K20,1,SGATR,51,reactor trip,,,
+W5_K20,1,SGATR,51,HPI start,,,
+W5_K20,1,SGATR,56,reactor trip,,,
+W5_K20,1,SGATR,56,HPI start,,,
+W5_K20,1,SGATR,61,reactor trip,,,
+W5_K20,1,SGATR,61,HPI start,,,
+W5_K20,1,SGATR,66,reactor trip,,,
+W5_K20,1,SGATR,66,HPI start,,,
+W5_K20,1,SGATR,71,reactor trip,,,
+W5_K20,1,SGATR,71,HPI start,,,
+W5_K20,1,SGATR,76,reactor trip,,,
+W5_K20,1,SGATR,76,HPI start,,,
+W5_K20,1,SGATR,81,reactor trip,,,
+W5_K20,1,SGATR,81,HPI start,,,
+W5_K20,1,SGATR,86,reactor trip,,,
+W5_K20,1,SGATR,86,HPI start,,,
+W5_K20,1,SGATR,91,reactor trip,,,
+W5_K20,1,SGATR,91,HPI start,,,
+W5_K20,1,SGATR,96,reactor trip,,,
+W5_K20,1,SGATR,96,HPI start,,,
+W5_K20,1,SGBTR,1,reactor trip,,,
+W5_K20,1,SGBTR,1,HPI start,,19.0,
+W5_K20,1,SGBTR,6,reactor trip,,,
+W5_K20,1,SGBTR,6,HPI start,,,
+W5_K20,1,SGBTR,11,reactor trip,,,
+W5_K20,1,SGBTR,11,HPI start,,,
+W5_K20,1,SGBTR,16,reactor trip,,,
+W5_K20,1,SGBTR,16,HPI start,,,
+W5_K20,1,SGBTR,21,reactor trip,,,
+W5_K20,1,SGBTR,21,HPI start,,,
+W5_K20,1,SGBTR,26,reactor trip,,,
+W5_K20,1,SGBTR,26,HPI start,,,
+W5_K20,1,SGBTR,31,reactor trip,,,
+W5_K20,1,SGBTR,31,HPI start,,,
+W5_K20,1,SGBTR,36,reactor trip,,,
+W5_K20,1,SGBTR,36,HPI start,,,
+W5_K20,1,SGBTR,41,reactor trip,,,
+W5_K20,1,SGBTR,41,HPI start,,,
+W5_K20,1,SGBTR,46,reactor trip,,,
+W5_K20,1,SGBTR,46,HPI start,,,
+W5_K20,1,SGBTR,51,reactor trip,,,
+W5_K20,1,SGBTR,51,HPI start,,,
+W5_K20,1,SGBTR,56,reactor trip,,,
+W5_K20,1,SGBTR,56,HPI start,,,
+W5_K20,1,SGBTR,61,reactor trip,,,
+W5_K20,1,SGBTR,61,HPI start,,,
+W5_K20,1,SGBTR,66,reactor trip,,,
+W5_K20,1,SGBTR,66,HPI start,,,
+W5_K20,1,SGBTR,71,reactor trip,,,
+W5_K20,1,SGBTR,71,HPI start,,,
+W5_K20,1,SGBTR,76,reactor trip,,,
+W5_K20,1,SGBTR,76,HPI start,,,
+W5_K20,1,SGBTR,81,reactor trip,,,
+W5_K20,1,SGBTR,81,HPI start,,,
+W5_K20,1,SGBTR,86,reactor trip,,,
+W5_K20,1,SGBTR,86,HPI start,,,
+W5_K20,1,SGBTR,91,reactor trip,,,
+W5_K20,1,SGBTR,91,HPI start,,,
+W5_K20,1,SGBTR,96,reactor trip,,,
+W5_K20,1,SGBTR,96,HPI start,,,
+W5_K20,1,SGBTR,101,reactor trip,58.0,,
+W5_K20,1,SGBTR,101,HPI start,59.0,,
+W5_K20,1,SGBTR,106,reactor trip,53.0,,
+W5_K20,1,SGBTR,106,HPI start,54.0,,
+W5_K20,1,SLBIC,1,reactor trip,,,
+W5_K20,1,SLBIC,1,HPI start,,,
+W5_K20,1,SLBIC,6,reactor trip,,,
+W5_K20,1,SLBIC,6,HPI start,,,
+W5_K20,1,SLBIC,11,reactor trip,,,
+W5_K20,1,SLBIC,11,HPI start,,,
+W5_K20,1,SLBIC,16,reactor trip,,,
+W5_K20,1,SLBIC,16,HPI start,,,
+W5_K20,1,SLBIC,21,reactor trip,,,
+W5_K20,1,SLBIC,21,HPI start,,,
+W5_K20,1,SLBIC,26,reactor trip,37.0,36.0,-1.0
+W5_K20,1,SLBIC,26,HPI start,36.0,31.0,-5.0
+W5_K20,1,SLBIC,31,reactor trip,31.0,32.0,1.0
+W5_K20,1,SLBIC,31,HPI start,30.0,28.0,-2.0
+W5_K20,1,SLBIC,36,reactor trip,27.0,28.0,1.0
+W5_K20,1,SLBIC,36,HPI start,26.0,25.0,-1.0
+W5_K20,1,SLBIC,41,reactor trip,24.0,26.0,2.0
+W5_K20,1,SLBIC,41,HPI start,23.0,23.0,0.0
+W5_K20,1,SLBIC,46,reactor trip,21.0,23.0,2.0
+W5_K20,1,SLBIC,46,HPI start,21.0,20.0,-1.0
+W5_K20,1,SLBIC,51,reactor trip,19.0,21.0,2.0
+W5_K20,1,SLBIC,51,HPI start,19.0,19.0,0.0
+W5_K20,1,SLBIC,56,reactor trip,18.0,20.0,2.0
+W5_K20,1,SLBIC,56,HPI start,17.0,17.0,0.0
+W5_K20,1,SLBIC,61,reactor trip,16.0,18.0,2.0
+W5_K20,1,SLBIC,61,HPI start,16.0,16.0,0.0
+W5_K20,1,SLBIC,66,reactor trip,15.0,17.0,2.0
+W5_K20,1,SLBIC,66,HPI start,15.0,15.0,0.0
+W5_K20,1,SLBIC,71,reactor trip,14.0,16.0,2.0
+W5_K20,1,SLBIC,71,HPI start,14.0,14.0,0.0
+W5_K20,1,SLBIC,76,reactor trip,14.0,15.0,1.0
+W5_K20,1,SLBIC,76,HPI start,13.0,13.0,0.0
+W5_K20,1,SLBIC,81,reactor trip,13.0,14.0,1.0
+W5_K20,1,SLBIC,81,HPI start,12.0,12.0,0.0
+W5_K20,1,SLBIC,86,reactor trip,12.0,13.0,1.0
+W5_K20,1,SLBIC,86,HPI start,11.0,11.0,0.0
+W5_K20,1,SLBIC,91,reactor trip,12.0,13.0,1.0
+W5_K20,1,SLBIC,91,HPI start,11.0,11.0,0.0
+W5_K20,1,SLBIC,96,reactor trip,11.0,12.0,1.0
+W5_K20,1,SLBIC,96,HPI start,10.0,10.0,0.0
+W5_K20,1,SLBIC,101,reactor trip,11.0,12.0,1.0
+W5_K20,1,SLBIC,101,HPI start,10.0,10.0,0.0
+W5_K20,2,FLB,1,reactor trip,,35.0,
+W5_K20,2,FLB,1,HPI start,,10.0,
+W5_K20,2,FLB,6,reactor trip,,54.0,
+W5_K20,2,FLB,6,HPI start,,48.0,
+W5_K20,2,FLB,11,reactor trip,54.0,47.0,-7.0
+W5_K20,2,FLB,11,HPI start,53.0,43.0,-10.0
+W5_K20,2,FLB,16,reactor trip,37.0,37.0,0.0
+W5_K20,2,FLB,16,HPI start,36.0,34.0,-2.0
+W5_K20,2,FLB,21,reactor trip,28.0,29.0,1.0
+W5_K20,2,FLB,21,HPI start,28.0,27.0,-1.0
+W5_K20,2,FLB,26,reactor trip,23.0,24.0,1.0
+W5_K20,2,FLB,26,HPI start,22.0,22.0,0.0
+W5_K20,2,FLB,31,reactor trip,19.0,20.0,1.0
+W5_K20,2,FLB,31,HPI start,19.0,18.0,-1.0
+W5_K20,2,FLB,36,reactor trip,17.0,18.0,1.0
+W5_K20,2,FLB,36,HPI start,16.0,16.0,0.0
+W5_K20,2,FLB,41,reactor trip,15.0,16.0,1.0
+W5_K20,2,FLB,41,HPI start,14.0,14.0,0.0
+W5_K20,2,FLB,46,reactor trip,13.0,14.0,1.0
+W5_K20,2,FLB,46,HPI start,13.0,12.0,-1.0
+W5_K20,2,FLB,51,reactor trip,12.0,13.0,1.0
+W5_K20,2,FLB,51,HPI start,11.0,11.0,0.0
+W5_K20,2,FLB,56,reactor trip,11.0,12.0,1.0
+W5_K20,2,FLB,56,HPI start,10.0,10.0,0.0
+W5_K20,2,FLB,61,reactor trip,10.0,11.0,1.0
+W5_K20,2,FLB,61,HPI start,10.0,9.0,-1.0
+W5_K20,2,FLB,66,reactor trip,10.0,10.0,0.0
+W5_K20,2,FLB,66,HPI start,9.0,9.0,0.0
+W5_K20,2,FLB,71,reactor trip,9.0,9.0,0.0
+W5_K20,2,FLB,71,HPI start,8.0,8.0,0.0
+W5_K20,2,FLB,76,reactor trip,8.0,9.0,1.0
+W5_K20,2,FLB,76,HPI start,8.0,8.0,0.0
+W5_K20,2,FLB,81,reactor trip,8.0,8.0,0.0
+W5_K20,2,FLB,81,HPI start,7.0,7.0,0.0
+W5_K20,2,FLB,86,reactor trip,8.0,8.0,0.0
+W5_K20,2,FLB,86,HPI start,7.0,7.0,0.0
+W5_K20,2,FLB,91,reactor trip,7.0,7.0,0.0
+W5_K20,2,FLB,91,HPI start,6.0,6.0,0.0
+W5_K20,2,FLB,96,reactor trip,7.0,7.0,0.0
+W5_K20,2,FLB,96,HPI start,6.0,6.0,0.0
+W5_K20,2,LLB,1,reactor trip,,34.0,
+W5_K20,2,LLB,1,HPI start,,11.0,
+W5_K20,2,LLB,6,reactor trip,,41.0,
+W5_K20,2,LLB,6,HPI start,,10.0,
+W5_K20,2,LLB,11,reactor trip,,58.0,
+W5_K20,2,LLB,11,HPI start,,10.0,
+W5_K20,2,LLB,16,reactor trip,,,
+W5_K20,2,LLB,16,HPI start,,10.0,
+W5_K20,2,LLB,21,reactor trip,,,
+W5_K20,2,LLB,21,HPI start,,12.0,
+W5_K20,2,LLB,26,reactor trip,,,
+W5_K20,2,LLB,26,HPI start,,,
+W5_K20,2,LLB,31,reactor trip,,,
+W5_K20,2,LLB,31,HPI start,,,
+W5_K20,2,LLB,36,reactor trip,,,
+W5_K20,2,LLB,36,HPI start,,,
+W5_K20,2,LLB,41,reactor trip,,,
+W5_K20,2,LLB,41,HPI start,,,
+W5_K20,2,LLB,46,reactor trip,,,
+W5_K20,2,LLB,46,HPI start,,,
+W5_K20,2,LLB,51,reactor trip,,,
+W5_K20,2,LLB,51,HPI start,,,
+W5_K20,2,LLB,56,reactor trip,,,
+W5_K20,2,LLB,56,HPI start,,,
+W5_K20,2,LLB,61,reactor trip,,,
+W5_K20,2,LLB,61,HPI start,,,
+W5_K20,2,LLB,66,reactor trip,,,
+W5_K20,2,LLB,66,HPI start,,,
+W5_K20,2,LLB,71,reactor trip,,,
+W5_K20,2,LLB,71,HPI start,,,
+W5_K20,2,LLB,76,reactor trip,,,
+W5_K20,2,LLB,76,HPI start,,,
+W5_K20,2,LLB,81,reactor trip,,,
+W5_K20,2,LLB,81,HPI start,,,
+W5_K20,2,LLB,86,reactor trip,,,
+W5_K20,2,LLB,86,HPI start,,,
+W5_K20,2,LLB,91,reactor trip,,,
+W5_K20,2,LLB,91,HPI start,,,
+W5_K20,2,LLB,96,reactor trip,,,
+W5_K20,2,LLB,96,HPI start,,,
+W5_K20,2,LLB,101,reactor trip,,,
+W5_K20,2,LLB,101,HPI start,,,
+W5_K20,2,LOCA,1,reactor trip,,12.0,
+W5_K20,2,LOCA,1,HPI start,,3.0,
+W5_K20,2,LOCA,6,reactor trip,24.0,21.0,-3.0
+W5_K20,2,LOCA,6,HPI start,25.0,2.0,-23.0
+W5_K20,2,LOCA,11,reactor trip,11.0,10.0,-1.0
+W5_K20,2,LOCA,11,HPI start,12.0,8.0,-4.0
+W5_K20,2,LOCA,16,reactor trip,7.0,7.0,0.0
+W5_K20,2,LOCA,16,HPI start,8.0,6.0,-2.0
+W5_K20,2,LOCA,21,reactor trip,6.0,6.0,0.0
+W5_K20,2,LOCA,21,HPI start,6.0,5.0,-1.0
+W5_K20,2,LOCA,26,reactor trip,5.0,5.0,0.0
+W5_K20,2,LOCA,26,HPI start,5.0,4.0,-1.0
+W5_K20,2,LOCA,31,reactor trip,4.0,5.0,1.0
+W5_K20,2,LOCA,31,HPI start,4.0,4.0,0.0
+W5_K20,2,LOCA,36,reactor trip,4.0,4.0,0.0
+W5_K20,2,LOCA,36,HPI start,4.0,3.0,-1.0
+W5_K20,2,LOCA,41,reactor trip,3.0,4.0,1.0
+W5_K20,2,LOCA,41,HPI start,3.0,3.0,0.0
+W5_K20,2,LOCA,46,reactor trip,3.0,4.0,1.0
+W5_K20,2,LOCA,46,HPI start,3.0,3.0,0.0
+W5_K20,2,LOCA,51,reactor trip,3.0,4.0,1.0
+W5_K20,2,LOCA,51,HPI start,3.0,2.0,-1.0
+W5_K20,2,LOCA,56,reactor trip,3.0,3.0,0.0
+W5_K20,2,LOCA,56,HPI start,3.0,2.0,-1.0
+W5_K20,2,LOCA,61,reactor trip,2.0,3.0,1.0
+W5_K20,2,LOCA,61,HPI start,2.0,2.0,0.0
+W5_K20,2,LOCA,66,reactor trip,2.0,3.0,1.0
+W5_K20,2,LOCA,66,HPI start,2.0,2.0,0.0
+W5_K20,2,LOCA,71,reactor trip,2.0,3.0,1.0
+W5_K20,2,LOCA,71,HPI start,2.0,2.0,0.0
+W5_K20,2,LOCA,76,reactor trip,2.0,3.0,1.0
+W5_K20,2,LOCA,76,HPI start,2.0,2.0,0.0
+W5_K20,2,LOCA,81,reactor trip,2.0,2.0,0.0
+W5_K20,2,LOCA,81,HPI start,2.0,1.0,-1.0
+W5_K20,2,LOCA,86,reactor trip,2.0,2.0,0.0
+W5_K20,2,LOCA,86,HPI start,2.0,1.0,-1.0
+W5_K20,2,LOCA,91,reactor trip,2.0,2.0,0.0
+W5_K20,2,LOCA,91,HPI start,2.0,1.0,-1.0
+W5_K20,2,LOCA,96,reactor trip,2.0,2.0,0.0
+W5_K20,2,LOCA,96,HPI start,2.0,1.0,-1.0
+W5_K20,2,LOCAC,1,reactor trip,,11.0,
+W5_K20,2,LOCAC,1,HPI start,,10.0,
+W5_K20,2,LOCAC,6,reactor trip,24.0,22.0,-2.0
+W5_K20,2,LOCAC,6,HPI start,25.0,13.0,-12.0
+W5_K20,2,LOCAC,11,reactor trip,11.0,12.0,1.0
+W5_K20,2,LOCAC,11,HPI start,12.0,9.0,-3.0
+W5_K20,2,LOCAC,16,reactor trip,8.0,8.0,0.0
+W5_K20,2,LOCAC,16,HPI start,8.0,6.0,-2.0
+W5_K20,2,LOCAC,21,reactor trip,6.0,6.0,0.0
+W5_K20,2,LOCAC,21,HPI start,6.0,5.0,-1.0
+W5_K20,2,LOCAC,27,reactor trip,5.0,5.0,0.0
+W5_K20,2,LOCAC,27,HPI start,5.0,4.0,-1.0
+W5_K20,2,LOCAC,33,reactor trip,4.0,4.0,0.0
+W5_K20,2,LOCAC,33,HPI start,4.0,4.0,0.0
+W5_K20,2,LOCAC,38,reactor trip,3.0,4.0,1.0
+W5_K20,2,LOCAC,38,HPI start,4.0,3.0,-1.0
+W5_K20,2,LOCAC,43,reactor trip,3.0,4.0,1.0
+W5_K20,2,LOCAC,43,HPI start,3.0,3.0,0.0
+W5_K20,2,LOCAC,48,reactor trip,3.0,3.0,0.0
+W5_K20,2,LOCAC,48,HPI start,3.0,3.0,0.0
+W5_K20,2,LOCAC,53,reactor trip,3.0,3.0,0.0
+W5_K20,2,LOCAC,53,HPI start,3.0,2.0,-1.0
+W5_K20,2,LOCAC,58,reactor trip,3.0,3.0,0.0
+W5_K20,2,LOCAC,58,HPI start,3.0,2.0,-1.0
+W5_K20,2,LOCAC,63,reactor trip,2.0,3.0,1.0
+W5_K20,2,LOCAC,63,HPI start,2.0,2.0,0.0
+W5_K20,2,LOCAC,68,reactor trip,2.0,3.0,1.0
+W5_K20,2,LOCAC,68,HPI start,2.0,2.0,0.0
+W5_K20,2,LOCAC,73,reactor trip,2.0,2.0,0.0
+W5_K20,2,LOCAC,73,HPI start,2.0,2.0,0.0
+W5_K20,2,LOCAC,78,reactor trip,2.0,2.0,0.0
+W5_K20,2,LOCAC,78,HPI start,2.0,1.0,-1.0
+W5_K20,2,LOCAC,83,reactor trip,2.0,2.0,0.0
+W5_K20,2,LOCAC,83,HPI start,2.0,1.0,-1.0
+W5_K20,2,LOCAC,88,reactor trip,2.0,2.0,0.0
+W5_K20,2,LOCAC,88,HPI start,2.0,1.0,-1.0
+W5_K20,2,LOCAC,93,reactor trip,2.0,2.0,0.0
+W5_K20,2,LOCAC,93,HPI start,2.0,1.0,-1.0
+W5_K20,2,LOCAC,98,reactor trip,2.0,2.0,0.0
+W5_K20,2,LOCAC,98,HPI start,2.0,1.0,-1.0
+W5_K20,2,LR,1,reactor trip,,,
+W5_K20,2,LR,1,HPI start,,,
+W5_K20,2,LR,6,reactor trip,,,
+W5_K20,2,LR,6,HPI start,,,
+W5_K20,2,LR,11,reactor trip,,,
+W5_K20,2,LR,11,HPI start,,,
+W5_K20,2,LR,16,reactor trip,,,
+W5_K20,2,LR,16,HPI start,,,
+W5_K20,2,LR,21,reactor trip,,,
+W5_K20,2,LR,21,HPI start,,,
+W5_K20,2,LR,26,reactor trip,,,
+W5_K20,2,LR,26,HPI start,,,
+W5_K20,2,LR,31,reactor trip,,,
+W5_K20,2,LR,31,HPI start,,,
+W5_K20,2,LR,36,reactor trip,,,
+W5_K20,2,LR,36,HPI start,,,
+W5_K20,2,LR,41,reactor trip,,,
+W5_K20,2,LR,41,HPI start,,,
+W5_K20,2,LR,46,reactor trip,,,
+W5_K20,2,LR,46,HPI start,,,
+W5_K20,2,LR,51,reactor trip,,,
+W5_K20,2,LR,51,HPI start,,,
+W5_K20,2,LR,56,reactor trip,,,
+W5_K20,2,LR,56,HPI start,,,
+W5_K20,2,LR,61,reactor trip,,,
+W5_K20,2,LR,61,HPI start,,,
+W5_K20,2,LR,66,reactor trip,,,
+W5_K20,2,LR,66,HPI start,,,
+W5_K20,2,LR,71,reactor trip,,,
+W5_K20,2,LR,71,HPI start,,,
+W5_K20,2,LR,76,reactor trip,,,
+W5_K20,2,LR,76,HPI start,,,
+W5_K20,2,LR,81,reactor trip,,,
+W5_K20,2,LR,81,HPI start,,,
+W5_K20,2,LR,86,reactor trip,,,
+W5_K20,2,LR,86,HPI start,,18.0,
+W5_K20,2,LR,91,reactor trip,,,
+W5_K20,2,LR,91,HPI start,,20.0,
+W5_K20,2,LR,96,reactor trip,,,
+W5_K20,2,LR,96,HPI start,,,
+W5_K20,2,RI,-82,reactor trip,1.0,1.0,0.0
+W5_K20,2,RI,-82,HPI start,2.0,2.0,0.0
+W5_K20,2,RI,-77,reactor trip,1.0,1.0,0.0
+W5_K20,2,RI,-77,HPI start,3.0,2.0,-1.0
+W5_K20,2,RI,-72,reactor trip,1.0,1.0,0.0
+W5_K20,2,RI,-72,HPI start,3.0,2.0,-1.0
+W5_K20,2,RI,-67,reactor trip,1.0,1.0,0.0
+W5_K20,2,RI,-67,HPI start,3.0,2.0,-1.0
+W5_K20,2,RI,-62,reactor trip,1.0,1.0,0.0
+W5_K20,2,RI,-62,HPI start,3.0,2.0,-1.0
+W5_K20,2,RI,-57,reactor trip,1.0,1.0,0.0
+W5_K20,2,RI,-57,HPI start,3.0,2.0,-1.0
+W5_K20,2,RI,-52,reactor trip,1.0,1.0,0.0
+W5_K20,2,RI,-52,HPI start,3.0,2.0,-1.0
+W5_K20,2,RI,-47,reactor trip,1.0,1.0,0.0
+W5_K20,2,RI,-47,HPI start,4.0,2.0,-2.0
+W5_K20,2,RI,-42,reactor trip,1.0,2.0,1.0
+W5_K20,2,RI,-42,HPI start,,3.0,
+W5_K20,2,RI,-37,reactor trip,1.0,2.0,1.0
+W5_K20,2,RI,-37,HPI start,,6.0,
+W5_K20,2,RI,-32,reactor trip,1.0,3.0,2.0
+W5_K20,2,RI,-32,HPI start,,11.0,
+W5_K20,2,RI,-27,reactor trip,,41.0,
+W5_K20,2,RI,-27,HPI start,,,
+W5_K20,2,RI,-22,reactor trip,,16.0,
+W5_K20,2,RI,-22,HPI start,,,
+W5_K20,2,RI,-17,reactor trip,,,
+W5_K20,2,RI,-17,HPI start,,,
+W5_K20,2,RI,-12,reactor trip,59.0,,
+W5_K20,2,RI,-12,HPI start,,,
+W5_K20,2,RI,-7,reactor trip,,,
+W5_K20,2,RI,-7,HPI start,,,
+W5_K20,2,RI,-2,reactor trip,49.0,,
+W5_K20,2,RI,-2,HPI start,,,
+W5_K20,2,RW,1,reactor trip,30.0,11.0,-19.0
+W5_K20,2,RW,1,HPI start,,5.0,
+W5_K20,2,RW,6,reactor trip,1.0,1.0,0.0
+W5_K20,2,RW,6,HPI start,7.0,3.0,-4.0
+W5_K20,2,RW,11,reactor trip,1.0,1.0,0.0
+W5_K20,2,RW,11,HPI start,7.0,4.0,-3.0
+W5_K20,2,RW,16,reactor trip,1.0,1.0,0.0
+W5_K20,2,RW,16,HPI start,7.0,4.0,-3.0
+W5_K20,2,RW,21,reactor trip,1.0,1.0,0.0
+W5_K20,2,RW,21,HPI start,6.0,4.0,-2.0
+W5_K20,2,RW,26,reactor trip,1.0,1.0,0.0
+W5_K20,2,RW,26,HPI start,6.0,4.0,-2.0
+W5_K20,2,RW,31,reactor trip,1.0,1.0,0.0
+W5_K20,2,RW,31,HPI start,6.0,4.0,-2.0
+W5_K20,2,RW,36,reactor trip,1.0,1.0,0.0
+W5_K20,2,RW,36,HPI start,7.0,4.0,-3.0
+W5_K20,2,RW,41,reactor trip,1.0,1.0,0.0
+W5_K20,2,RW,41,HPI start,7.0,4.0,-3.0
+W5_K20,2,RW,46,reactor trip,1.0,1.0,0.0
+W5_K20,2,RW,46,HPI start,7.0,4.0,-3.0
+W5_K20,2,RW,51,reactor trip,1.0,1.0,0.0
+W5_K20,2,RW,51,HPI start,7.0,4.0,-3.0
+W5_K20,2,RW,56,reactor trip,1.0,1.0,0.0
+W5_K20,2,RW,56,HPI start,6.0,4.0,-2.0
+W5_K20,2,RW,61,reactor trip,1.0,1.0,0.0
+W5_K20,2,RW,61,HPI start,6.0,4.0,-2.0
+W5_K20,2,RW,66,reactor trip,1.0,1.0,0.0
+W5_K20,2,RW,66,HPI start,6.0,4.0,-2.0
+W5_K20,2,RW,71,reactor trip,1.0,1.0,0.0
+W5_K20,2,RW,71,HPI start,6.0,4.0,-2.0
+W5_K20,2,RW,76,reactor trip,1.0,1.0,0.0
+W5_K20,2,RW,76,HPI start,6.0,4.0,-2.0
+W5_K20,2,RW,81,reactor trip,1.0,1.0,0.0
+W5_K20,2,RW,81,HPI start,6.0,4.0,-2.0
+W5_K20,2,RW,86,reactor trip,1.0,1.0,0.0
+W5_K20,2,RW,86,HPI start,6.0,4.0,-2.0
+W5_K20,2,RW,91,reactor trip,1.0,1.0,0.0
+W5_K20,2,RW,91,HPI start,6.0,4.0,-2.0
+W5_K20,2,RW,96,reactor trip,1.0,1.0,0.0
+W5_K20,2,RW,96,HPI start,6.0,4.0,-2.0
+W5_K20,2,SGATR,1,reactor trip,,37.0,
+W5_K20,2,SGATR,1,HPI start,,10.0,
+W5_K20,2,SGATR,6,reactor trip,,,
+W5_K20,2,SGATR,6,HPI start,,11.0,
+W5_K20,2,SGATR,11,reactor trip,,,
+W5_K20,2,SGATR,11,HPI start,,,
+W5_K20,2,SGATR,16,reactor trip,,,
+W5_K20,2,SGATR,16,HPI start,,,
+W5_K20,2,SGATR,21,reactor trip,,,
+W5_K20,2,SGATR,21,HPI start,,,
+W5_K20,2,SGATR,26,reactor trip,,,
+W5_K20,2,SGATR,26,HPI start,,,
+W5_K20,2,SGATR,31,reactor trip,,,
+W5_K20,2,SGATR,31,HPI start,,,
+W5_K20,2,SGATR,36,reactor trip,,,
+W5_K20,2,SGATR,36,HPI start,,,
+W5_K20,2,SGATR,41,reactor trip,,,
+W5_K20,2,SGATR,41,HPI start,,,
+W5_K20,2,SGATR,46,reactor trip,,,
+W5_K20,2,SGATR,46,HPI start,,,
+W5_K20,2,SGATR,51,reactor trip,,,
+W5_K20,2,SGATR,51,HPI start,,,
+W5_K20,2,SGATR,56,reactor trip,,,
+W5_K20,2,SGATR,56,HPI start,,,
+W5_K20,2,SGATR,61,reactor trip,,,
+W5_K20,2,SGATR,61,HPI start,,,
+W5_K20,2,SGATR,66,reactor trip,,,
+W5_K20,2,SGATR,66,HPI start,,,
+W5_K20,2,SGATR,71,reactor trip,,,
+W5_K20,2,SGATR,71,HPI start,,,
+W5_K20,2,SGATR,76,reactor trip,,,
+W5_K20,2,SGATR,76,HPI start,,,
+W5_K20,2,SGATR,81,reactor trip,,,
+W5_K20,2,SGATR,81,HPI start,,,
+W5_K20,2,SGATR,86,reactor trip,,,
+W5_K20,2,SGATR,86,HPI start,,,
+W5_K20,2,SGATR,91,reactor trip,,,
+W5_K20,2,SGATR,91,HPI start,,,
+W5_K20,2,SGATR,96,reactor trip,,,
+W5_K20,2,SGATR,96,HPI start,,,
+W5_K20,2,SGBTR,1,reactor trip,,37.0,
+W5_K20,2,SGBTR,1,HPI start,,10.0,
+W5_K20,2,SGBTR,6,reactor trip,,,
+W5_K20,2,SGBTR,6,HPI start,,11.0,
+W5_K20,2,SGBTR,11,reactor trip,,,
+W5_K20,2,SGBTR,11,HPI start,,,
+W5_K20,2,SGBTR,16,reactor trip,,,
+W5_K20,2,SGBTR,16,HPI start,,,
+W5_K20,2,SGBTR,21,reactor trip,,,
+W5_K20,2,SGBTR,21,HPI start,,,
+W5_K20,2,SGBTR,26,reactor trip,,,
+W5_K20,2,SGBTR,26,HPI start,,,
+W5_K20,2,SGBTR,31,reactor trip,,,
+W5_K20,2,SGBTR,31,HPI start,,,
+W5_K20,2,SGBTR,36,reactor trip,,,
+W5_K20,2,SGBTR,36,HPI start,,,
+W5_K20,2,SGBTR,41,reactor trip,,,
+W5_K20,2,SGBTR,41,HPI start,,,
+W5_K20,2,SGBTR,46,reactor trip,,,
+W5_K20,2,SGBTR,46,HPI start,,,
+W5_K20,2,SGBTR,51,reactor trip,,,
+W5_K20,2,SGBTR,51,HPI start,,,
+W5_K20,2,SGBTR,56,reactor trip,,,
+W5_K20,2,SGBTR,56,HPI start,,,
+W5_K20,2,SGBTR,61,reactor trip,,,
+W5_K20,2,SGBTR,61,HPI start,,,
+W5_K20,2,SGBTR,66,reactor trip,,,
+W5_K20,2,SGBTR,66,HPI start,,,
+W5_K20,2,SGBTR,71,reactor trip,,,
+W5_K20,2,SGBTR,71,HPI start,,,
+W5_K20,2,SGBTR,76,reactor trip,,,
+W5_K20,2,SGBTR,76,HPI start,,,
+W5_K20,2,SGBTR,81,reactor trip,,,
+W5_K20,2,SGBTR,81,HPI start,,,
+W5_K20,2,SGBTR,86,reactor trip,,,
+W5_K20,2,SGBTR,86,HPI start,,,
+W5_K20,2,SGBTR,91,reactor trip,,,
+W5_K20,2,SGBTR,91,HPI start,,,
+W5_K20,2,SGBTR,96,reactor trip,,,
+W5_K20,2,SGBTR,96,HPI start,,,
+W5_K20,2,SGBTR,101,reactor trip,58.0,,
+W5_K20,2,SGBTR,101,HPI start,59.0,,
+W5_K20,2,SGBTR,106,reactor trip,53.0,,
+W5_K20,2,SGBTR,106,HPI start,54.0,59.0,5.0
+W5_K20,2,SLBIC,1,reactor trip,,,
+W5_K20,2,SLBIC,1,HPI start,,,
+W5_K20,2,SLBIC,6,reactor trip,,,
+W5_K20,2,SLBIC,6,HPI start,,,
+W5_K20,2,SLBIC,11,reactor trip,,,
+W5_K20,2,SLBIC,11,HPI start,,,
+W5_K20,2,SLBIC,16,reactor trip,,,
+W5_K20,2,SLBIC,16,HPI start,,,
+W5_K20,2,SLBIC,21,reactor trip,,,
+W5_K20,2,SLBIC,21,HPI start,,,
+W5_K20,2,SLBIC,26,reactor trip,37.0,27.0,-10.0
+W5_K20,2,SLBIC,26,HPI start,36.0,11.0,-25.0
+W5_K20,2,SLBIC,31,reactor trip,31.0,25.0,-6.0
+W5_K20,2,SLBIC,31,HPI start,30.0,12.0,-18.0
+W5_K20,2,SLBIC,36,reactor trip,27.0,24.0,-3.0
+W5_K20,2,SLBIC,36,HPI start,26.0,13.0,-13.0
+W5_K20,2,SLBIC,41,reactor trip,24.0,23.0,-1.0
+W5_K20,2,SLBIC,41,HPI start,23.0,14.0,-9.0
+W5_K20,2,SLBIC,46,reactor trip,21.0,21.0,0.0
+W5_K20,2,SLBIC,46,HPI start,21.0,14.0,-7.0
+W5_K20,2,SLBIC,51,reactor trip,19.0,20.0,1.0
+W5_K20,2,SLBIC,51,HPI start,19.0,13.0,-6.0
+W5_K20,2,SLBIC,56,reactor trip,18.0,18.0,0.0
+W5_K20,2,SLBIC,56,HPI start,17.0,12.0,-5.0
+W5_K20,2,SLBIC,61,reactor trip,16.0,17.0,1.0
+W5_K20,2,SLBIC,61,HPI start,16.0,11.0,-5.0
+W5_K20,2,SLBIC,66,reactor trip,15.0,16.0,1.0
+W5_K20,2,SLBIC,66,HPI start,15.0,10.0,-5.0
+W5_K20,2,SLBIC,71,reactor trip,14.0,15.0,1.0
+W5_K20,2,SLBIC,71,HPI start,14.0,10.0,-4.0
+W5_K20,2,SLBIC,76,reactor trip,14.0,14.0,0.0
+W5_K20,2,SLBIC,76,HPI start,13.0,9.0,-4.0
+W5_K20,2,SLBIC,81,reactor trip,13.0,14.0,1.0
+W5_K20,2,SLBIC,81,HPI start,12.0,8.0,-4.0
+W5_K20,2,SLBIC,86,reactor trip,12.0,13.0,1.0
+W5_K20,2,SLBIC,86,HPI start,11.0,8.0,-3.0
+W5_K20,2,SLBIC,91,reactor trip,12.0,12.0,0.0
+W5_K20,2,SLBIC,91,HPI start,11.0,8.0,-3.0
+W5_K20,2,SLBIC,96,reactor trip,11.0,12.0,1.0
+W5_K20,2,SLBIC,96,HPI start,10.0,7.0,-3.0
+W5_K20,2,SLBIC,101,reactor trip,11.0,11.0,0.0
+W5_K20,2,SLBIC,101,HPI start,10.0,7.0,-3.0
+W5_K20,3,FLB,1,reactor trip,,46.0,
+W5_K20,3,FLB,1,HPI start,,12.0,
+W5_K20,3,FLB,6,reactor trip,,,
+W5_K20,3,FLB,6,HPI start,,,
+W5_K20,3,FLB,11,reactor trip,54.0,58.0,4.0
+W5_K20,3,FLB,11,HPI start,53.0,53.0,0.0
+W5_K20,3,FLB,16,reactor trip,37.0,41.0,4.0
+W5_K20,3,FLB,16,HPI start,36.0,37.0,1.0
+W5_K20,3,FLB,21,reactor trip,28.0,30.0,2.0
+W5_K20,3,FLB,21,HPI start,28.0,28.0,0.0
+W5_K20,3,FLB,26,reactor trip,23.0,24.0,1.0
+W5_K20,3,FLB,26,HPI start,22.0,22.0,0.0
+W5_K20,3,FLB,31,reactor trip,19.0,20.0,1.0
+W5_K20,3,FLB,31,HPI start,19.0,18.0,-1.0
+W5_K20,3,FLB,36,reactor trip,17.0,17.0,0.0
+W5_K20,3,FLB,36,HPI start,16.0,15.0,-1.0
+W5_K20,3,FLB,41,reactor trip,15.0,15.0,0.0
+W5_K20,3,FLB,41,HPI start,14.0,13.0,-1.0
+W5_K20,3,FLB,46,reactor trip,13.0,14.0,1.0
+W5_K20,3,FLB,46,HPI start,13.0,12.0,-1.0
+W5_K20,3,FLB,51,reactor trip,12.0,12.0,0.0
+W5_K20,3,FLB,51,HPI start,11.0,11.0,0.0
+W5_K20,3,FLB,56,reactor trip,11.0,12.0,1.0
+W5_K20,3,FLB,56,HPI start,10.0,10.0,0.0
+W5_K20,3,FLB,61,reactor trip,10.0,11.0,1.0
+W5_K20,3,FLB,61,HPI start,10.0,9.0,-1.0
+W5_K20,3,FLB,66,reactor trip,10.0,10.0,0.0
+W5_K20,3,FLB,66,HPI start,9.0,8.0,-1.0
+W5_K20,3,FLB,71,reactor trip,9.0,9.0,0.0
+W5_K20,3,FLB,71,HPI start,8.0,8.0,0.0
+W5_K20,3,FLB,76,reactor trip,8.0,9.0,1.0
+W5_K20,3,FLB,76,HPI start,8.0,7.0,-1.0
+W5_K20,3,FLB,81,reactor trip,8.0,8.0,0.0
+W5_K20,3,FLB,81,HPI start,7.0,6.0,-1.0
+W5_K20,3,FLB,86,reactor trip,8.0,8.0,0.0
+W5_K20,3,FLB,86,HPI start,7.0,6.0,-1.0
+W5_K20,3,FLB,91,reactor trip,7.0,7.0,0.0
+W5_K20,3,FLB,91,HPI start,6.0,6.0,0.0
+W5_K20,3,FLB,96,reactor trip,7.0,7.0,0.0
+W5_K20,3,FLB,96,HPI start,6.0,5.0,-1.0
+W5_K20,3,LLB,1,reactor trip,,46.0,
+W5_K20,3,LLB,1,HPI start,,11.0,
+W5_K20,3,LLB,6,reactor trip,,52.0,
+W5_K20,3,LLB,6,HPI start,,12.0,
+W5_K20,3,LLB,11,reactor trip,,,
+W5_K20,3,LLB,11,HPI start,,13.0,
+W5_K20,3,LLB,16,reactor trip,,,
+W5_K20,3,LLB,16,HPI start,,16.0,
+W5_K20,3,LLB,21,reactor trip,,,
+W5_K20,3,LLB,21,HPI start,,,
+W5_K20,3,LLB,26,reactor trip,,,
+W5_K20,3,LLB,26,HPI start,,,
+W5_K20,3,LLB,31,reactor trip,,,
+W5_K20,3,LLB,31,HPI start,,,
+W5_K20,3,LLB,36,reactor trip,,,
+W5_K20,3,LLB,36,HPI start,,,
+W5_K20,3,LLB,41,reactor trip,,,
+W5_K20,3,LLB,41,HPI start,,,
+W5_K20,3,LLB,46,reactor trip,,,
+W5_K20,3,LLB,46,HPI start,,,
+W5_K20,3,LLB,51,reactor trip,,,
+W5_K20,3,LLB,51,HPI start,,,
+W5_K20,3,LLB,56,reactor trip,,,
+W5_K20,3,LLB,56,HPI start,,,
+W5_K20,3,LLB,61,reactor trip,,,
+W5_K20,3,LLB,61,HPI start,,,
+W5_K20,3,LLB,66,reactor trip,,,
+W5_K20,3,LLB,66,HPI start,,,
+W5_K20,3,LLB,71,reactor trip,,,
+W5_K20,3,LLB,71,HPI start,,,
+W5_K20,3,LLB,76,reactor trip,,,
+W5_K20,3,LLB,76,HPI start,,,
+W5_K20,3,LLB,81,reactor trip,,,
+W5_K20,3,LLB,81,HPI start,,,
+W5_K20,3,LLB,86,reactor trip,,,
+W5_K20,3,LLB,86,HPI start,,,
+W5_K20,3,LLB,91,reactor trip,,,
+W5_K20,3,LLB,91,HPI start,,,
+W5_K20,3,LLB,96,reactor trip,,,
+W5_K20,3,LLB,96,HPI start,,,
+W5_K20,3,LLB,101,reactor trip,,,
+W5_K20,3,LLB,101,HPI start,,,
+W5_K20,3,LOCA,1,reactor trip,,11.0,
+W5_K20,3,LOCA,1,HPI start,,4.0,
+W5_K20,3,LOCA,6,reactor trip,24.0,25.0,1.0
+W5_K20,3,LOCA,6,HPI start,25.0,5.0,-20.0
+W5_K20,3,LOCA,11,reactor trip,11.0,11.0,0.0
+W5_K20,3,LOCA,11,HPI start,12.0,8.0,-4.0
+W5_K20,3,LOCA,16,reactor trip,7.0,7.0,0.0
+W5_K20,3,LOCA,16,HPI start,8.0,6.0,-2.0
+W5_K20,3,LOCA,21,reactor trip,6.0,6.0,0.0
+W5_K20,3,LOCA,21,HPI start,6.0,5.0,-1.0
+W5_K20,3,LOCA,26,reactor trip,5.0,5.0,0.0
+W5_K20,3,LOCA,26,HPI start,5.0,4.0,-1.0
+W5_K20,3,LOCA,31,reactor trip,4.0,5.0,1.0
+W5_K20,3,LOCA,31,HPI start,4.0,4.0,0.0
+W5_K20,3,LOCA,36,reactor trip,4.0,4.0,0.0
+W5_K20,3,LOCA,36,HPI start,4.0,3.0,-1.0
+W5_K20,3,LOCA,41,reactor trip,3.0,4.0,1.0
+W5_K20,3,LOCA,41,HPI start,3.0,3.0,0.0
+W5_K20,3,LOCA,46,reactor trip,3.0,4.0,1.0
+W5_K20,3,LOCA,46,HPI start,3.0,3.0,0.0
+W5_K20,3,LOCA,51,reactor trip,3.0,3.0,0.0
+W5_K20,3,LOCA,51,HPI start,3.0,2.0,-1.0
+W5_K20,3,LOCA,56,reactor trip,3.0,3.0,0.0
+W5_K20,3,LOCA,56,HPI start,3.0,2.0,-1.0
+W5_K20,3,LOCA,61,reactor trip,2.0,3.0,1.0
+W5_K20,3,LOCA,61,HPI start,2.0,2.0,0.0
+W5_K20,3,LOCA,66,reactor trip,2.0,3.0,1.0
+W5_K20,3,LOCA,66,HPI start,2.0,2.0,0.0
+W5_K20,3,LOCA,71,reactor trip,2.0,3.0,1.0
+W5_K20,3,LOCA,71,HPI start,2.0,2.0,0.0
+W5_K20,3,LOCA,76,reactor trip,2.0,3.0,1.0
+W5_K20,3,LOCA,76,HPI start,2.0,2.0,0.0
+W5_K20,3,LOCA,81,reactor trip,2.0,3.0,1.0
+W5_K20,3,LOCA,81,HPI start,2.0,2.0,0.0
+W5_K20,3,LOCA,86,reactor trip,2.0,3.0,1.0
+W5_K20,3,LOCA,86,HPI start,2.0,2.0,0.0
+W5_K20,3,LOCA,91,reactor trip,2.0,3.0,1.0
+W5_K20,3,LOCA,91,HPI start,2.0,2.0,0.0
+W5_K20,3,LOCA,96,reactor trip,2.0,3.0,1.0
+W5_K20,3,LOCA,96,HPI start,2.0,2.0,0.0
+W5_K20,3,LOCAC,1,reactor trip,,,
+W5_K20,3,LOCAC,1,HPI start,,8.0,
+W5_K20,3,LOCAC,6,reactor trip,24.0,26.0,2.0
+W5_K20,3,LOCAC,6,HPI start,25.0,22.0,-3.0
+W5_K20,3,LOCAC,11,reactor trip,11.0,12.0,1.0
+W5_K20,3,LOCAC,11,HPI start,12.0,10.0,-2.0
+W5_K20,3,LOCAC,16,reactor trip,8.0,8.0,0.0
+W5_K20,3,LOCAC,16,HPI start,8.0,7.0,-1.0
+W5_K20,3,LOCAC,21,reactor trip,6.0,7.0,1.0
+W5_K20,3,LOCAC,21,HPI start,6.0,5.0,-1.0
+W5_K20,3,LOCAC,27,reactor trip,5.0,5.0,0.0
+W5_K20,3,LOCAC,27,HPI start,5.0,4.0,-1.0
+W5_K20,3,LOCAC,33,reactor trip,4.0,4.0,0.0
+W5_K20,3,LOCAC,33,HPI start,4.0,3.0,-1.0
+W5_K20,3,LOCAC,38,reactor trip,3.0,4.0,1.0
+W5_K20,3,LOCAC,38,HPI start,4.0,3.0,-1.0
+W5_K20,3,LOCAC,43,reactor trip,3.0,4.0,1.0
+W5_K20,3,LOCAC,43,HPI start,3.0,3.0,0.0
+W5_K20,3,LOCAC,48,reactor trip,3.0,3.0,0.0
+W5_K20,3,LOCAC,48,HPI start,3.0,2.0,-1.0
+W5_K20,3,LOCAC,53,reactor trip,3.0,3.0,0.0
+W5_K20,3,LOCAC,53,HPI start,3.0,2.0,-1.0
+W5_K20,3,LOCAC,58,reactor trip,3.0,3.0,0.0
+W5_K20,3,LOCAC,58,HPI start,3.0,2.0,-1.0
+W5_K20,3,LOCAC,63,reactor trip,2.0,3.0,1.0
+W5_K20,3,LOCAC,63,HPI start,2.0,2.0,0.0
+W5_K20,3,LOCAC,68,reactor trip,2.0,3.0,1.0
+W5_K20,3,LOCAC,68,HPI start,2.0,2.0,0.0
+W5_K20,3,LOCAC,73,reactor trip,2.0,3.0,1.0
+W5_K20,3,LOCAC,73,HPI start,2.0,1.0,-1.0
+W5_K20,3,LOCAC,78,reactor trip,2.0,3.0,1.0
+W5_K20,3,LOCAC,78,HPI start,2.0,1.0,-1.0
+W5_K20,3,LOCAC,83,reactor trip,2.0,2.0,0.0
+W5_K20,3,LOCAC,83,HPI start,2.0,1.0,-1.0
+W5_K20,3,LOCAC,88,reactor trip,2.0,2.0,0.0
+W5_K20,3,LOCAC,88,HPI start,2.0,1.0,-1.0
+W5_K20,3,LOCAC,93,reactor trip,2.0,2.0,0.0
+W5_K20,3,LOCAC,93,HPI start,2.0,1.0,-1.0
+W5_K20,3,LOCAC,98,reactor trip,2.0,2.0,0.0
+W5_K20,3,LOCAC,98,HPI start,2.0,1.0,-1.0
+W5_K20,3,LR,1,reactor trip,,,
+W5_K20,3,LR,1,HPI start,,,
+W5_K20,3,LR,6,reactor trip,,,
+W5_K20,3,LR,6,HPI start,,,
+W5_K20,3,LR,11,reactor trip,,,
+W5_K20,3,LR,11,HPI start,,,
+W5_K20,3,LR,16,reactor trip,,,
+W5_K20,3,LR,16,HPI start,,,
+W5_K20,3,LR,21,reactor trip,,,
+W5_K20,3,LR,21,HPI start,,41.0,
+W5_K20,3,LR,26,reactor trip,,,
+W5_K20,3,LR,26,HPI start,,39.0,
+W5_K20,3,LR,31,reactor trip,,,
+W5_K20,3,LR,31,HPI start,,40.0,
+W5_K20,3,LR,36,reactor trip,,,
+W5_K20,3,LR,36,HPI start,,34.0,
+W5_K20,3,LR,41,reactor trip,,,
+W5_K20,3,LR,41,HPI start,,33.0,
+W5_K20,3,LR,46,reactor trip,,,
+W5_K20,3,LR,46,HPI start,,31.0,
+W5_K20,3,LR,51,reactor trip,,,
+W5_K20,3,LR,51,HPI start,,30.0,
+W5_K20,3,LR,56,reactor trip,,,
+W5_K20,3,LR,56,HPI start,,30.0,
+W5_K20,3,LR,61,reactor trip,,,
+W5_K20,3,LR,61,HPI start,,29.0,
+W5_K20,3,LR,66,reactor trip,,,
+W5_K20,3,LR,66,HPI start,,25.0,
+W5_K20,3,LR,71,reactor trip,,,
+W5_K20,3,LR,71,HPI start,,29.0,
+W5_K20,3,LR,76,reactor trip,,,
+W5_K20,3,LR,76,HPI start,,11.0,
+W5_K20,3,LR,81,reactor trip,,,
+W5_K20,3,LR,81,HPI start,,4.0,
+W5_K20,3,LR,86,reactor trip,,,
+W5_K20,3,LR,86,HPI start,,4.0,
+W5_K20,3,LR,91,reactor trip,,,
+W5_K20,3,LR,91,HPI start,,4.0,
+W5_K20,3,LR,96,reactor trip,,,
+W5_K20,3,LR,96,HPI start,,29.0,
+W5_K20,3,RI,-82,reactor trip,1.0,1.0,0.0
+W5_K20,3,RI,-82,HPI start,2.0,2.0,0.0
+W5_K20,3,RI,-77,reactor trip,1.0,1.0,0.0
+W5_K20,3,RI,-77,HPI start,3.0,2.0,-1.0
+W5_K20,3,RI,-72,reactor trip,1.0,1.0,0.0
+W5_K20,3,RI,-72,HPI start,3.0,2.0,-1.0
+W5_K20,3,RI,-67,reactor trip,1.0,1.0,0.0
+W5_K20,3,RI,-67,HPI start,3.0,2.0,-1.0
+W5_K20,3,RI,-62,reactor trip,1.0,1.0,0.0
+W5_K20,3,RI,-62,HPI start,3.0,2.0,-1.0
+W5_K20,3,RI,-57,reactor trip,1.0,1.0,0.0
+W5_K20,3,RI,-57,HPI start,3.0,2.0,-1.0
+W5_K20,3,RI,-52,reactor trip,1.0,2.0,1.0
+W5_K20,3,RI,-52,HPI start,3.0,2.0,-1.0
+W5_K20,3,RI,-47,reactor trip,1.0,3.0,2.0
+W5_K20,3,RI,-47,HPI start,4.0,2.0,-2.0
+W5_K20,3,RI,-42,reactor trip,1.0,3.0,2.0
+W5_K20,3,RI,-42,HPI start,,2.0,
+W5_K20,3,RI,-37,reactor trip,1.0,4.0,3.0
+W5_K20,3,RI,-37,HPI start,,3.0,
+W5_K20,3,RI,-32,reactor trip,1.0,9.0,8.0
+W5_K20,3,RI,-32,HPI start,,3.0,
+W5_K20,3,RI,-27,reactor trip,,,
+W5_K20,3,RI,-27,HPI start,,4.0,
+W5_K20,3,RI,-22,reactor trip,,,
+W5_K20,3,RI,-22,HPI start,,5.0,
+W5_K20,3,RI,-17,reactor trip,,,
+W5_K20,3,RI,-17,HPI start,,,
+W5_K20,3,RI,-12,reactor trip,59.0,,
+W5_K20,3,RI,-12,HPI start,,,
+W5_K20,3,RI,-7,reactor trip,,49.0,
+W5_K20,3,RI,-7,HPI start,,,
+W5_K20,3,RI,-2,reactor trip,49.0,51.0,2.0
+W5_K20,3,RI,-2,HPI start,,,
+W5_K20,3,RW,1,reactor trip,30.0,47.0,17.0
+W5_K20,3,RW,1,HPI start,,11.0,
+W5_K20,3,RW,6,reactor trip,1.0,1.0,0.0
+W5_K20,3,RW,6,HPI start,7.0,5.0,-2.0
+W5_K20,3,RW,11,reactor trip,1.0,1.0,0.0
+W5_K20,3,RW,11,HPI start,7.0,5.0,-2.0
+W5_K20,3,RW,16,reactor trip,1.0,1.0,0.0
+W5_K20,3,RW,16,HPI start,7.0,5.0,-2.0
+W5_K20,3,RW,21,reactor trip,1.0,1.0,0.0
+W5_K20,3,RW,21,HPI start,6.0,5.0,-1.0
+W5_K20,3,RW,26,reactor trip,1.0,1.0,0.0
+W5_K20,3,RW,26,HPI start,6.0,5.0,-1.0
+W5_K20,3,RW,31,reactor trip,1.0,1.0,0.0
+W5_K20,3,RW,31,HPI start,6.0,5.0,-1.0
+W5_K20,3,RW,36,reactor trip,1.0,1.0,0.0
+W5_K20,3,RW,36,HPI start,7.0,5.0,-2.0
+W5_K20,3,RW,41,reactor trip,1.0,1.0,0.0
+W5_K20,3,RW,41,HPI start,7.0,5.0,-2.0
+W5_K20,3,RW,46,reactor trip,1.0,1.0,0.0
+W5_K20,3,RW,46,HPI start,7.0,5.0,-2.0
+W5_K20,3,RW,51,reactor trip,1.0,1.0,0.0
+W5_K20,3,RW,51,HPI start,7.0,5.0,-2.0
+W5_K20,3,RW,56,reactor trip,1.0,1.0,0.0
+W5_K20,3,RW,56,HPI start,6.0,5.0,-1.0
+W5_K20,3,RW,61,reactor trip,1.0,1.0,0.0
+W5_K20,3,RW,61,HPI start,6.0,5.0,-1.0
+W5_K20,3,RW,66,reactor trip,1.0,1.0,0.0
+W5_K20,3,RW,66,HPI start,6.0,5.0,-1.0
+W5_K20,3,RW,71,reactor trip,1.0,1.0,0.0
+W5_K20,3,RW,71,HPI start,6.0,5.0,-1.0
+W5_K20,3,RW,76,reactor trip,1.0,1.0,0.0
+W5_K20,3,RW,76,HPI start,6.0,5.0,-1.0
+W5_K20,3,RW,81,reactor trip,1.0,1.0,0.0
+W5_K20,3,RW,81,HPI start,6.0,5.0,-1.0
+W5_K20,3,RW,86,reactor trip,1.0,1.0,0.0
+W5_K20,3,RW,86,HPI start,6.0,5.0,-1.0
+W5_K20,3,RW,91,reactor trip,1.0,1.0,0.0
+W5_K20,3,RW,91,HPI start,6.0,5.0,-1.0
+W5_K20,3,RW,96,reactor trip,1.0,1.0,0.0
+W5_K20,3,RW,96,HPI start,6.0,5.0,-1.0
+W5_K20,3,SGATR,1,reactor trip,,49.0,
+W5_K20,3,SGATR,1,HPI start,,12.0,
+W5_K20,3,SGATR,6,reactor trip,,,
+W5_K20,3,SGATR,6,HPI start,,,
+W5_K20,3,SGATR,11,reactor trip,,,
+W5_K20,3,SGATR,11,HPI start,,,
+W5_K20,3,SGATR,16,reactor trip,,,
+W5_K20,3,SGATR,16,HPI start,,,
+W5_K20,3,SGATR,21,reactor trip,,,
+W5_K20,3,SGATR,21,HPI start,,,
+W5_K20,3,SGATR,26,reactor trip,,,
+W5_K20,3,SGATR,26,HPI start,,,
+W5_K20,3,SGATR,31,reactor trip,,,
+W5_K20,3,SGATR,31,HPI start,,,
+W5_K20,3,SGATR,36,reactor trip,,,
+W5_K20,3,SGATR,36,HPI start,,,
+W5_K20,3,SGATR,41,reactor trip,,,
+W5_K20,3,SGATR,41,HPI start,,,
+W5_K20,3,SGATR,46,reactor trip,,,
+W5_K20,3,SGATR,46,HPI start,,,
+W5_K20,3,SGATR,51,reactor trip,,,
+W5_K20,3,SGATR,51,HPI start,,,
+W5_K20,3,SGATR,56,reactor trip,,,
+W5_K20,3,SGATR,56,HPI start,,,
+W5_K20,3,SGATR,61,reactor trip,,,
+W5_K20,3,SGATR,61,HPI start,,,
+W5_K20,3,SGATR,66,reactor trip,,,
+W5_K20,3,SGATR,66,HPI start,,,
+W5_K20,3,SGATR,71,reactor trip,,,
+W5_K20,3,SGATR,71,HPI start,,,
+W5_K20,3,SGATR,76,reactor trip,,,
+W5_K20,3,SGATR,76,HPI start,,,
+W5_K20,3,SGATR,81,reactor trip,,,
+W5_K20,3,SGATR,81,HPI start,,,
+W5_K20,3,SGATR,86,reactor trip,,,
+W5_K20,3,SGATR,86,HPI start,,,
+W5_K20,3,SGATR,91,reactor trip,,,
+W5_K20,3,SGATR,91,HPI start,,,
+W5_K20,3,SGATR,96,reactor trip,,,
+W5_K20,3,SGATR,96,HPI start,,,
+W5_K20,3,SGBTR,1,reactor trip,,48.0,
+W5_K20,3,SGBTR,1,HPI start,,11.0,
+W5_K20,3,SGBTR,6,reactor trip,,,
+W5_K20,3,SGBTR,6,HPI start,,,
+W5_K20,3,SGBTR,11,reactor trip,,,
+W5_K20,3,SGBTR,11,HPI start,,,
+W5_K20,3,SGBTR,16,reactor trip,,,
+W5_K20,3,SGBTR,16,HPI start,,,
+W5_K20,3,SGBTR,21,reactor trip,,,
+W5_K20,3,SGBTR,21,HPI start,,,
+W5_K20,3,SGBTR,26,reactor trip,,,
+W5_K20,3,SGBTR,26,HPI start,,,
+W5_K20,3,SGBTR,31,reactor trip,,,
+W5_K20,3,SGBTR,31,HPI start,,,
+W5_K20,3,SGBTR,36,reactor trip,,,
+W5_K20,3,SGBTR,36,HPI start,,,
+W5_K20,3,SGBTR,41,reactor trip,,,
+W5_K20,3,SGBTR,41,HPI start,,,
+W5_K20,3,SGBTR,46,reactor trip,,,
+W5_K20,3,SGBTR,46,HPI start,,,
+W5_K20,3,SGBTR,51,reactor trip,,,
+W5_K20,3,SGBTR,51,HPI start,,,
+W5_K20,3,SGBTR,56,reactor trip,,,
+W5_K20,3,SGBTR,56,HPI start,,,
+W5_K20,3,SGBTR,61,reactor trip,,,
+W5_K20,3,SGBTR,61,HPI start,,,
+W5_K20,3,SGBTR,66,reactor trip,,,
+W5_K20,3,SGBTR,66,HPI start,,,
+W5_K20,3,SGBTR,71,reactor trip,,,
+W5_K20,3,SGBTR,71,HPI start,,,
+W5_K20,3,SGBTR,76,reactor trip,,,
+W5_K20,3,SGBTR,76,HPI start,,,
+W5_K20,3,SGBTR,81,reactor trip,,,
+W5_K20,3,SGBTR,81,HPI start,,,
+W5_K20,3,SGBTR,86,reactor trip,,,
+W5_K20,3,SGBTR,86,HPI start,,,
+W5_K20,3,SGBTR,91,reactor trip,,,
+W5_K20,3,SGBTR,91,HPI start,,,
+W5_K20,3,SGBTR,96,reactor trip,,,
+W5_K20,3,SGBTR,96,HPI start,,,
+W5_K20,3,SGBTR,101,reactor trip,58.0,,
+W5_K20,3,SGBTR,101,HPI start,59.0,,
+W5_K20,3,SGBTR,106,reactor trip,53.0,,
+W5_K20,3,SGBTR,106,HPI start,54.0,,
+W5_K20,3,SLBIC,1,reactor trip,,,
+W5_K20,3,SLBIC,1,HPI start,,,
+W5_K20,3,SLBIC,6,reactor trip,,,
+W5_K20,3,SLBIC,6,HPI start,,,
+W5_K20,3,SLBIC,11,reactor trip,,,
+W5_K20,3,SLBIC,11,HPI start,,,
+W5_K20,3,SLBIC,16,reactor trip,,,
+W5_K20,3,SLBIC,16,HPI start,,,
+W5_K20,3,SLBIC,21,reactor trip,,,
+W5_K20,3,SLBIC,21,HPI start,,,
+W5_K20,3,SLBIC,26,reactor trip,37.0,35.0,-2.0
+W5_K20,3,SLBIC,26,HPI start,36.0,24.0,-12.0
+W5_K20,3,SLBIC,31,reactor trip,31.0,32.0,1.0
+W5_K20,3,SLBIC,31,HPI start,30.0,26.0,-4.0
+W5_K20,3,SLBIC,36,reactor trip,27.0,29.0,2.0
+W5_K20,3,SLBIC,36,HPI start,26.0,25.0,-1.0
+W5_K20,3,SLBIC,41,reactor trip,24.0,26.0,2.0
+W5_K20,3,SLBIC,41,HPI start,23.0,23.0,0.0
+W5_K20,3,SLBIC,46,reactor trip,21.0,24.0,3.0
+W5_K20,3,SLBIC,46,HPI start,21.0,21.0,0.0
+W5_K20,3,SLBIC,51,reactor trip,19.0,22.0,3.0
+W5_K20,3,SLBIC,51,HPI start,19.0,19.0,0.0
+W5_K20,3,SLBIC,56,reactor trip,18.0,20.0,2.0
+W5_K20,3,SLBIC,56,HPI start,17.0,17.0,0.0
+W5_K20,3,SLBIC,61,reactor trip,16.0,18.0,2.0
+W5_K20,3,SLBIC,61,HPI start,16.0,16.0,0.0
+W5_K20,3,SLBIC,66,reactor trip,15.0,17.0,2.0
+W5_K20,3,SLBIC,66,HPI start,15.0,15.0,0.0
+W5_K20,3,SLBIC,71,reactor trip,14.0,16.0,2.0
+W5_K20,3,SLBIC,71,HPI start,14.0,14.0,0.0
+W5_K20,3,SLBIC,76,reactor trip,14.0,15.0,1.0
+W5_K20,3,SLBIC,76,HPI start,13.0,13.0,0.0
+W5_K20,3,SLBIC,81,reactor trip,13.0,14.0,1.0
+W5_K20,3,SLBIC,81,HPI start,12.0,12.0,0.0
+W5_K20,3,SLBIC,86,reactor trip,12.0,13.0,1.0
+W5_K20,3,SLBIC,86,HPI start,11.0,11.0,0.0
+W5_K20,3,SLBIC,91,reactor trip,12.0,13.0,1.0
+W5_K20,3,SLBIC,91,HPI start,11.0,11.0,0.0
+W5_K20,3,SLBIC,96,reactor trip,11.0,12.0,1.0
+W5_K20,3,SLBIC,96,HPI start,10.0,10.0,0.0
+W5_K20,3,SLBIC,101,reactor trip,11.0,12.0,1.0
+W5_K20,3,SLBIC,101,HPI start,10.0,10.0,0.0
+W5_K20,4,FLB,1,reactor trip,,36.0,
+W5_K20,4,FLB,1,HPI start,,11.0,
+W5_K20,4,FLB,6,reactor trip,,51.0,
+W5_K20,4,FLB,6,HPI start,,48.0,
+W5_K20,4,FLB,11,reactor trip,54.0,45.0,-9.0
+W5_K20,4,FLB,11,HPI start,53.0,43.0,-10.0
+W5_K20,4,FLB,16,reactor trip,37.0,36.0,-1.0
+W5_K20,4,FLB,16,HPI start,36.0,34.0,-2.0
+W5_K20,4,FLB,21,reactor trip,28.0,29.0,1.0
+W5_K20,4,FLB,21,HPI start,28.0,27.0,-1.0
+W5_K20,4,FLB,26,reactor trip,23.0,24.0,1.0
+W5_K20,4,FLB,26,HPI start,22.0,22.0,0.0
+W5_K20,4,FLB,31,reactor trip,19.0,20.0,1.0
+W5_K20,4,FLB,31,HPI start,19.0,19.0,0.0
+W5_K20,4,FLB,36,reactor trip,17.0,18.0,1.0
+W5_K20,4,FLB,36,HPI start,16.0,16.0,0.0
+W5_K20,4,FLB,41,reactor trip,15.0,16.0,1.0
+W5_K20,4,FLB,41,HPI start,14.0,14.0,0.0
+W5_K20,4,FLB,46,reactor trip,13.0,14.0,1.0
+W5_K20,4,FLB,46,HPI start,13.0,13.0,0.0
+W5_K20,4,FLB,51,reactor trip,12.0,13.0,1.0
+W5_K20,4,FLB,51,HPI start,11.0,11.0,0.0
+W5_K20,4,FLB,56,reactor trip,11.0,12.0,1.0
+W5_K20,4,FLB,56,HPI start,10.0,11.0,1.0
+W5_K20,4,FLB,61,reactor trip,10.0,11.0,1.0
+W5_K20,4,FLB,61,HPI start,10.0,10.0,0.0
+W5_K20,4,FLB,66,reactor trip,10.0,10.0,0.0
+W5_K20,4,FLB,66,HPI start,9.0,9.0,0.0
+W5_K20,4,FLB,71,reactor trip,9.0,9.0,0.0
+W5_K20,4,FLB,71,HPI start,8.0,8.0,0.0
+W5_K20,4,FLB,76,reactor trip,8.0,9.0,1.0
+W5_K20,4,FLB,76,HPI start,8.0,8.0,0.0
+W5_K20,4,FLB,81,reactor trip,8.0,8.0,0.0
+W5_K20,4,FLB,81,HPI start,7.0,7.0,0.0
+W5_K20,4,FLB,86,reactor trip,8.0,8.0,0.0
+W5_K20,4,FLB,86,HPI start,7.0,6.0,-1.0
+W5_K20,4,FLB,91,reactor trip,7.0,8.0,1.0
+W5_K20,4,FLB,91,HPI start,6.0,6.0,0.0
+W5_K20,4,FLB,96,reactor trip,7.0,7.0,0.0
+W5_K20,4,FLB,96,HPI start,6.0,6.0,0.0
+W5_K20,4,LLB,1,reactor trip,,37.0,
+W5_K20,4,LLB,1,HPI start,,11.0,
+W5_K20,4,LLB,6,reactor trip,,37.0,
+W5_K20,4,LLB,6,HPI start,,11.0,
+W5_K20,4,LLB,11,reactor trip,,38.0,
+W5_K20,4,LLB,11,HPI start,,11.0,
+W5_K20,4,LLB,16,reactor trip,,54.0,
+W5_K20,4,LLB,16,HPI start,,12.0,
+W5_K20,4,LLB,21,reactor trip,,,
+W5_K20,4,LLB,21,HPI start,,,
+W5_K20,4,LLB,26,reactor trip,,,
+W5_K20,4,LLB,26,HPI start,,,
+W5_K20,4,LLB,31,reactor trip,,,
+W5_K20,4,LLB,31,HPI start,,,
+W5_K20,4,LLB,36,reactor trip,,,
+W5_K20,4,LLB,36,HPI start,,,
+W5_K20,4,LLB,41,reactor trip,,,
+W5_K20,4,LLB,41,HPI start,,,
+W5_K20,4,LLB,46,reactor trip,,,
+W5_K20,4,LLB,46,HPI start,,,
+W5_K20,4,LLB,51,reactor trip,,,
+W5_K20,4,LLB,51,HPI start,,,
+W5_K20,4,LLB,56,reactor trip,,,
+W5_K20,4,LLB,56,HPI start,,,
+W5_K20,4,LLB,61,reactor trip,,,
+W5_K20,4,LLB,61,HPI start,,,
+W5_K20,4,LLB,66,reactor trip,,,
+W5_K20,4,LLB,66,HPI start,,,
+W5_K20,4,LLB,71,reactor trip,,,
+W5_K20,4,LLB,71,HPI start,,,
+W5_K20,4,LLB,76,reactor trip,,,
+W5_K20,4,LLB,76,HPI start,,,
+W5_K20,4,LLB,81,reactor trip,,,
+W5_K20,4,LLB,81,HPI start,,,
+W5_K20,4,LLB,86,reactor trip,,,
+W5_K20,4,LLB,86,HPI start,,,
+W5_K20,4,LLB,91,reactor trip,,,
+W5_K20,4,LLB,91,HPI start,,,
+W5_K20,4,LLB,96,reactor trip,,,
+W5_K20,4,LLB,96,HPI start,,,
+W5_K20,4,LLB,101,reactor trip,,,
+W5_K20,4,LLB,101,HPI start,,,
+W5_K20,4,LOCA,1,reactor trip,,13.0,
+W5_K20,4,LOCA,1,HPI start,,3.0,
+W5_K20,4,LOCA,6,reactor trip,24.0,32.0,8.0
+W5_K20,4,LOCA,6,HPI start,25.0,3.0,-22.0
+W5_K20,4,LOCA,11,reactor trip,11.0,14.0,3.0
+W5_K20,4,LOCA,11,HPI start,12.0,11.0,-1.0
+W5_K20,4,LOCA,16,reactor trip,7.0,8.0,1.0
+W5_K20,4,LOCA,16,HPI start,8.0,6.0,-2.0
+W5_K20,4,LOCA,21,reactor trip,6.0,7.0,1.0
+W5_K20,4,LOCA,21,HPI start,6.0,5.0,-1.0
+W5_K20,4,LOCA,26,reactor trip,5.0,6.0,1.0
+W5_K20,4,LOCA,26,HPI start,5.0,4.0,-1.0
+W5_K20,4,LOCA,31,reactor trip,4.0,5.0,1.0
+W5_K20,4,LOCA,31,HPI start,4.0,3.0,-1.0
+W5_K20,4,LOCA,36,reactor trip,4.0,5.0,1.0
+W5_K20,4,LOCA,36,HPI start,4.0,3.0,-1.0
+W5_K20,4,LOCA,41,reactor trip,3.0,4.0,1.0
+W5_K20,4,LOCA,41,HPI start,3.0,2.0,-1.0
+W5_K20,4,LOCA,46,reactor trip,3.0,4.0,1.0
+W5_K20,4,LOCA,46,HPI start,3.0,2.0,-1.0
+W5_K20,4,LOCA,51,reactor trip,3.0,3.0,0.0
+W5_K20,4,LOCA,51,HPI start,3.0,2.0,-1.0
+W5_K20,4,LOCA,56,reactor trip,3.0,3.0,0.0
+W5_K20,4,LOCA,56,HPI start,3.0,2.0,-1.0
+W5_K20,4,LOCA,61,reactor trip,2.0,3.0,1.0
+W5_K20,4,LOCA,61,HPI start,2.0,2.0,0.0
+W5_K20,4,LOCA,66,reactor trip,2.0,3.0,1.0
+W5_K20,4,LOCA,66,HPI start,2.0,2.0,0.0
+W5_K20,4,LOCA,71,reactor trip,2.0,3.0,1.0
+W5_K20,4,LOCA,71,HPI start,2.0,2.0,0.0
+W5_K20,4,LOCA,76,reactor trip,2.0,3.0,1.0
+W5_K20,4,LOCA,76,HPI start,2.0,2.0,0.0
+W5_K20,4,LOCA,81,reactor trip,2.0,2.0,0.0
+W5_K20,4,LOCA,81,HPI start,2.0,2.0,0.0
+W5_K20,4,LOCA,86,reactor trip,2.0,2.0,0.0
+W5_K20,4,LOCA,86,HPI start,2.0,2.0,0.0
+W5_K20,4,LOCA,91,reactor trip,2.0,2.0,0.0
+W5_K20,4,LOCA,91,HPI start,2.0,2.0,0.0
+W5_K20,4,LOCA,96,reactor trip,2.0,3.0,1.0
+W5_K20,4,LOCA,96,HPI start,2.0,1.0,-1.0
+W5_K20,4,LOCAC,1,reactor trip,,55.0,
+W5_K20,4,LOCAC,1,HPI start,,9.0,
+W5_K20,4,LOCAC,6,reactor trip,24.0,38.0,14.0
+W5_K20,4,LOCAC,6,HPI start,25.0,31.0,6.0
+W5_K20,4,LOCAC,11,reactor trip,11.0,14.0,3.0
+W5_K20,4,LOCAC,11,HPI start,12.0,12.0,0.0
+W5_K20,4,LOCAC,16,reactor trip,8.0,9.0,1.0
+W5_K20,4,LOCAC,16,HPI start,8.0,7.0,-1.0
+W5_K20,4,LOCAC,21,reactor trip,6.0,7.0,1.0
+W5_K20,4,LOCAC,21,HPI start,6.0,5.0,-1.0
+W5_K20,4,LOCAC,27,reactor trip,5.0,6.0,1.0
+W5_K20,4,LOCAC,27,HPI start,5.0,4.0,-1.0
+W5_K20,4,LOCAC,33,reactor trip,4.0,5.0,1.0
+W5_K20,4,LOCAC,33,HPI start,4.0,3.0,-1.0
+W5_K20,4,LOCAC,38,reactor trip,3.0,4.0,1.0
+W5_K20,4,LOCAC,38,HPI start,4.0,3.0,-1.0
+W5_K20,4,LOCAC,43,reactor trip,3.0,4.0,1.0
+W5_K20,4,LOCAC,43,HPI start,3.0,2.0,-1.0
+W5_K20,4,LOCAC,48,reactor trip,3.0,3.0,0.0
+W5_K20,4,LOCAC,48,HPI start,3.0,2.0,-1.0
+W5_K20,4,LOCAC,53,reactor trip,3.0,3.0,0.0
+W5_K20,4,LOCAC,53,HPI start,3.0,2.0,-1.0
+W5_K20,4,LOCAC,58,reactor trip,3.0,3.0,0.0
+W5_K20,4,LOCAC,58,HPI start,3.0,2.0,-1.0
+W5_K20,4,LOCAC,63,reactor trip,2.0,3.0,1.0
+W5_K20,4,LOCAC,63,HPI start,2.0,2.0,0.0
+W5_K20,4,LOCAC,68,reactor trip,2.0,2.0,0.0
+W5_K20,4,LOCAC,68,HPI start,2.0,2.0,0.0
+W5_K20,4,LOCAC,73,reactor trip,2.0,2.0,0.0
+W5_K20,4,LOCAC,73,HPI start,2.0,1.0,-1.0
+W5_K20,4,LOCAC,78,reactor trip,2.0,2.0,0.0
+W5_K20,4,LOCAC,78,HPI start,2.0,1.0,-1.0
+W5_K20,4,LOCAC,83,reactor trip,2.0,2.0,0.0
+W5_K20,4,LOCAC,83,HPI start,2.0,1.0,-1.0
+W5_K20,4,LOCAC,88,reactor trip,2.0,2.0,0.0
+W5_K20,4,LOCAC,88,HPI start,2.0,1.0,-1.0
+W5_K20,4,LOCAC,93,reactor trip,2.0,2.0,0.0
+W5_K20,4,LOCAC,93,HPI start,2.0,1.0,-1.0
+W5_K20,4,LOCAC,98,reactor trip,2.0,2.0,0.0
+W5_K20,4,LOCAC,98,HPI start,2.0,1.0,-1.0
+W5_K20,4,LR,1,reactor trip,,,
+W5_K20,4,LR,1,HPI start,,,
+W5_K20,4,LR,6,reactor trip,,,
+W5_K20,4,LR,6,HPI start,,,
+W5_K20,4,LR,11,reactor trip,,,
+W5_K20,4,LR,11,HPI start,,,
+W5_K20,4,LR,16,reactor trip,,,
+W5_K20,4,LR,16,HPI start,,,
+W5_K20,4,LR,21,reactor trip,,,
+W5_K20,4,LR,21,HPI start,,,
+W5_K20,4,LR,26,reactor trip,,,
+W5_K20,4,LR,26,HPI start,,,
+W5_K20,4,LR,31,reactor trip,,,
+W5_K20,4,LR,31,HPI start,,,
+W5_K20,4,LR,36,reactor trip,,,
+W5_K20,4,LR,36,HPI start,,,
+W5_K20,4,LR,41,reactor trip,,,
+W5_K20,4,LR,41,HPI start,,,
+W5_K20,4,LR,46,reactor trip,,,
+W5_K20,4,LR,46,HPI start,,,
+W5_K20,4,LR,51,reactor trip,,,
+W5_K20,4,LR,51,HPI start,,,
+W5_K20,4,LR,56,reactor trip,,,
+W5_K20,4,LR,56,HPI start,,,
+W5_K20,4,LR,61,reactor trip,,,
+W5_K20,4,LR,61,HPI start,,,
+W5_K20,4,LR,66,reactor trip,,,
+W5_K20,4,LR,66,HPI start,,,
+W5_K20,4,LR,71,reactor trip,,,
+W5_K20,4,LR,71,HPI start,,,
+W5_K20,4,LR,76,reactor trip,,,
+W5_K20,4,LR,76,HPI start,,9.0,
+W5_K20,4,LR,81,reactor trip,,,
+W5_K20,4,LR,81,HPI start,,17.0,
+W5_K20,4,LR,86,reactor trip,,,
+W5_K20,4,LR,86,HPI start,,56.0,
+W5_K20,4,LR,91,reactor trip,,,
+W5_K20,4,LR,91,HPI start,,56.0,
+W5_K20,4,LR,96,reactor trip,,,
+W5_K20,4,LR,96,HPI start,,,
+W5_K20,4,RI,-82,reactor trip,1.0,1.0,0.0
+W5_K20,4,RI,-82,HPI start,2.0,2.0,0.0
+W5_K20,4,RI,-77,reactor trip,1.0,1.0,0.0
+W5_K20,4,RI,-77,HPI start,3.0,2.0,-1.0
+W5_K20,4,RI,-72,reactor trip,1.0,1.0,0.0
+W5_K20,4,RI,-72,HPI start,3.0,2.0,-1.0
+W5_K20,4,RI,-67,reactor trip,1.0,1.0,0.0
+W5_K20,4,RI,-67,HPI start,3.0,2.0,-1.0
+W5_K20,4,RI,-62,reactor trip,1.0,1.0,0.0
+W5_K20,4,RI,-62,HPI start,3.0,2.0,-1.0
+W5_K20,4,RI,-57,reactor trip,1.0,1.0,0.0
+W5_K20,4,RI,-57,HPI start,3.0,3.0,0.0
+W5_K20,4,RI,-52,reactor trip,1.0,1.0,0.0
+W5_K20,4,RI,-52,HPI start,3.0,3.0,0.0
+W5_K20,4,RI,-47,reactor trip,1.0,2.0,1.0
+W5_K20,4,RI,-47,HPI start,4.0,3.0,-1.0
+W5_K20,4,RI,-42,reactor trip,1.0,2.0,1.0
+W5_K20,4,RI,-42,HPI start,,3.0,
+W5_K20,4,RI,-37,reactor trip,1.0,2.0,1.0
+W5_K20,4,RI,-37,HPI start,,3.0,
+W5_K20,4,RI,-32,reactor trip,1.0,3.0,2.0
+W5_K20,4,RI,-32,HPI start,,3.0,
+W5_K20,4,RI,-27,reactor trip,,,
+W5_K20,4,RI,-27,HPI start,,18.0,
+W5_K20,4,RI,-22,reactor trip,,,
+W5_K20,4,RI,-22,HPI start,,56.0,
+W5_K20,4,RI,-17,reactor trip,,,
+W5_K20,4,RI,-17,HPI start,,,
+W5_K20,4,RI,-12,reactor trip,59.0,,
+W5_K20,4,RI,-12,HPI start,,,
+W5_K20,4,RI,-7,reactor trip,,,
+W5_K20,4,RI,-7,HPI start,,,
+W5_K20,4,RI,-2,reactor trip,49.0,,
+W5_K20,4,RI,-2,HPI start,,,
+W5_K20,4,RW,1,reactor trip,30.0,7.0,-23.0
+W5_K20,4,RW,1,HPI start,,6.0,
+W5_K20,4,RW,6,reactor trip,1.0,1.0,0.0
+W5_K20,4,RW,6,HPI start,7.0,4.0,-3.0
+W5_K20,4,RW,11,reactor trip,1.0,1.0,0.0
+W5_K20,4,RW,11,HPI start,7.0,4.0,-3.0
+W5_K20,4,RW,16,reactor trip,1.0,1.0,0.0
+W5_K20,4,RW,16,HPI start,7.0,4.0,-3.0
+W5_K20,4,RW,21,reactor trip,1.0,1.0,0.0
+W5_K20,4,RW,21,HPI start,6.0,4.0,-2.0
+W5_K20,4,RW,26,reactor trip,1.0,1.0,0.0
+W5_K20,4,RW,26,HPI start,6.0,4.0,-2.0
+W5_K20,4,RW,31,reactor trip,1.0,1.0,0.0
+W5_K20,4,RW,31,HPI start,6.0,4.0,-2.0
+W5_K20,4,RW,36,reactor trip,1.0,1.0,0.0
+W5_K20,4,RW,36,HPI start,7.0,4.0,-3.0
+W5_K20,4,RW,41,reactor trip,1.0,1.0,0.0
+W5_K20,4,RW,41,HPI start,7.0,4.0,-3.0
+W5_K20,4,RW,46,reactor trip,1.0,1.0,0.0
+W5_K20,4,RW,46,HPI start,7.0,4.0,-3.0
+W5_K20,4,RW,51,reactor trip,1.0,1.0,0.0
+W5_K20,4,RW,51,HPI start,7.0,4.0,-3.0
+W5_K20,4,RW,56,reactor trip,1.0,1.0,0.0
+W5_K20,4,RW,56,HPI start,6.0,4.0,-2.0
+W5_K20,4,RW,61,reactor trip,1.0,1.0,0.0
+W5_K20,4,RW,61,HPI start,6.0,4.0,-2.0
+W5_K20,4,RW,66,reactor trip,1.0,1.0,0.0
+W5_K20,4,RW,66,HPI start,6.0,4.0,-2.0
+W5_K20,4,RW,71,reactor trip,1.0,1.0,0.0
+W5_K20,4,RW,71,HPI start,6.0,4.0,-2.0
+W5_K20,4,RW,76,reactor trip,1.0,1.0,0.0
+W5_K20,4,RW,76,HPI start,6.0,4.0,-2.0
+W5_K20,4,RW,81,reactor trip,1.0,1.0,0.0
+W5_K20,4,RW,81,HPI start,6.0,4.0,-2.0
+W5_K20,4,RW,86,reactor trip,1.0,1.0,0.0
+W5_K20,4,RW,86,HPI start,6.0,4.0,-2.0
+W5_K20,4,RW,91,reactor trip,1.0,1.0,0.0
+W5_K20,4,RW,91,HPI start,6.0,4.0,-2.0
+W5_K20,4,RW,96,reactor trip,1.0,1.0,0.0
+W5_K20,4,RW,96,HPI start,6.0,4.0,-2.0
+W5_K20,4,SGATR,1,reactor trip,,37.0,
+W5_K20,4,SGATR,1,HPI start,,11.0,
+W5_K20,4,SGATR,6,reactor trip,,,
+W5_K20,4,SGATR,6,HPI start,,,
+W5_K20,4,SGATR,11,reactor trip,,,
+W5_K20,4,SGATR,11,HPI start,,,
+W5_K20,4,SGATR,16,reactor trip,,,
+W5_K20,4,SGATR,16,HPI start,,,
+W5_K20,4,SGATR,21,reactor trip,,,
+W5_K20,4,SGATR,21,HPI start,,,
+W5_K20,4,SGATR,26,reactor trip,,,
+W5_K20,4,SGATR,26,HPI start,,,
+W5_K20,4,SGATR,31,reactor trip,,,
+W5_K20,4,SGATR,31,HPI start,,,
+W5_K20,4,SGATR,36,reactor trip,,,
+W5_K20,4,SGATR,36,HPI start,,,
+W5_K20,4,SGATR,41,reactor trip,,,
+W5_K20,4,SGATR,41,HPI start,,,
+W5_K20,4,SGATR,46,reactor trip,,,
+W5_K20,4,SGATR,46,HPI start,,,
+W5_K20,4,SGATR,51,reactor trip,,,
+W5_K20,4,SGATR,51,HPI start,,,
+W5_K20,4,SGATR,56,reactor trip,,,
+W5_K20,4,SGATR,56,HPI start,,,
+W5_K20,4,SGATR,61,reactor trip,,,
+W5_K20,4,SGATR,61,HPI start,,,
+W5_K20,4,SGATR,66,reactor trip,,,
+W5_K20,4,SGATR,66,HPI start,,,
+W5_K20,4,SGATR,71,reactor trip,,,
+W5_K20,4,SGATR,71,HPI start,,,
+W5_K20,4,SGATR,76,reactor trip,,,
+W5_K20,4,SGATR,76,HPI start,,,
+W5_K20,4,SGATR,81,reactor trip,,,
+W5_K20,4,SGATR,81,HPI start,,,
+W5_K20,4,SGATR,86,reactor trip,,,
+W5_K20,4,SGATR,86,HPI start,,59.0,
+W5_K20,4,SGATR,91,reactor trip,,,
+W5_K20,4,SGATR,91,HPI start,,52.0,
+W5_K20,4,SGATR,96,reactor trip,,57.0,
+W5_K20,4,SGATR,96,HPI start,,47.0,
+W5_K20,4,SGBTR,1,reactor trip,,36.0,
+W5_K20,4,SGBTR,1,HPI start,,11.0,
+W5_K20,4,SGBTR,6,reactor trip,,,
+W5_K20,4,SGBTR,6,HPI start,,,
+W5_K20,4,SGBTR,11,reactor trip,,,
+W5_K20,4,SGBTR,11,HPI start,,,
+W5_K20,4,SGBTR,16,reactor trip,,,
+W5_K20,4,SGBTR,16,HPI start,,,
+W5_K20,4,SGBTR,21,reactor trip,,,
+W5_K20,4,SGBTR,21,HPI start,,,
+W5_K20,4,SGBTR,26,reactor trip,,,
+W5_K20,4,SGBTR,26,HPI start,,,
+W5_K20,4,SGBTR,31,reactor trip,,,
+W5_K20,4,SGBTR,31,HPI start,,,
+W5_K20,4,SGBTR,36,reactor trip,,,
+W5_K20,4,SGBTR,36,HPI start,,,
+W5_K20,4,SGBTR,41,reactor trip,,,
+W5_K20,4,SGBTR,41,HPI start,,,
+W5_K20,4,SGBTR,46,reactor trip,,,
+W5_K20,4,SGBTR,46,HPI start,,,
+W5_K20,4,SGBTR,51,reactor trip,,,
+W5_K20,4,SGBTR,51,HPI start,,,
+W5_K20,4,SGBTR,56,reactor trip,,,
+W5_K20,4,SGBTR,56,HPI start,,,
+W5_K20,4,SGBTR,61,reactor trip,,,
+W5_K20,4,SGBTR,61,HPI start,,,
+W5_K20,4,SGBTR,66,reactor trip,,,
+W5_K20,4,SGBTR,66,HPI start,,,
+W5_K20,4,SGBTR,71,reactor trip,,,
+W5_K20,4,SGBTR,71,HPI start,,,
+W5_K20,4,SGBTR,76,reactor trip,,,
+W5_K20,4,SGBTR,76,HPI start,,,
+W5_K20,4,SGBTR,81,reactor trip,,,
+W5_K20,4,SGBTR,81,HPI start,,,
+W5_K20,4,SGBTR,86,reactor trip,,,
+W5_K20,4,SGBTR,86,HPI start,,60.0,
+W5_K20,4,SGBTR,91,reactor trip,,,
+W5_K20,4,SGBTR,91,HPI start,,54.0,
+W5_K20,4,SGBTR,96,reactor trip,,55.0,
+W5_K20,4,SGBTR,96,HPI start,,49.0,
+W5_K20,4,SGBTR,101,reactor trip,58.0,50.0,-8.0
+W5_K20,4,SGBTR,101,HPI start,59.0,44.0,-15.0
+W5_K20,4,SGBTR,106,reactor trip,53.0,45.0,-8.0
+W5_K20,4,SGBTR,106,HPI start,54.0,40.0,-14.0
+W5_K20,4,SLBIC,1,reactor trip,,,
+W5_K20,4,SLBIC,1,HPI start,,,
+W5_K20,4,SLBIC,6,reactor trip,,,
+W5_K20,4,SLBIC,6,HPI start,,,
+W5_K20,4,SLBIC,11,reactor trip,,,
+W5_K20,4,SLBIC,11,HPI start,,,
+W5_K20,4,SLBIC,16,reactor trip,,,
+W5_K20,4,SLBIC,16,HPI start,,,
+W5_K20,4,SLBIC,21,reactor trip,,,
+W5_K20,4,SLBIC,21,HPI start,,,
+W5_K20,4,SLBIC,26,reactor trip,37.0,32.0,-5.0
+W5_K20,4,SLBIC,26,HPI start,36.0,29.0,-7.0
+W5_K20,4,SLBIC,31,reactor trip,31.0,30.0,-1.0
+W5_K20,4,SLBIC,31,HPI start,30.0,28.0,-2.0
+W5_K20,4,SLBIC,36,reactor trip,27.0,27.0,0.0
+W5_K20,4,SLBIC,36,HPI start,26.0,25.0,-1.0
+W5_K20,4,SLBIC,41,reactor trip,24.0,25.0,1.0
+W5_K20,4,SLBIC,41,HPI start,23.0,23.0,0.0
+W5_K20,4,SLBIC,46,reactor trip,21.0,23.0,2.0
+W5_K20,4,SLBIC,46,HPI start,21.0,21.0,0.0
+W5_K20,4,SLBIC,51,reactor trip,19.0,21.0,2.0
+W5_K20,4,SLBIC,51,HPI start,19.0,19.0,0.0
+W5_K20,4,SLBIC,56,reactor trip,18.0,19.0,1.0
+W5_K20,4,SLBIC,56,HPI start,17.0,17.0,0.0
+W5_K20,4,SLBIC,61,reactor trip,16.0,17.0,1.0
+W5_K20,4,SLBIC,61,HPI start,16.0,16.0,0.0
+W5_K20,4,SLBIC,66,reactor trip,15.0,16.0,1.0
+W5_K20,4,SLBIC,66,HPI start,15.0,15.0,0.0
+W5_K20,4,SLBIC,71,reactor trip,14.0,15.0,1.0
+W5_K20,4,SLBIC,71,HPI start,14.0,14.0,0.0
+W5_K20,4,SLBIC,76,reactor trip,14.0,14.0,0.0
+W5_K20,4,SLBIC,76,HPI start,13.0,13.0,0.0
+W5_K20,4,SLBIC,81,reactor trip,13.0,14.0,1.0
+W5_K20,4,SLBIC,81,HPI start,12.0,12.0,0.0
+W5_K20,4,SLBIC,86,reactor trip,12.0,13.0,1.0
+W5_K20,4,SLBIC,86,HPI start,11.0,11.0,0.0
+W5_K20,4,SLBIC,91,reactor trip,12.0,12.0,0.0
+W5_K20,4,SLBIC,91,HPI start,11.0,11.0,0.0
+W5_K20,4,SLBIC,96,reactor trip,11.0,12.0,1.0
+W5_K20,4,SLBIC,96,HPI start,10.0,10.0,0.0
+W5_K20,4,SLBIC,101,reactor trip,11.0,12.0,1.0
+W5_K20,4,SLBIC,101,HPI start,10.0,10.0,0.0

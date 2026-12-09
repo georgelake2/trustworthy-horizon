@@ -1,0 +1,23 @@
+model,type,runs,overtake step,lo,hi,share of resamples never
+E0 baseline,all faults,201,61,61.0,61.0,1.0
+E0 baseline,FLB,20,61,61.0,61.0,1.0
+E0 baseline,LLB,21,61,61.0,61.0,1.0
+E0 baseline,LOCA,20,61,61.0,61.0,1.0
+E0 baseline,LOCAC,20,61,61.0,61.0,1.0
+E0 baseline,LR,20,61,61.0,61.0,1.0
+E0 baseline,RI,17,61,61.0,61.0,1.0
+E0 baseline,RW,20,61,61.0,61.0,1.0
+E0 baseline,SGATR,20,61,61.0,61.0,1.0
+E0 baseline,SGBTR,22,61,61.0,61.0,1.0
+E0 baseline,SLBIC,21,61,61.0,61.0,1.0
+W5_K20,all faults,201,1,1.0,1.0,0.0
+W5_K20,FLB,20,1,1.0,1.0,0.0
+W5_K20,LLB,21,2,2.0,61.0,0.074
+W5_K20,LOCA,20,1,1.0,1.0,0.0
+W5_K20,LOCAC,20,1,1.0,1.0,0.0
+W5_K20,LR,20,1,1.0,3.0,0.0
+W5_K20,RI,17,2,1.0,2.0,0.0
+W5_K20,RW,20,1,1.0,2.0,0.0
+W5_K20,SGATR,20,2,2.0,3.0,0.0005
+W5_K20,SGBTR,22,2,2.0,3.0,0.0
+W5_K20,SLBIC,21,1,1.0,2.0,0.0
