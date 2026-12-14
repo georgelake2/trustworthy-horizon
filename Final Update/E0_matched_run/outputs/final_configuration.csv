@@ -1,0 +1,3 @@
+parameter,chosen,lowest mean score,override,tied with best,rule
+W,5,5,,5,lowest mean validation rollout score; ties = mean inside the best value's seed range; smallest tied value
+K,20,20,,20,lowest mean validation rollout score; ties = mean inside the best value's seed range; smallest tied value

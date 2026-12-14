@@ -1,0 +1,111 @@
+model,seed,type,overtake step
+E0 baseline,42,all faults,61
+E0 baseline,42,FLB,2
+E0 baseline,42,LLB,61
+E0 baseline,42,LOCA,1
+E0 baseline,42,LOCAC,1
+E0 baseline,42,LR,61
+E0 baseline,42,RI,61
+E0 baseline,42,RW,61
+E0 baseline,42,SGATR,61
+E0 baseline,42,SGBTR,61
+E0 baseline,42,SLBIC,61
+E0 baseline,1,all faults,61
+E0 baseline,1,FLB,61
+E0 baseline,1,LLB,61
+E0 baseline,1,LOCA,1
+E0 baseline,1,LOCAC,1
+E0 baseline,1,LR,61
+E0 baseline,1,RI,61
+E0 baseline,1,RW,61
+E0 baseline,1,SGATR,61
+E0 baseline,1,SGBTR,61
+E0 baseline,1,SLBIC,3
+E0 baseline,2,all faults,61
+E0 baseline,2,FLB,1
+E0 baseline,2,LLB,61
+E0 baseline,2,LOCA,1
+E0 baseline,2,LOCAC,1
+E0 baseline,2,LR,61
+E0 baseline,2,RI,61
+E0 baseline,2,RW,1
+E0 baseline,2,SGATR,61
+E0 baseline,2,SGBTR,61
+E0 baseline,2,SLBIC,3
+E0 baseline,3,all faults,61
+E0 baseline,3,FLB,61
+E0 baseline,3,LLB,61
+E0 baseline,3,LOCA,1
+E0 baseline,3,LOCAC,1
+E0 baseline,3,LR,61
+E0 baseline,3,RI,61
+E0 baseline,3,RW,61
+E0 baseline,3,SGATR,61
+E0 baseline,3,SGBTR,61
+E0 baseline,3,SLBIC,61
+E0 baseline,4,all faults,61
+E0 baseline,4,FLB,61
+E0 baseline,4,LLB,61
+E0 baseline,4,LOCA,1
+E0 baseline,4,LOCAC,1
+E0 baseline,4,LR,61
+E0 baseline,4,RI,61
+E0 baseline,4,RW,61
+E0 baseline,4,SGATR,61
+E0 baseline,4,SGBTR,61
+E0 baseline,4,SLBIC,61
+W5_K20,42,all faults,1
+W5_K20,42,FLB,1
+W5_K20,42,LLB,2
+W5_K20,42,LOCA,1
+W5_K20,42,LOCAC,1
+W5_K20,42,LR,1
+W5_K20,42,RI,2
+W5_K20,42,RW,1
+W5_K20,42,SGATR,2
+W5_K20,42,SGBTR,2
+W5_K20,42,SLBIC,1
+W5_K20,1,all faults,1
+W5_K20,1,FLB,1
+W5_K20,1,LLB,2
+W5_K20,1,LOCA,1
+W5_K20,1,LOCAC,1
+W5_K20,1,LR,1
+W5_K20,1,RI,2
+W5_K20,1,RW,1
+W5_K20,1,SGATR,2
+W5_K20,1,SGBTR,2
+W5_K20,1,SLBIC,1
+W5_K20,2,all faults,1
+W5_K20,2,FLB,1
+W5_K20,2,LLB,2
+W5_K20,2,LOCA,1
+W5_K20,2,LOCAC,1
+W5_K20,2,LR,1
+W5_K20,2,RI,2
+W5_K20,2,RW,1
+W5_K20,2,SGATR,3
+W5_K20,2,SGBTR,3
+W5_K20,2,SLBIC,1
+W5_K20,3,all faults,1
+W5_K20,3,FLB,1
+W5_K20,3,LLB,2
+W5_K20,3,LOCA,1
+W5_K20,3,LOCAC,1
+W5_K20,3,LR,1
+W5_K20,3,RI,2
+W5_K20,3,RW,1
+W5_K20,3,SGATR,3
+W5_K20,3,SGBTR,3
+W5_K20,3,SLBIC,1
+W5_K20,4,all faults,1
+W5_K20,4,FLB,1
+W5_K20,4,LLB,2
+W5_K20,4,LOCA,1
+W5_K20,4,LOCAC,1
+W5_K20,4,LR,1
+W5_K20,4,RI,2
+W5_K20,4,RW,1
+W5_K20,4,SGATR,2
+W5_K20,4,SGBTR,2
+W5_K20,4,SLBIC,1
