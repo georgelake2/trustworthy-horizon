@@ -1,0 +1,130 @@
+NPPAD commit: a8d54ed0ed2c037bd39938d51f46c8f0df94b002
+Device: cuda | NVIDIA GeForce RTX 5050 | torch 2.13.0+cu130
+Smoke test: False | outputs in /home/glake/repos/trustworthy-horizon/Final Update/outputs
+Loaded 992 fault runs and 4 ramps in 6.8 s
+Splits used: 592 train, 198 val, 201 test, 1 steady
+Padding 29 rows; fault onset at padded row 40; first 3 min = padded rows 40 to 57
+Persistence and linear errors computed for 400 runs
+Padding check passed on 21546 (start, k) pairs: persistence and linear unchanged
+Test curves: {'persistence': (201, 60), 'final': (5, 201, 60), 'final floor': (5, 201, 60), 'E0': (5, 201, 60), 'E0 floor': (5, 201, 60), 'direct': (5, 201, 60)}
+
+== Test, two-level (runs within type x seeds)
+                               point       lo       hi
+persistence E(1)              0.1453   0.1072   0.1983
+persistence E(10)             0.4149   0.3758   0.4597
+persistence E(30)             0.5900   0.5336   0.6559
+final E(1)                    0.1209   0.0920   0.1606
+final E(10)                   0.0882   0.0757   0.1044
+final E(30)                   0.1149   0.1006   0.1316
+final skill (cap 30)         30.0000  30.0000  30.0000
+final - persistence E(30)    -0.4751  -0.5335  -0.4252
+final - persistence E(1)     -0.0244  -0.0392  -0.0131
+E0 E(1)                       0.1156   0.0790   0.1659
+E0 E(10)                      0.2628   0.2348   0.2943
+E0 E(30)                      0.5452   0.4867   0.6099
+E0 skill (cap 30)            30.0000  26.0000  30.0000
+E0 - persistence E(30)       -0.0448  -0.1333   0.0474
+E0 - persistence E(1)        -0.0297  -0.0356  -0.0242
+direct E(1)                   0.1274   0.1093   0.1509
+direct E(10)                  0.1202   0.1052   0.1396
+direct E(30)                  0.1355   0.1229   0.1498
+direct skill (cap 30)        30.0000   0.0000  30.0000
+direct - persistence E(30)   -0.4546  -0.5134  -0.4047
+direct - persistence E(1)    -0.0179  -0.0485   0.0049
+E0 / final E(30)              4.7450   4.0794   5.5412
+final - E0 E(1)               0.0053  -0.0072   0.0152
+final floor E(30)             0.0462   0.0414   0.0509
+E0 floor E(30)                0.0461   0.0413   0.0507
+final rollout / floor E(30)   2.4853   2.2445   2.7616
+E0 rollout / floor E(30)     11.8319  10.1938  13.8158
+direct / final E(30)          1.1791   1.1006   1.2661
+final - direct E(30)         -0.0206  -0.0282  -0.0124
+final - direct E(1)          -0.0065  -0.0201   0.0113
+final - direct E(10)         -0.0320  -0.0385  -0.0256
+
+== Test, blocks of 4 adjacent-severity runs x seeds
+                               point       lo       hi
+persistence E(1)              0.1453   0.0973   0.2233
+persistence E(10)             0.4149   0.3472   0.4964
+persistence E(30)             0.5900   0.4952   0.7122
+final E(1)                    0.1209   0.0833   0.1820
+final E(10)                   0.0882   0.0731   0.1066
+final E(30)                   0.1149   0.0972   0.1395
+final skill (cap 30)         30.0000  30.0000  30.0000
+final - persistence E(30)    -0.4751  -0.5785  -0.3898
+final - persistence E(1)     -0.0244  -0.0439  -0.0111
+E0 E(1)                       0.1156   0.0710   0.1898
+E0 E(10)                      0.2628   0.2222   0.3150
+E0 E(30)                      0.5452   0.4791   0.6142
+E0 skill (cap 30)            30.0000  24.0000  30.0000
+E0 - persistence E(30)       -0.0448  -0.1771   0.0805
+E0 - persistence E(1)        -0.0297  -0.0372  -0.0226
+direct E(1)                   0.1274   0.1010   0.1675
+direct E(10)                  0.1202   0.1019   0.1416
+direct E(30)                  0.1355   0.1192   0.1562
+direct skill (cap 30)        30.0000   0.0000  30.0000
+direct - persistence E(30)   -0.4546  -0.5602  -0.3681
+direct - persistence E(1)    -0.0179  -0.0565   0.0073
+E0 / final E(30)              4.7450   3.9028   5.7143
+final - E0 E(1)               0.0053  -0.0116   0.0173
+final floor E(30)             0.0462   0.0398   0.0535
+E0 floor E(30)                0.0461   0.0395   0.0535
+final rollout / floor E(30)   2.4853   2.1771   2.8073
+E0 rollout / floor E(30)     11.8319   9.7667  14.3722
+direct / final E(30)          1.1791   1.0942   1.2734
+final - direct E(30)         -0.0206  -0.0285  -0.0124
+final - direct E(1)          -0.0065  -0.0214   0.0159
+final - direct E(10)         -0.0320  -0.0400  -0.0246
+
+== By type, final twin
+    type  runs  E(30)  E(30) lo  E(30) hi  persistence E(30)  skill  skill lo  skill hi  diff hi
+0    FLB    20  0.100     0.079     0.129              0.812     30      30.0      30.0   -0.540
+1    LLB    21  0.066     0.046     0.101              0.131      0       0.0       0.0   -0.013
+2   LOCA    20  0.138     0.087     0.211              1.043     30      30.0      30.0   -0.779
+3  LOCAC    20  0.139     0.097     0.194              1.086     30      30.0      30.0   -0.814
+4     LR    20  0.198     0.105     0.322              0.841     30       0.0      30.0   -0.241
+5     RI    17  0.149     0.127     0.170              0.414      0       0.0      30.0   -0.206
+6     RW    20  0.182     0.151     0.231              0.535     30       0.0      30.0   -0.341
+7  SGATR    20  0.057     0.043     0.090              0.150      0       0.0       0.0   -0.044
+8  SGBTR    22  0.057     0.043     0.084              0.156      0       0.0       0.0   -0.054
+9  SLBIC    21  0.079     0.065     0.095              0.763     30       0.0      30.0   -0.500
+
+Held-out runs 198, band runs 40
+
+== Held-out by type, v2 twin E(30)
+    type  runs  v2 E(30)     lo     hi  persistence E(30)
+0    FLB    20     0.174  0.156  0.196              0.871
+1    LLB    20     0.090  0.074  0.108              0.250
+2   LOCA    20     0.163  0.117  0.223              1.125
+3  LOCAC    20     0.590  0.111  1.541              1.546
+4     LR    20     1.084  0.803  1.407              2.760
+5     RI    16     0.180  0.163  0.197              0.552
+6     RW    20     0.146  0.139  0.154              0.483
+7  SGATR    20     0.062  0.053  0.070              0.196
+8  SGBTR    22     0.077  0.060  0.107              0.211
+9  SLBIC    20     0.129  0.117  0.142              0.896
+
+== Held-out (split v2) and band runs
+                         point      lo      hi
+v2 E(1)                 0.3335  0.2656  0.4109
+v2 E(30)                0.2692  0.2000  0.3762
+v2 - persistence E(1)   0.0476  0.0395  0.0550
+v2 - persistence E(30) -0.6197 -0.6876 -0.5489
+persistence E(30)       0.8889  0.8068  0.9970
+band v1 E(10)           0.1204  0.1048  0.1375
+band v2 E(10)           0.3244  0.2053  0.4051
+band v1 E(30)           0.1703  0.1337  0.2096
+band v2 E(30)           0.2199  0.1681  0.2764
+band v2 / v1 E(10)      2.6940  1.6622  3.6816
+band v2 / v1 E(30)      1.2907  1.1430  1.4511
+
+== RQ2 in-band share (operational, levels 7%), two-level
+      twin in band  twin lo  twin hi  persistence in band  pers lo  pers hi  twin - persistence  diff lo  diff hi
+PWR          0.368    0.319    0.419                0.657    0.624    0.692              -0.289   -0.342   -0.235
+P            0.753    0.715    0.792                0.366    0.321    0.415               0.387    0.329    0.441
+LVPZ         0.854    0.820    0.884                0.441    0.396    0.490               0.412    0.360    0.464
+TAVG         0.755    0.701    0.805                0.428    0.390    0.469               0.327    0.267    0.387
+SCMA         0.842    0.810    0.869                0.440    0.393    0.491               0.401    0.345    0.455
+NSGA         0.927    0.903    0.949                0.590    0.555    0.625               0.338    0.302    0.373
+NSGB         0.939    0.915    0.959                0.590    0.556    0.626               0.349    0.311    0.385
+PSGA         0.757    0.716    0.798                0.452    0.413    0.493               0.305    0.263    0.346

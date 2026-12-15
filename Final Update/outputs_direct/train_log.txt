@@ -1,0 +1,80 @@
+NPPAD commit: a8d54ed0ed2c037bd39938d51f46c8f0df94b002
+Device: cuda | NVIDIA GeForce RTX 5050 | torch 2.13.0+cu130
+Smoke test: False | outputs in /home/glake/repos/trustworthy-horizon/Final Update/outputs
+Loaded 992 fault runs and 4 ramps in 6.8 s
+Splits used: 592 train, 198 val, 201 test, 1 steady
+Padding 29 rows; fault onset at padded row 40; first 3 min = padded rows 40 to 57
+Persistence and linear errors computed for 400 runs
+Padding check passed on 21546 (start, k) pairs: persistence and linear unchanged
+Training windows per run: targets from padded row 30; validation rollout starts per run: up to 18
+seed 42 epoch 1: val 0.2529, 2 s
+seed 42 epoch 11: val 0.1646, 10 s
+seed 42 epoch 21: val 0.1368, 18 s
+seed 42 epoch 31: val 0.1299, 25 s
+seed 42 epoch 41: val 0.1235, 33 s
+seed 42 epoch 51: val 0.1254, 41 s
+seed 42 epoch 61: val 0.1208, 49 s
+seed 42 epoch 71: val 0.1182, 57 s
+seed 42 epoch 81: val 0.1294, 65 s
+seed 42 epoch 91: val 0.1208, 72 s
+seed 42 epoch 101: val 0.1196, 80 s
+seed 42 epoch 111: val 0.1187, 88 s
+seed 42 epoch 121: val 0.1157, 96 s
+{'seed': 42, 'epochs': 124, 'best epoch': 104, 'val score': np.float64(0.1104908213019371), 'minutes': np.float64(1.6366666666666667), 'train windows': 209701, 'test E(1)': np.float32(0.12658392), 'test E(10)': np.float32(0.119267784), 'test E(30)': np.float32(0.13637145)}
+seed 1 epoch 1: val 0.2492, 1 s
+seed 1 epoch 11: val 0.1597, 9 s
+seed 1 epoch 21: val 0.1445, 17 s
+seed 1 epoch 31: val 0.1366, 24 s
+seed 1 epoch 41: val 0.1257, 32 s
+seed 1 epoch 51: val 0.1290, 40 s
+seed 1 epoch 61: val 0.1202, 48 s
+seed 1 epoch 71: val 0.1183, 56 s
+seed 1 epoch 81: val 0.1286, 64 s
+{'seed': 1, 'epochs': 90, 'best epoch': 70, 'val score': np.float64(0.11409972608089447), 'minutes': np.float64(1.1783333333333335), 'train windows': 209701, 'test E(1)': np.float32(0.12924443), 'test E(10)': np.float32(0.122991875), 'test E(30)': np.float32(0.1398626)}
+seed 2 epoch 1: val 0.2442, 1 s
+seed 2 epoch 11: val 0.1544, 9 s
+seed 2 epoch 21: val 0.1419, 17 s
+seed 2 epoch 31: val 0.1382, 24 s
+seed 2 epoch 41: val 0.1305, 32 s
+seed 2 epoch 51: val 0.1278, 40 s
+seed 2 epoch 61: val 0.1250, 48 s
+seed 2 epoch 71: val 0.1238, 56 s
+seed 2 epoch 81: val 0.1205, 64 s
+seed 2 epoch 91: val 0.1250, 72 s
+seed 2 epoch 101: val 0.1126, 80 s
+seed 2 epoch 111: val 0.1160, 88 s
+seed 2 epoch 121: val 0.1139, 95 s
+seed 2 epoch 131: val 0.1118, 103 s
+{'seed': 2, 'epochs': 140, 'best epoch': 120, 'val score': np.float64(0.10962074249982834), 'minutes': np.float64(1.84), 'train windows': 209701, 'test E(1)': np.float32(0.12920105), 'test E(10)': np.float32(0.119186655), 'test E(30)': np.float32(0.13306165)}
+seed 3 epoch 1: val 0.2487, 1 s
+seed 3 epoch 11: val 0.1479, 9 s
+seed 3 epoch 21: val 0.1468, 17 s
+seed 3 epoch 31: val 0.1334, 24 s
+seed 3 epoch 41: val 0.1258, 32 s
+seed 3 epoch 51: val 0.1177, 40 s
+seed 3 epoch 61: val 0.1281, 48 s
+seed 3 epoch 71: val 0.1210, 56 s
+seed 3 epoch 81: val 0.1178, 64 s
+seed 3 epoch 91: val 0.1115, 71 s
+seed 3 epoch 101: val 0.1216, 79 s
+seed 3 epoch 111: val 0.1102, 87 s
+{'seed': 3, 'epochs': 116, 'best epoch': 96, 'val score': np.float64(0.10828222334384918), 'minutes': np.float64(1.5166666666666666), 'train windows': 209701, 'test E(1)': np.float32(0.12546173), 'test E(10)': np.float32(0.1171152), 'test E(30)': np.float32(0.13099176)}
+seed 4 epoch 1: val 0.2440, 1 s
+seed 4 epoch 11: val 0.1563, 9 s
+seed 4 epoch 21: val 0.1529, 17 s
+seed 4 epoch 31: val 0.1396, 24 s
+seed 4 epoch 41: val 0.1423, 32 s
+seed 4 epoch 51: val 0.1263, 40 s
+seed 4 epoch 61: val 0.1251, 48 s
+seed 4 epoch 71: val 0.1249, 56 s
+seed 4 epoch 81: val 0.1178, 64 s
+seed 4 epoch 91: val 0.1152, 72 s
+seed 4 epoch 101: val 0.1254, 80 s
+seed 4 epoch 111: val 0.1187, 88 s
+{'seed': 4, 'epochs': 120, 'best epoch': 100, 'val score': np.float64(0.11130776256322861), 'minutes': np.float64(1.585), 'train windows': 209701, 'test E(1)': np.float32(0.12634085), 'test E(10)': np.float32(0.122567475), 'test E(30)': np.float32(0.13713881)}
+   seed  epochs  best epoch  val score  minutes  train windows  test E(1)  test E(10)  test E(30)
+0    42     124         104     0.1105   1.6367         209701     0.1266      0.1193      0.1364
+1     1      90          70     0.1141   1.1783         209701     0.1292      0.1230      0.1399
+2     2     140         120     0.1096   1.8400         209701     0.1292      0.1192      0.1331
+3     3     116          96     0.1083   1.5167         209701     0.1255      0.1171      0.1310
+4     4     120         100     0.1113   1.5850         209701     0.1263      0.1226      0.1371
