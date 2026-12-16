@@ -4,7 +4,7 @@ F1_rollout_vs_teacher_forced: full-width E(k) to 10 min, rollout twin, one-step 
 F2_type_dotplot: per-type E(1) and E(30), rollout twin with two-level 95% intervals, persistence, overtake step
     (replaces the per-type table and heatmap); data outputs_bootstrap/test_by_type_E1_E30_two_level.csv
     (type_interval_e1.py) and outputs/final_test_overtake_by_type_and_seed.csv.
-F7_example_trajectories: compact 2 x 4 trajectory panels (LOCA 51, SGATR 51) from
+F7_example_trajectories: compact 2 x 4 trajectory panels (LOCA 51 top, SGATR 51 bottom; plain titles with units) from
     outputs/final_example_trajectories.csv.
 F8_rq2_in_band: per-rollout in-band share to 5 min, operational band (levels 7%), twin and persistence with
     two-level 95% intervals; data outputs_bootstrap/rq2_in_band_two_level.csv and
@@ -133,6 +133,8 @@ with plt.rc_context(RC):
     # Example trajectories, compact
     d = pd.read_csv("outputs/final_example_trajectories.csv")
     panels = [("LOCA 51", v) for v in ("PWR", "P", "LVPZ", "WHPI")] + [("SGATR 51", v) for v in ("PWR", "P", "NSGA", "WTRA")]
+    TITLES = {"PWR": "Reactor power (%)", "P": "RCS pressure (bar)", "LVPZ": "Pressurizer level (%)",
+              "WHPI": "HPI flow (t/h)", "NSGA": "SG A level (%)", "WTRA": "SG A leak (t/h)"}
     fig, axes = plt.subplots(2, 4, figsize=(6.5, 3.7))
     for ax, (run, v) in zip(axes.flat, panels):
         q = d[(d.run == run) & (d.variable == v)]
@@ -141,7 +143,7 @@ with plt.rc_context(RC):
         ax.plot(m, q.truth, color=INK, lw=1.3)
         ax.plot(m, q.persistence, color=MUTED, lw=1, ls="--")
         ax.plot(m, q["twin mean"], color=BLUE, lw=1.3)
-        ax.set_title(f"{run}: {v}")
+        ax.set_title(TITLES[v])
         ax.set_xlabel("minutes")
         ax.set_xticks([0, 5, 10])
         ax.grid(axis="y", color=GRID, lw=0.6)
