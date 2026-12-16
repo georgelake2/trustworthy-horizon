@@ -1,5 +1,7 @@
 """Paper figures from the current outputs (no training):
-F2_type_dotplot: per-type E(1) and E(30), final twin with two-level 95% intervals, persistence, overtake step
+F1_rollout_vs_teacher_forced: full-width E(k) to 10 min, rollout twin, one-step twin, persistence, linear and
+    error floors; data E0_matched_run/outputs/final_curve_test_first3_methods.csv.
+F2_type_dotplot: per-type E(1) and E(30), rollout twin with two-level 95% intervals, persistence, overtake step
     (replaces the per-type table and heatmap); data outputs_bootstrap/test_by_type_E1_E30_two_level.csv
     (type_interval_e1.py) and outputs/final_test_overtake_by_type_and_seed.csv.
 F7_example_trajectories: compact 2 x 4 trajectory panels (LOCA 51, SGATR 51) from
@@ -23,6 +25,7 @@ from matplotlib.ticker import FixedLocator, FuncFormatter, NullFormatter  # noqa
 FIG = Path("outputs_figures")
 FIG.mkdir(exist_ok=True)
 INK, MUTED, GRID, BLUE = "#0b0b0b", "#52514e", "#e6e5e0", "#2a78d6"
+ORANGE, GREY = "#eb6834", "#9a9893"
 FS = 10
 RC = {"font.family": "serif", "font.serif": ["Liberation Serif"], "mathtext.fontset": "stix",
       "font.size": FS, "axes.titlesize": FS, "axes.labelsize": FS, "xtick.labelsize": FS,
@@ -39,6 +42,29 @@ def save(fig, name):
 
 
 with plt.rc_context(RC):
+    # Rollout versus error floor, full text width
+    c = pd.read_csv("E0_matched_run/outputs/final_curve_test_first3_methods.csv")
+    m = c["k"] / 6
+    fig, ax = plt.subplots(figsize=(6.5, 2.6))
+    ax.plot(m, c["linear extrapolation"], color=GREY, lw=1.3, ls="-.")
+    ax.plot(m, c["persistence"], color=INK, lw=1.3, ls="--")
+    ax.plot(m, c["one-step twin (E0), rollout"], color=ORANGE, lw=1.8)
+    ax.plot(m, c["final twin, rollout"], color=BLUE, lw=1.8)
+    ax.fill_between(m, c["final twin, rollout min"], c["final twin, rollout max"], color=BLUE, alpha=0.2, lw=0)
+    ax.plot(m, c["one-step twin (E0), teacher-forced"], color=ORANGE, lw=1.1, ls=":")
+    ax.plot(m, c["final twin, teacher-forced"], color=BLUE, lw=1.3, ls=":")
+    ax.set_yscale("log"); ax.set_xlim(0, 10); ax.set_xticks(range(0, 11))
+    ax.yaxis.set_major_formatter(plain); ax.yaxis.set_minor_formatter(NullFormatter())
+    ax.axvline(5, color=MUTED, lw=0.6, ls=(0, (2, 2)))
+    ax.set_xlabel("minutes ahead"); ax.set_ylabel("error E(k)")
+    ax.grid(axis="y", color=GRID, lw=0.6)
+    h = [Line2D([], [], color=INK, ls="--", lw=1.3), Line2D([], [], color=GREY, ls="-.", lw=1.3),
+         Line2D([], [], color=ORANGE, lw=1.8), Line2D([], [], color=BLUE, lw=1.8),
+         Line2D([], [], color=MUTED, lw=1.3, ls=":")]
+    fig.legend(h, ["persistence", "linear", "one-step twin", "rollout twin", "error floor"],
+               loc="outside right center", ncol=1, frameon=False)
+    save(fig, "F1_rollout_vs_teacher_forced")
+
     # Per-type dot plot
     b = pd.read_csv("outputs_bootstrap/test_by_type_E1_E30_two_level.csv")
     ov = pd.read_csv("outputs/final_test_overtake_by_type_and_seed.csv")
@@ -72,7 +98,7 @@ with plt.rc_context(RC):
                      color=MUTED, annotation_clip=False)
     h = [Line2D([], [], color=BLUE, marker="o", lw=2, ms=6, mec="white"),
          Line2D([], [], color=INK, marker="D", lw=0, ms=5, mfc="white", mew=1.2)]
-    fig.legend(h, ["final twin (95% two-level interval)", "persistence"], loc="outside lower center", ncol=2,
+    fig.legend(h, ["rollout twin (95% two-level interval)", "persistence"], loc="outside lower center", ncol=2,
                frameon=False)
     save(fig, "F2_type_dotplot")
 
@@ -101,7 +127,7 @@ with plt.rc_context(RC):
     ax.set_axisbelow(True)
     h = [Line2D([], [], color=BLUE, marker="o", lw=2, ms=6, mec="white"),
          Line2D([], [], color=INK, marker="D", lw=1.5, ms=5, mfc="white", mew=1.2)]
-    fig.legend(h, ["final twin (95% two-level interval)", "persistence"], loc="outside lower center", ncol=2,
+    fig.legend(h, ["rollout twin (95% two-level interval)", "persistence"], loc="outside lower center", ncol=2,
                frameon=False)
     save(fig, "F8_rq2_in_band")
     # Example trajectories, compact
@@ -121,6 +147,6 @@ with plt.rc_context(RC):
         ax.grid(axis="y", color=GRID, lw=0.6)
         ax.set_axisbelow(True)
     h = [Line2D([], [], color=INK, lw=1.3), Line2D([], [], color=MUTED, lw=1, ls="--"), Line2D([], [], color=BLUE, lw=1.3)]
-    fig.legend(h, ["truth", "persistence", "final twin"], loc="outside lower center", ncol=3, frameon=False)
+    fig.legend(h, ["truth", "persistence", "rollout twin"], loc="outside lower center", ncol=3, frameon=False)
     save(fig, "F7_example_trajectories")
 print("saved to", FIG)
